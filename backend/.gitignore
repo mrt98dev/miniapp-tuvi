@@ -1,4 +1,5 @@
 node_modules
-dist
-data
+/dist
+# Dữ liệu chạy thật (tài khoản, cấu hình AI) — chỉ thư mục ở gốc backend, KHÔNG phải src/data.
+/data
 .env

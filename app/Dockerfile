@@ -5,7 +5,10 @@ WORKDIR /src/app
 COPY app/package.json app/package-lock.json ./
 RUN npm ci
 COPY backend/src /src/backend/src
-COPY app/ ./
+# Chép từng phần cần thiết (không chép node_modules/dist của máy dev, kể cả khi thiếu .dockerignore).
+COPY app/index.html app/vite.config.ts app/tsconfig.json app/tsconfig.app.json app/tsconfig.node.json ./
+COPY app/public ./public
+COPY app/src ./src
 # Để trống = gọi API cùng domain (/api do nginx chuyển sang backend).
 ARG VITE_API_BASE=
 ENV VITE_API_BASE=${VITE_API_BASE}
