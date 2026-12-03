@@ -1,0 +1,23 @@
+.admin .adm-tabs { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
+.admin .adm-tabs .chip { flex: none; }
+.adm-scope-list { display: flex; flex-direction: column; gap: 2px; max-height: 260px; overflow-y: auto; margin-top: 8px; }
+.adm-scope {
+  display: flex; justify-content: space-between; align-items: center; gap: 8px; text-align: left;
+  border: 0; background: transparent; padding: 8px 10px; border-radius: 8px; font-size: 14px; color: var(--ink);
+}
+.adm-scope.on { background: var(--brand); color: var(--brand-ink); }
+.adm-textarea { min-height: 260px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; line-height: 1.5; resize: vertical; }
+.adm-pre { white-space: pre-wrap; font-size: 12px; background: var(--bg); padding: 8px; border-radius: 8px; max-height: 300px; overflow: auto; }
+.adm-stats { display: flex; gap: 24px; }
+.adm-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.adm-table th, .adm-table td { padding: 6px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+.adm-table tr.bad td { color: var(--bad); }
+.adm-search { display: flex; gap: 8px; }
+.adm-search .input { flex: 1; min-width: 0; }
+.adm-users { display: flex; flex-direction: column; gap: 10px; }
+.adm-user.locked { opacity: 0.7; }
+.btn.danger { color: var(--bad); }
+@media (min-width: 720px) {
+  .adm-prompt { display: grid; grid-template-columns: 260px 1fr; gap: 12px; align-items: start; }
+  .adm-scope-list { max-height: 60vh; }
+}

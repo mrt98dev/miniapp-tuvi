@@ -1,0 +1,55 @@
+/* ---------- Biểu đồ ngày sinh (lưới Pythagoras 3×3) ---------- */
+.tsh-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
+  background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden;
+  margin: 8px 0;
+}
+.tsh-cell {
+  background: var(--surface); padding: 10px 6px; text-align: center; min-height: 56px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+}
+.tsh-cell .digit { font-size: 20px; font-weight: 700; font-family: 'Noto Serif', serif; color: var(--brand); min-height: 26px; }
+.tsh-cell .digit.empty { color: var(--line); }
+.tsh-cell .label { font-size: 11px; color: var(--ink-2); }
+
+/* ---------- Mũi tên ---------- */
+.tsh-arrows { display: flex; flex-direction: column; gap: 6px; margin: 8px 0; }
+.tsh-arrow { display: flex; align-items: baseline; gap: 8px; padding: 6px 10px; border-radius: 8px; font-size: 13.5px; }
+.tsh-arrow.full { background: color-mix(in srgb, var(--good) 10%, transparent); border-left: 3px solid var(--good); }
+.tsh-arrow.empty { background: color-mix(in srgb, var(--bad) 8%, transparent); border-left: 3px solid var(--bad); }
+.tsh-arrow .a-name { font-weight: 600; white-space: nowrap; }
+.tsh-arrow .a-digits { font-size: 12px; color: var(--ink-2); white-space: nowrap; }
+
+/* ---------- Chu kỳ cá nhân ---------- */
+.tsh-cycles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 8px 0; }
+.tsh-cycle { text-align: center; }
+.tsh-cycle .c-label { font-size: 12px; color: var(--ink-2); }
+.tsh-cycle .c-num { font-size: 24px; font-weight: 700; font-family: 'Noto Serif', serif; color: var(--brand); }
+.tsh-cycle .c-title { font-size: 12.5px; font-weight: 600; }
+
+/* ---------- Đỉnh cao / thử thách ---------- */
+.tsh-periods { display: flex; flex-direction: column; gap: 6px; margin: 8px 0; }
+.tsh-period {
+  display: grid; grid-template-columns: 32px 70px 1fr; gap: 8px; align-items: center;
+  padding: 8px 10px; border-radius: 8px; font-size: 13.5px;
+}
+.tsh-period.now { background: var(--hl); font-weight: 600; }
+.tsh-period .p-num { font-size: 20px; font-weight: 700; font-family: 'Noto Serif', serif; color: var(--brand); }
+.tsh-period .p-range { font-size: 12px; color: var(--ink-2); }
+
+/* ---------- Biểu đồ tên ---------- */
+.tsh-letters {
+  display: flex; flex-wrap: wrap; gap: 2px; margin: 8px 0; font-size: 13px;
+}
+.tsh-letters .l {
+  display: flex; flex-direction: column; align-items: center; padding: 4px 6px;
+  border-radius: 6px; min-width: 28px;
+}
+.tsh-letters .l.vowel { background: color-mix(in srgb, var(--good) 12%, transparent); }
+.tsh-letters .l.consonant { background: var(--surface-2); }
+.tsh-letters .l .ch { font-weight: 700; font-size: 15px; }
+.tsh-letters .l .val { font-size: 11px; color: var(--ink-2); }
+
+.tsh-name-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin: 8px 0; }
+.tsh-missing { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+.tsh-missing .m { font-size: 16px; font-weight: 700; font-family: 'Noto Serif', serif; color: var(--bad); padding: 2px 10px; border: 1px dashed var(--bad); border-radius: 8px; }

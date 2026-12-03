@@ -1,0 +1,52 @@
+/* Kinh Dịch, Mai Hoa, quẻ đầu năm */
+.kd-hex { display: flex; flex-direction: column; gap: 7px; width: 96px; flex: none; }
+.kd-hex.sm { width: 64px; gap: 5px; }
+.kd-line { display: flex; align-items: center; gap: 10px; height: 10px; position: relative; }
+.kd-hex.sm .kd-line { height: 7px; gap: 7px; }
+.kd-line .bar { flex: 1; height: 100%; border-radius: 3px; background: var(--brand); }
+.kd-line.yang .bar:nth-child(2) { display: none; }
+.kd-line.yang .bar:first-child { flex: 1; }
+.kd-line.empty .bar { background: transparent; border: 1.5px dashed var(--line); }
+.kd-line.moving .bar { background: var(--gold); }
+.kd-line .mark { position: absolute; right: -18px; font-size: 13px; font-weight: 700; color: var(--gold); line-height: 1; }
+.kd-hex.sm .kd-line .mark { right: -14px; font-size: 11px; }
+
+.kd-head { display: flex; gap: 26px; align-items: center; margin-bottom: 8px; }
+.kd-title { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.kd-name { font-family: 'Noto Serif', serif; font-size: 19px; color: var(--brand); line-height: 1.25; }
+.kd-han { font-size: 18px; color: var(--ink-2); }
+
+.kd-hao { display: flex; flex-direction: column; gap: 6px; }
+.kd-hao-item { display: grid; grid-template-columns: 82px 1fr; gap: 8px; font-size: 14px; padding: 7px 10px; border-radius: 10px; }
+.kd-hao-item strong { color: var(--ink-2); font-size: 13px; }
+.kd-hao-item.on { background: var(--hl); }
+.kd-hao-item.on strong { color: var(--brand); }
+
+.kd-cast { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 6px 0; }
+.kd-coins { display: flex; gap: 14px; justify-content: center; min-height: 58px; }
+.kd-coin {
+  width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 12px;
+  background: radial-gradient(circle at 35% 30%, #f6d98a, #b8862b); color: #3a1d06; border: 2px solid #8a6416;
+  box-shadow: inset 0 0 0 6px rgb(255 255 255 / 0.18);
+}
+.kd-coin.down { background: radial-gradient(circle at 35% 30%, #d9c6a5, #8f7a5a); color: #2b1d14; border-color: #6b5646; }
+.kd-coin.idle { opacity: 0.35; }
+.kd-coin.flip { animation: kd-flip 0.6s ease-in-out; }
+@keyframes kd-flip {
+  0% { transform: translateY(0) rotateX(0); }
+  50% { transform: translateY(-22px) rotateX(540deg); }
+  100% { transform: translateY(0) rotateX(1080deg); }
+}
+@media (prefers-reduced-motion: reduce) { .kd-coin.flip { animation: none; } }
+.kd-progress { font-size: 13px; color: var(--ink-2); }
+.kd-btns { display: flex; gap: 8px; width: 100%; }
+.kd-btns .btn { flex: 1; min-height: 46px; }
+
+.kd-trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.kd-trio > div { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 10px 4px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); text-align: center; }
+.kd-trio .kd-hex { margin-right: 14px; }
+.kd-trio strong { font-size: 13px; line-height: 1.3; }
+
+.kd-steps { margin: 0; padding-left: 18px; font-size: 14px; display: flex; flex-direction: column; gap: 4px; }
+.kd-q { font-style: italic; padding: 8px 12px; border-left: 3px solid var(--gold); background: var(--bg); border-radius: 0 10px 10px 0; margin: 0; }
+.kd-textarea { min-height: 72px; resize: vertical; font: inherit; }

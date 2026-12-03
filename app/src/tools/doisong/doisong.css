@@ -1,0 +1,42 @@
+/* ---------- Đời sống ---------- */
+.ds-textarea { resize: vertical; min-height: 96px; font: inherit; line-height: 1.5; }
+.ds-cats { margin: 10px 0 0; }
+.ds-cats .chip, .ds-cats + .chip { cursor: pointer; color: var(--ink); }
+.ds-cats .chip.on { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); }
+.ds-dream { padding: 10px 0; border-top: 1px solid var(--line); }
+.ds-dream:first-of-type { border-top: 0; }
+.ds-dream-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.ds-nums { display: flex; gap: 4px; flex: none; }
+.ds-nums .pill { font-variant-numeric: tabular-nums; }
+
+.ds-list { display: flex; flex-direction: column; }
+.ds-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; text-align: left;
+  background: none; border: 0; border-top: 1px solid var(--line); padding: 12px 0; color: inherit; min-height: 52px;
+}
+.ds-row:first-child { border-top: 0; }
+.ds-row > span:first-child { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.ds-arrow { font-size: 22px; color: var(--ink-2); }
+.ds-reader-bar { position: sticky; top: calc(var(--topbar-h) + env(safe-area-inset-top)); z-index: 5; display: flex; align-items: center; gap: 8px; padding: 8px 0; background: var(--bg); }
+.ds-reader-bar .btn { padding: 6px 12px; }
+.ds-copy { margin-left: auto; }
+.ds-khan { font-family: 'Noto Serif', serif; line-height: 1.75; }
+.ds-khan p { margin: 0; }
+
+.ds-hero { background: linear-gradient(150deg, var(--brand), #4a1010); color: var(--brand-ink); border: 0; text-align: center; }
+.ds-hero-title { font-family: 'Noto Serif', serif; font-size: 20px; font-weight: 700; color: #ffe2a3; }
+.ds-clock { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 12px; }
+.ds-unit { background: rgb(255 255 255 / 0.1); border-radius: 12px; padding: 10px 4px; display: flex; flex-direction: column; }
+.ds-unit b { font-size: 26px; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.ds-unit span { font-size: 12px; opacity: 0.85; }
+.ds-today { font-size: 24px; font-weight: 700; margin-top: 10px; }
+.ds-sec-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+.ds-count-row { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-top: 1px solid var(--line); }
+.ds-count-row:first-of-type { border-top: 0; }
+.ds-ic { font-size: 22px; width: 30px; text-align: center; flex: none; }
+.ds-info { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.ds-left { flex: none; font-size: 13px; color: var(--ink-2); text-align: right; font-variant-numeric: tabular-nums; }
+.ds-left b { font-size: 18px; color: var(--brand); }
+.ds-left.soon b, .ds-left.soon { color: var(--good); font-weight: 700; }
+.ds-left.past { opacity: 0.6; }
+.ds-del { background: none; border: 0; font-size: 20px; color: var(--ink-2); padding: 0 4px; line-height: 1; }

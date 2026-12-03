@@ -1,0 +1,23 @@
+/* ---------- Xem bói qua ảnh ---------- */
+.qa-palm, .qa-face { display: block; width: 100%; max-width: 260px; margin: 6px auto 10px; }
+.qa-dot { cursor: pointer; stroke: #fff; stroke-width: 1.5; transition: r 0.1s; }
+.qa-dot.good { fill: var(--good); }
+.qa-dot.mid { fill: var(--mid); }
+.qa-dot.bad { fill: var(--bad); }
+.qa-dot.on { stroke: var(--ink); stroke-width: 2.5; }
+.qa-dot:focus-visible { outline: none; stroke: var(--gold); stroke-width: 3; }
+.qa-chip { cursor: pointer; color: var(--ink); }
+.qa-chip.good { border-color: var(--good); }
+.qa-chip.bad { border-color: var(--bad); }
+.qa-chip.mid { border-color: var(--mid); }
+.qa-chip.on { background: var(--hl); font-weight: 600; }
+.qa-mole-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.qa-pad-wrap { position: relative; display: flex; flex-direction: column; gap: 8px; }
+.qa-pad {
+  width: 100%; height: 180px; background: #fff; border: 1px dashed var(--line); border-radius: 12px;
+  touch-action: none; cursor: crosshair;
+}
+.qa-pad-line { position: absolute; left: 24px; right: 24px; top: 138px; border-bottom: 1px solid #ddd; pointer-events: none; }
+.qa-sig-img { background: #fff; border-radius: 10px; }
+.qa-preview { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.qa-preview img { max-width: 100%; max-height: 220px; border: 1px solid var(--line); }

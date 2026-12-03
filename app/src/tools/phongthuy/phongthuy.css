@@ -1,0 +1,77 @@
+.pt-hanh { display: inline-block; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 99px; background: var(--surface-2); }
+
+.pt-score { display: flex; flex-direction: column; align-items: center; justify-content: center; width: 92px; height: 92px; border-radius: 50%; border: 4px solid currentColor; flex: none; }
+.pt-score.good { color: var(--good); }
+.pt-score.mid { color: var(--mid); }
+.pt-score.bad { color: var(--bad); }
+.pt-score-num { font-family: 'Noto Serif', serif; font-size: 26px; font-weight: 700; line-height: 1; }
+.pt-score-num small { font-size: 12px; font-weight: 600; }
+.pt-score-label { font-size: 12px; font-weight: 700; margin-top: 2px; }
+.pt-head { display: flex; gap: 14px; align-items: center; }
+.pt-head-body { flex: 1; min-width: 0; }
+.pt-bignum { font-family: 'Noto Serif', serif; font-size: 22px; font-weight: 700; letter-spacing: 0.04em; color: var(--brand); word-break: break-all; }
+
+.pt-parts { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
+.pt-part { display: grid; grid-template-columns: 96px 1fr auto; gap: 8px; align-items: center; font-size: 13.5px; }
+.pt-part .bar { height: 6px; border-radius: 3px; background: var(--surface-2); overflow: hidden; }
+.pt-part .bar i { display: block; height: 100%; background: var(--gold); border-radius: 3px; }
+.pt-part .note { grid-column: 1 / -1; font-size: 12.5px; color: var(--ink-2); margin-top: -4px; }
+
+.pt-digits { display: flex; flex-wrap: wrap; gap: 4px; margin: 8px 0; }
+.pt-digit { display: flex; flex-direction: column; align-items: center; min-width: 30px; padding: 4px 2px; border-radius: 8px; background: var(--bg); border: 1px solid var(--line); }
+.pt-digit b { font-size: 17px; font-family: 'Noto Serif', serif; }
+.pt-digit span { font-size: 10.5px; font-weight: 600; }
+
+.pt-hanh-bars { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; text-align: center; font-size: 12.5px; }
+.pt-hanh-bars .col { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.pt-hanh-bars .col .v { width: 100%; height: 56px; background: var(--surface-2); border-radius: 6px; display: flex; align-items: flex-end; overflow: hidden; }
+.pt-hanh-bars .col .v i { display: block; width: 100%; background: currentColor; opacity: 0.75; }
+
+/* La bàn */
+.pt-compass-wrap { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.pt-compass { width: min(100%, 320px); height: auto; touch-action: manipulation; }
+.pt-compass .sec.good { fill: color-mix(in srgb, var(--good) 22%, var(--surface)); }
+.pt-compass .sec.bad { fill: color-mix(in srgb, var(--bad) 16%, var(--surface)); }
+.pt-compass .sec { stroke: var(--line); stroke-width: 1; }
+.pt-compass .sec.best { fill: color-mix(in srgb, var(--good) 40%, var(--surface)); }
+.pt-compass text { font-family: inherit; fill: var(--ink); }
+.pt-compass .lbl-dir { font-size: 12px; font-weight: 700; }
+.pt-compass .lbl-star { font-size: 10px; }
+.pt-compass .needle { fill: var(--bad); }
+.pt-compass .rose { transition: transform 0.25s ease-out; }
+.pt-heading { font-size: 13.5px; text-align: center; }
+
+.pt-dir-list { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.pt-dir { border-radius: 12px; padding: 8px 10px; border: 1px solid var(--line); background: var(--bg); }
+.pt-dir.good { border-left: 4px solid var(--good); }
+.pt-dir.bad { border-left: 4px solid var(--bad); }
+.pt-dir strong { display: block; font-size: 14px; }
+.pt-dir span { font-size: 12.5px; color: var(--ink-2); }
+
+/* Thước Lỗ Ban */
+.pt-ruler { position: relative; margin: 12px 0 4px; }
+.pt-ruler-track { display: flex; height: 44px; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); }
+.pt-ruler-seg { flex: 1; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; text-align: center; line-height: 1.1; padding: 0 1px; border-right: 1px solid var(--line); }
+.pt-ruler-seg:last-child { border-right: 0; }
+.pt-ruler-seg.good { background: color-mix(in srgb, var(--good) 18%, var(--surface)); color: var(--good); }
+.pt-ruler-seg.bad { background: color-mix(in srgb, var(--bad) 12%, var(--surface)); color: var(--bad); }
+.pt-ruler-seg.on { outline: 2px solid var(--gold); outline-offset: -2px; }
+.pt-ruler-mark { position: absolute; top: -6px; bottom: -6px; width: 2px; background: var(--brand); transform: translateX(-1px); transition: left 0.2s; }
+.pt-ruler-mark::before { content: ''; position: absolute; top: -2px; left: -5px; border: 6px solid transparent; border-top-color: var(--brand); }
+.pt-ruler-scale { display: flex; justify-content: space-between; font-size: 11px; color: var(--ink-2); }
+.pt-cm { display: flex; gap: 8px; align-items: center; }
+.pt-cm .input { flex: 1; font-size: 18px; font-weight: 700; }
+.pt-step { display: flex; gap: 6px; }
+.pt-step .btn { padding: 8px 12px; }
+.pt-ranges { display: flex; flex-wrap: wrap; gap: 6px; }
+.pt-ranges button { font-size: 12.5px; padding: 4px 10px; border-radius: 99px; border: 1px solid var(--good); background: var(--bg); color: var(--good); font-weight: 600; }
+.pt-range-slider { width: 100%; accent-color: var(--brand); }
+
+/* Tên */
+.pt-words { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.pt-word { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 8px 12px; border-radius: 12px; background: var(--bg); border: 1px solid var(--line); min-width: 64px; }
+.pt-word b { font-family: 'Noto Serif', serif; font-size: 18px; }
+.pt-arrow { font-size: 11px; font-weight: 700; text-align: center; }
+.pt-arrow.good { color: var(--good); }
+.pt-arrow.bad { color: var(--bad); }
+.pt-arrow.mid { color: var(--mid); }

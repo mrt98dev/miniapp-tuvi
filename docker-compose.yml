@@ -1,0 +1,28 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    restart: unless-stopped
+    environment:
+      ADMIN_ACCOUNTS: ${ADMIN_ACCOUNTS:-}
+      SESSION_DAYS: ${SESSION_DAYS:-30}
+      TRUST_PROXY: "1"
+    volumes:
+      - tuvi-data:/data
+
+  web:
+    build:
+      context: .
+      dockerfile: app/Dockerfile
+      args:
+        VITE_API_BASE: ${VITE_API_BASE:-}
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "${WEB_PORT:-8080}:80"
+
+volumes:
+  tuvi-data:

@@ -1,0 +1,34 @@
+/* Bát tự tứ trụ — style riêng, dùng biến màu toàn cục để hỗ trợ dark mode. */
+.bz-pillars { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 13px; min-width: 300px; }
+.bz-pillars th, .bz-pillars td { border-bottom: 1px solid var(--line); padding: 6px 3px; text-align: center; vertical-align: top; }
+.bz-pillars thead th { color: var(--ink-2); font-weight: 600; font-size: 12.5px; }
+.bz-pillars th.rh { text-align: left; color: var(--ink-2); font-weight: 600; font-size: 11.5px; width: 62px; }
+.bz-pillars .big { font-family: 'Noto Serif', serif; font-size: 22px; font-weight: 700; line-height: 1.15; }
+.bz-pillars .dm { outline: 2px solid var(--gold); outline-offset: -2px; border-radius: 8px; }
+.bz-pillars .tg { font-size: 11.5px; color: var(--ink-2); }
+.bz-pillars .hid { display: block; font-size: 11.5px; line-height: 1.35; }
+.bz-pillars .hid em { font-style: normal; color: var(--ink-2); }
+.bz-pillars .ts { font-size: 11.5px; }
+.bz-pillars .sat { display: block; font-size: 10.5px; color: var(--brand); line-height: 1.3; }
+.bz-note { border-left: 3px solid var(--gold); padding: 2px 0 2px 10px; margin: 4px 0; }
+.bz-gods { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px; }
+.bz-god { border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; background: var(--bg); }
+.bz-god .r { font-size: 12px; color: var(--ink-2); }
+.bz-god .h { font-size: 19px; font-weight: 700; font-family: 'Noto Serif', serif; }
+.bz-god.good { border-color: var(--good); }
+.bz-god.bad { border-color: var(--bad); }
+.bz-luck { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 6px; }
+.bz-luck button { border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 10px; padding: 6px 4px; font-size: 12px; text-align: center; line-height: 1.35; cursor: pointer; }
+.bz-luck button.now { background: var(--hl); border-color: var(--gold); }
+.bz-luck button.sel { outline: 2px solid var(--brand); }
+.bz-luck .n { font-weight: 700; font-size: 14px; display: block; }
+.bz-year-nav { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+.bz-year-nav h2 { margin: 0 !important; }
+.bz-rel { display: flex; flex-direction: column; gap: 6px; }
+.bz-rel > div { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; font-size: 14px; }
+.bz-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.bz-days > div { border: 1px solid var(--line); border-radius: 8px; padding: 4px 2px; text-align: center; font-size: 11px; line-height: 1.3; background: var(--bg); min-width: 0; }
+.bz-days > div.today { border-color: var(--gold); background: var(--hl); }
+.bz-days b { display: block; font-size: 12px; }
+.bz-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 3px; }
+.bz-seg { margin-bottom: 0; }
