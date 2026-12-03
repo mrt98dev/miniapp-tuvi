@@ -41,11 +41,13 @@ Bản chạy thật: `npm run build && npm start` (esbuild gói `src/` thành `d
 | POST | `/api/birth/check` `{input}` | kiểm tra ngày sinh có tồn tại |
 | GET | `/api/today` | năm âm lịch hiện tại… |
 | GET | `/api/catalog` | danh mục 13 nhóm / 86 công cụ (`src/catalog.ts`) |
+| GET | `/api/icon/<tên>.svg` | icon màu của danh mục (Fluent Emoji Flat, MIT) |
 | POST | `/api/ai/chat` `{tool, key?, q?, withFamily?, messages, stream}` | cần đăng nhập; backend tự tính ngữ cảnh |
 | * | `/api/admin/*` | chỉ quản trị viên |
 
 Công cụ: mỗi nhóm có `src/tools/<nhóm>/api.ts` xuất `handlers` (mã → `{run, context}`), gộp ở `src/tools/index.ts`. Mini-app chỉ `import type` từ đây để có kiểu dữ liệu.
 
 Danh mục công cụ khai báo ở `src/catalog.ts` — mini-app và trang quản trị đều đọc từ đây, không cần đồng bộ.
+Đổi trường `icon` thì chạy `npm run gen-icons` để sinh lại `src/icons.gen.json` (chỉ chứa icon đang dùng; test sẽ báo nếu quên).
 
 Request cùng domain với API (mini-app sau nginx) luôn được phép; danh sách **Origin được gọi API** chỉ áp dụng cho domain khác.

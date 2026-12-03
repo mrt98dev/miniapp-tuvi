@@ -1,101 +1,17 @@
-// Icon công cụ/nhóm: backend trả tên icon lucide trong danh mục, ở đây ánh xạ sang component.
-// Import tường minh để bản build chỉ chứa icon thật sự dùng.
-import {
-  AlarmClock,
-  Baby,
-  Banknote,
-  Binary,
-  Book,
-  BookHeart,
-  BookOpen,
-  Briefcase,
-  BriefcaseBusiness,
-  CalendarCheck,
-  CalendarDays,
-  CalendarRange,
-  CalendarSearch,
-  CarFront,
-  CaseSensitive,
-  Castle,
-  ChartColumn,
-  Church,
-  CircleDot,
-  CircleUser,
-  CloudMoon,
-  CloudSun,
-  Club,
-  Coins,
-  Columns4,
-  Compass,
-  Construction,
-  Flame,
-  FlameKindling,
-  Flower2,
-  Footprints,
-  Gem,
-  Gift,
-  GraduationCap,
-  Grid3x3,
-  Hammer,
-  Hand,
-  HandHeart,
-  Handshake,
-  Hash,
-  Heart,
-  HeartHandshake,
-  HeartPulse,
-  Hourglass,
-  House,
-  HousePlus,
-  Infinity,
-  KeyRound,
-  Languages,
-  Layers,
-  Leaf,
-  Link,
-  Luggage,
-  Mail,
-  MapPin,
-  Milestone,
-  Moon,
-  MoonStar,
-  Mountain,
-  MountainSnow,
-  NotebookText,
-  Orbit,
-  PartyPopper,
-  Repeat,
-  Ruler,
-  Scale,
-  ScanFace,
-  ScrollText,
-  ShieldAlert,
-  Shuffle,
-  Signature,
-  Smartphone,
-  Smile,
-  Sparkle,
-  Sparkles,
-  Star,
-  Stethoscope,
-  Store,
-  Sun,
-  Target,
-  Timer,
-  TrendingUp,
-  TriangleAlert,
-  Type,
-  User,
-  Users,
-  Wallet,
-  type LucideIcon, type LucideProps,
-} from 'lucide-react';
+// Icon màu của công cụ/nhóm (Fluent Emoji Flat): tên lấy từ danh mục, ảnh SVG do backend phục vụ.
+import { apiUrl } from '../lib/api';
 
-const ICONS: Record<string, LucideIcon> = {
-  AlarmClock, Baby, Banknote, Binary, Book, BookHeart, BookOpen, Briefcase, BriefcaseBusiness, CalendarCheck, CalendarDays, CalendarRange, CalendarSearch, CarFront, CaseSensitive, Castle, ChartColumn, Church, CircleDot, CircleUser, CloudMoon, CloudSun, Club, Coins, Columns4, Compass, Construction, Flame, FlameKindling, Flower2, Footprints, Gem, Gift, GraduationCap, Grid3x3, Hammer, Hand, HandHeart, Handshake, Hash, Heart, HeartHandshake, HeartPulse, Hourglass, House, HousePlus, Infinity, KeyRound, Languages, Layers, Leaf, Link, Luggage, Mail, MapPin, Milestone, Moon, MoonStar, Mountain, MountainSnow, NotebookText, Orbit, PartyPopper, Repeat, Ruler, Scale, ScanFace, ScrollText, ShieldAlert, Shuffle, Signature, Smartphone, Smile, Sparkle, Sparkles, Star, Stethoscope, Store, Sun, Target, Timer, TrendingUp, TriangleAlert, Type, User, Users, Wallet,
-};
-
-export default function ToolIcon({ name, size = 22, ...rest }: { name: string } & LucideProps) {
-  const Icon = ICONS[name] ?? Sparkles;
-  return <Icon size={size} strokeWidth={1.8} aria-hidden {...rest} />;
+export default function ToolIcon({ name, size = 22, className }: { name: string; size?: number; className?: string }) {
+  return (
+    <img
+      className={'tool-icon' + (className ? ' ' + className : '')}
+      src={apiUrl(`/api/icon/${encodeURIComponent(name)}.svg`)}
+      width={size}
+      height={size}
+      alt=""
+      aria-hidden
+      decoding="async"
+      draggable={false}
+    />
+  );
 }

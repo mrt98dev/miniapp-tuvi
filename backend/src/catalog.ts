@@ -77,7 +77,7 @@ export const TOOLS: ToolDef[] = [
   { id: 'bieu-do-ten', group: 'than-so-hoc', title: 'Biểu đồ tên', desc: 'Chỉ số linh hồn, nhân cách từ tên', icon: 'input-latin-letters', ready: true },
 
   // --- Luận theo chủ đề (20) ---
-  { id: 'cung-menh', group: 'chu-de', title: 'Cung Mệnh', desc: 'Tính cách, năng lực bẩm sinh', icon: 'bust-in-silhouette', ready: true },
+  { id: 'cung-menh', group: 'chu-de', title: 'Cung Mệnh', desc: 'Tính cách, năng lực bẩm sinh', icon: 'identification-card', ready: true },
   { id: 'cung-than', group: 'chu-de', title: 'Cung Thân', desc: 'Con người hành động, hậu vận', icon: 'person-standing', ready: true },
   { id: 'cung-phu-the', group: 'chu-de', title: 'Cung Phu Thê', desc: 'Hôn nhân, người bạn đời', icon: 'two-hearts', ready: true },
   { id: 'cung-tai-bach', group: 'chu-de', title: 'Cung Tài Bạch', desc: 'Cách kiếm tiền, giữ tiền', icon: 'money-bag', ready: true },

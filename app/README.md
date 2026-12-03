@@ -37,8 +37,9 @@ Chạy cả hệ thống bằng Docker: xem [`../DOCKER.md`](../DOCKER.md).
 | `src/tools/<nhóm>/` | Component hiển thị kết quả từng công cụ |
 | `src/components/` | Trang chủ, danh mục, form, khung công cụ, lá số 12 cung, Hỏi AI, Quản trị |
 
-Icon: trường `icon` trong danh mục là tên icon [lucide](https://lucide.dev/icons) (vd. `Compass`), hiển thị qua
-`src/components/ToolIcon.tsx` — icon mới phải được thêm vào bảng `ICONS` ở file đó.
+Icon công cụ/nhóm: trường `icon` trong danh mục là tên icon màu [Fluent Emoji Flat](https://icon-sets.iconify.design/fluent-emoji-flat/)
+(vd. `compass`). Backend phục vụ ảnh ở `GET /api/icon/<tên>.svg`, mini-app hiển thị qua `src/components/ToolIcon.tsx`.
+Icon giao diện (tabbar, nút quay lại, mũi tên) dùng `lucide-react`.
 
 Thêm công cụ mới: viết handler ở `backend/src/tools/<nhóm>/api.ts`, khai báo trong `backend/src/catalog.ts`
-(`ready: true`, `icon` là tên lucide), rồi tạo component trong `src/tools/<nhóm>/` và đăng ký trong `src/tools/index.tsx`.
+(`ready: true`, `icon` là tên Fluent Emoji Flat, rồi chạy `npm run gen-icons` trong `backend/`), rồi tạo component trong `src/tools/<nhóm>/` và đăng ký trong `src/tools/index.tsx`.

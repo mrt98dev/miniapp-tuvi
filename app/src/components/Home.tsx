@@ -1,11 +1,9 @@
 import { useState } from 'react';
 import { go } from '../lib/nav';
 import { loadHistory, removeHistory } from '../lib/params';
-import { getActiveProfile, listProfiles } from '../lib/profiles';
 import { GroupGrid, ToolCard } from './Catalog';
 import { SAMPLE_QUESTIONS } from './AskAi';
-import { TOOLS } from '../tools/registry';
-import { ChevronRight } from 'lucide-react';
+import { TOOLS, findTool } from '../tools/registry';
 import ToolIcon from './ToolIcon';
 
 const FEATURED = ['la-so-tu-vi', 'tu-vi-tron-doi', 'bat-tu', 'xem-van-han-nam', 'tu-vi-hang-ngay', 'than-so-hoc'];
@@ -13,32 +11,9 @@ const FEATURED = ['la-so-tu-vi', 'tu-vi-tron-doi', 'bat-tu', 'xem-van-han-nam', 
 export default function Home() {
   const [history, setHistory] = useState(loadHistory);
   const [ask, setAsk] = useState('');
-  const activeProfile = getActiveProfile();
-  const profileCount = listProfiles().length;
 
   return (
     <div className="page">
-      {/* Profile bar */}
-      <section className="profile-card" onClick={() => go('#/ho-so')} role="button" tabIndex={0} style={{ cursor: 'pointer' }}>
-        <div className="p-info">
-          {activeProfile ? (
-            <>
-              <div className="p-name">{activeProfile.name}</div>
-              <div className="p-detail">
-                {activeProfile.gender === 'nam' ? 'Nam' : 'Nữ'} · {activeProfile.day}/{activeProfile.month}/{activeProfile.year}
-                {profileCount > 1 && ` · +${profileCount - 1} người thân`}
-              </div>
-            </>
-          ) : (
-            <>
-              <div className="p-name">Thêm hồ sơ</div>
-              <div className="p-detail">Lưu thông tin để dùng nhanh ở mọi công cụ</div>
-            </>
-          )}
-        </div>
-        <ChevronRight size={20} style={{ color: 'var(--ink-2)', flex: 'none' }} aria-hidden />
-      </section>
-
       <section className="hero">
         <h2>Khám phá vận mệnh cùng AI</h2>
         <p>Hỏi bằng lời của bạn — AI đọc hồ sơ, kết hợp tử vi, bát tự, thần số học, xem ngày để trả lời.</p>
@@ -60,10 +35,10 @@ export default function Home() {
       </section>
 
       <section className="quick-row">
-        <button className="quick" onClick={() => go('#/tu-vi')}><span className="q-icon"><ToolIcon name="Orbit" size={22} /></span>Lập lá số</button>
-        <button className="quick" onClick={() => go('#/cc/xem-ngay')}><span className="q-icon"><ToolIcon name="CalendarDays" size={22} /></span>Xem ngày</button>
-        <button className="quick" onClick={() => go('#/cc/tarot')}><span className="q-icon"><ToolIcon name="Sparkle" size={22} /></span>Tarot</button>
-        <button className="quick" onClick={() => go('#/cc/xin-xam')}><span className="q-icon"><ToolIcon name="Shuffle" size={22} /></span>Xin xăm</button>
+        <button className="quick" onClick={() => go('#/tu-vi')}><span className="q-icon"><ToolIcon name={findTool('la-so-tu-vi')?.icon ?? ''} size={26} /></span>Lập lá số</button>
+        <button className="quick" onClick={() => go('#/cc/xem-ngay')}><span className="q-icon"><ToolIcon name={findTool('xem-ngay')?.icon ?? ''} size={26} /></span>Xem ngày</button>
+        <button className="quick" onClick={() => go('#/cc/tarot')}><span className="q-icon"><ToolIcon name={findTool('tarot')?.icon ?? ''} size={26} /></span>Tarot</button>
+        <button className="quick" onClick={() => go('#/cc/xin-xam')}><span className="q-icon"><ToolIcon name={findTool('xin-xam')?.icon ?? ''} size={26} /></span>Xin xăm</button>
       </section>
 
       {history.length > 0 && (
