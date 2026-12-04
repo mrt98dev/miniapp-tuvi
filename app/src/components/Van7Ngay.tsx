@@ -61,8 +61,13 @@ function sample(segs: [Pt, Pt, Pt, Pt][]): Pt[] {
 }
 
 type Box = { x0: number; y0: number; x1: number; y1: number };
-/** Cỡ chữ nhãn mốc, tính bằng px trên màn hình (cố định dù biểu đồ co giãn theo bề ngang). */
-const LABEL_PX = 10;
+/**
+ * Kích thước tính bằng px trên màn hình, không phóng theo bề ngang biểu đồ: chữ nhãn mốc (nhích nhẹ từ 10 lên 11px
+ * khi biểu đồ rộng) và bán kính chấm điểm (thường / đang chọn).
+ */
+const labelPx = (chartPx: number) => Math.min(11, Math.max(10, chartPx / 40));
+const DOT_PX = 4.5;
+const DOT_ON_PX = 6.5;
 const labelWidth = (t: string, font: number) => t.length * font * 0.78 + 4 * (font / 9);
 const dist = (p: Pt, b: Box) => Math.hypot(Math.max(b.x0 - p[0], 0, p[0] - b.x1), Math.max(b.y0 - p[1], 0, p[1] - b.y1));
 const overlap = (a: Box, b: Box) => a.x0 < b.x1 + 4 && b.x0 < a.x1 + 4 && a.y0 < b.y1 + 2 && b.y0 < a.y1 + 2;
@@ -71,21 +76,21 @@ const overlap = (a: Box, b: Box) => a.x0 < b.x1 + 4 && b.x0 < a.x1 + 4 && a.y0 <
  * Chọn chỗ đặt nhãn mốc (sát trên hoặc dưới đường kẻ mốc) sao cho xa đường cong và các điểm nhất.
  * Ưu tiên hai đầu khung; giữa khung chỉ dùng khi hai đầu bị đường cong che.
  */
-function placeLabel(text: string, ry: number, curve: Pt[], dots: Pt[], taken: Box[], preferBelow: boolean, font: number): Box {
+function placeLabel(text: string, ry: number, curve: Pt[], dots: Pt[], taken: Box[], preferBelow: boolean, font: number, dotR: number): Box {
   const w = labelWidth(text, font);
   const h = font + 1;
   const xs = [PX, W - PX - w];
   for (let v = PX + 4; v < W - PX - w; v += 4) xs.push(v);
   // Sát đường mốc trước; nếu không còn chỗ thì lùi xa thêm một chút.
   const near = preferBelow ? [ry + 2, ry - 2 - h] : [ry - 2 - h, ry + 2];
-  const ys = [...near, ...[6, 10, 14, 20, 26, 32].flatMap((o) => (preferBelow ? [ry + o, ry - o - h] : [ry - o - h, ry + o]))];
+  const ys = [...near, ...[6, 10, 14, 20, 26, 32, 40, 48].flatMap((o) => (preferBelow ? [ry + o, ry - o - h] : [ry - o - h, ry + o]))];
   let best: Box | null = null;
   let bestScore = -Infinity;
   xs.forEach((x0, xi) => {
     ys.forEach((y0, yi) => {
       const b = { x0, y0: Math.max(0, Math.min(H - h, y0)), x1: x0 + w, y1: Math.max(0, Math.min(H - h, y0)) + h };
       if (taken.some((t) => overlap(t, b))) return;
-      const clear = Math.min(...curve.map((p) => dist(p, b)), ...dots.map((p) => dist(p, b) - 6));
+      const clear = Math.min(...curve.map((p) => dist(p, b)), ...dots.map((p) => dist(p, b) - dotR));
       // Đủ thoáng (≥ 3) thì xét ưu tiên: hai đầu trước, rồi phía ưu tiên trên/dưới.
       const score = Math.min(clear, 3) * 100 - (xi < 2 ? 0 : 20) - yi * 4 + clear * 0.01;
       if (score > bestScore) {
@@ -110,7 +115,7 @@ function Chart({ r, sel, onSel, y, inRange }: { r: Data; sel: number; onSel: (i:
     ro.observe(el);
     return () => ro.disconnect();
   }, []);
-  const font = LABEL_PX * unit;
+  const font = labelPx(W / unit) * unit;
   const pts = r.days.map((d, i) => [x(i), y(d.score)] as Pt);
   const segs = segments(pts);
   const line = pathOf(segs);
@@ -121,7 +126,7 @@ function Chart({ r, sel, onSel, y, inRange }: { r: Data; sel: number; onSel: (i:
     { cls: 'bad', text: 'Cẩn trọng', v: r.carefulAt, below: true },
   ];
   for (const m of marks)
-    if (inRange(m.v)) labels.push({ cls: m.cls, text: m.text, b: placeLabel(m.text.toUpperCase(), y(m.v), curve, pts, labels.map((l) => l.b), m.below, font) });
+    if (inRange(m.v)) labels.push({ cls: m.cls, text: m.text, b: placeLabel(m.text.toUpperCase(), y(m.v), curve, pts, labels.map((l) => l.b), m.below, font, DOT_ON_PX * unit) });
   return (
     <svg ref={ref} className="v7-chart" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={r.aria}>
       <defs>
@@ -146,7 +151,7 @@ function Chart({ r, sel, onSel, y, inRange }: { r: Data; sel: number; onSel: (i:
           key={d.iso}
           cx={x(i)}
           cy={y(d.score)}
-          r={i === sel ? 6 : 4}
+          r={(i === sel ? DOT_ON_PX : DOT_PX) * unit}
           className={`v7-dot ${d.level}${i === sel ? ' on' : ''}`}
           onClick={() => onSel(i)}
         />
