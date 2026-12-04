@@ -6,7 +6,7 @@ import { encodeInput, saveHistory } from '../lib/params';
 import { go } from '../lib/nav';
 import { useTool } from '../lib/useTool';
 import ChartGrid from './ChartGrid';
-import PalaceSheet from './PalaceSheet';
+import PalaceRead from './PalaceRead';
 import Score from './Score';
 import AiReading from './AiReading';
 import ToolStatus from './ToolStatus';
@@ -35,12 +35,21 @@ export default function ChartPage({ input, qs }: { input: BirthInput; qs: string
 
 function ChartView({ input, qs, data }: { input: BirthInput; qs: string; data: Data }) {
   const [tab, setTab] = useState<Tab>('laso');
-  const [selected, setSelected] = useState<number | null>(null);
+  // Cung đang xem (tô vàng, kèm tam phương tứ chính): mặc định cung Mệnh như trang gốc.
+  const [selected, setSelected] = useState<number>(data.chart.menhIndex);
   const [copied, setCopied] = useState(false);
 
   const { chart, reading } = data;
-  const sheet = selected !== null ? reading.palaces.find((r) => r.palace.index === selected) : null;
+  const pos = Math.max(0, reading.palaces.findIndex((r) => r.palace.index === selected));
+  const step = (d: number) => setSelected(reading.palaces[(pos + d + 12) % 12].palace.index);
   const tamPhuong = data.palaces.map((x) => x.tp);
+  const keyStars = data.palaces.map((x) => x.key);
+  // Từ tab Vận hạn: chọn cung rồi về tab Lá số để đọc nhanh.
+  const openPalace = (i: number) => {
+    setSelected(i);
+    setTab('laso');
+    window.scrollTo({ top: 0 });
+  };
 
   const setViewYear = (y: number) => go('#/la-so?' + encodeInput({ ...input, viewYear: y }));
   const share = async () => {
@@ -75,8 +84,8 @@ function ChartView({ input, qs, data }: { input: BirthInput; qs: string; data: D
 
         {tab === 'laso' && (
           <>
-            <ChartGrid chart={chart} tamPhuong={tamPhuong} selected={selected} onSelect={setSelected} />
-            <p className="hint" style={{ margin: 0 }}>Chạm vào một cung để xem chi tiết sao và luận giải; các cung tô nhạt là tam phương tứ chính.</p>
+            <ChartGrid chart={chart} tamPhuong={tamPhuong} keyStars={keyStars} selected={selected} onSelect={setSelected} />
+            <PalaceRead reading={reading.palaces[pos]} info={data.palaces[selected]} onPrev={() => step(-1)} onNext={() => step(1)} />
             <div className="row-2 no-print">
               <button className="btn ghost" onClick={share}>{copied ? 'Đã chép link ✓' : 'Chia sẻ lá số'}</button>
               <button className="btn ghost" onClick={() => window.print()}>In / lưu PDF</button>
@@ -161,9 +170,7 @@ function ChartView({ input, qs, data }: { input: BirthInput; qs: string; data: D
                     key={d.palace.index}
                     className={'tl-row' + (d.isCurrent ? ' now' : '')}
                     style={{ border: 0, background: d.isCurrent ? undefined : 'transparent', textAlign: 'left', color: 'inherit' }}
-                    onClick={() => {
-                      setSelected(d.palace.index);
-                    }}
+                    onClick={() => openPalace(d.palace.index)}
                   >
                     <span>{d.palace.daiHan.from}–{d.palace.daiHan.to}</span>
                     <span>
@@ -199,7 +206,6 @@ function ChartView({ input, qs, data }: { input: BirthInput; qs: string; data: D
           query={qs}
         />
       </div>
-      {sheet && selected !== null && <PalaceSheet chart={chart} reading={sheet} info={data.palaces[selected]} onClose={() => setSelected(null)} />}
     </>
   );
 }

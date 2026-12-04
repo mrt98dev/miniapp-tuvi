@@ -12,6 +12,14 @@ import { CHU_DE_TOPICS, chuDe, chuDeContext, type ChuDeResult, type ChuDeTopic }
 
 /* ---------------- Lá số 12 cung ---------------- */
 
+const KEY_STARS = new Set([...LUC_CAT, ...LUC_SAT, 'Thiên Mã']);
+const MENH_VCD = {
+  meaning:
+    'Mệnh vô chính diệu là Mệnh không có chính tinh tọa thủ. Người có Mệnh này thường linh hoạt, dễ thích nghi, chịu ảnh hưởng nhiều của môi trường, người xung quanh và các phụ tinh trong cung; tính cách định hình rõ dần theo trải nghiệm.',
+  advice:
+    'Nên chọn môi trường và người đồng hành tốt, đặt mục tiêu rõ ràng để không bị cuốn theo hoàn cảnh. Chính tinh mượn từ cung xung chiếu chỉ để tham khảo, cần xét thêm phụ tinh và tam phương tứ chính.',
+};
+
 function laSo(input: BirthInput) {
   const { chart, reading } = computeTuVi(input);
   const P = chart.palaces;
@@ -35,6 +43,24 @@ function laSo(input: BirthInput) {
           keywords: info?.keywords.join(' · ') ?? '',
         };
       }),
+      /** Sao quan trọng hiện gọn trong ô lá số (lục cát, lục sát, Thiên Mã), kèm hóa nếu có. */
+      key: [...p.catTinh, ...p.hungTinh]
+        .filter((s) => KEY_STARS.has(s.name))
+        .map((s) => ({ name: s.name, hung: s.kind === 'hung', hoa: s.hoa ? s.hoa.replace('Hóa ', '') : null })),
+      /** Tạp diệu: phụ tinh còn lại (dòng cuối của "Đọc nhanh cung này"). */
+      minor: [...p.catTinh, ...p.hungTinh].filter((s) => s.kind !== 'hoa' && !KEY_STARS.has(s.name)).map((s) => s.name),
+      /**
+       * Nét khái quát chính tinh — chỉ ở cung Mệnh, như trang gốc. Mệnh vô chính diệu thì mượn chính tinh
+       * cung xung chiếu, đánh dấu borrowed ("mượn để tham khảo") và thu gọn mặc định.
+       */
+      profiles: p.index === chart.menhIndex
+        ? r.mainStars.flatMap((n) => {
+            const info = MAIN_STARS[n];
+            return info ? [{ name: n, borrowed: r.borrowed, nature: info.nature, bright: info.bright, dark: info.dark }] : [];
+          })
+        : [],
+      /** Ghi chú riêng khi Mệnh vô chính diệu. */
+      vcdNote: p.index === chart.menhIndex && p.chinhTinh.length === 0 ? MENH_VCD : null,
       /** Phụ tinh trong cung (bỏ sao hóa). */
       aux: [...p.catTinh, ...p.hungTinh]
         .filter((s) => s.kind !== 'hoa')
@@ -49,7 +75,7 @@ function laSo(input: BirthInput) {
     chart,
     reading,
     palaces,
-    historyLabel: `${c.name} — ${c.solar.day}/${c.solar.month}/${c.solar.year} (${c.canChi.year}, ${c.amDuong})`,
+    historyLabel: `${c.name} — ${c.solar.day}/${c.solar.month}/${c.solar.year} giờ ${CHI[c.hourChi]} (${c.canChi.year}, ${c.amDuong})`,
   };
 }
 

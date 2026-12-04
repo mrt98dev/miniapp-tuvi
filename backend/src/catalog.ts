@@ -1,4 +1,6 @@
-// Danh mục công cụ — 13 nhóm, 86 công cụ (bố cục tham khảo boingay.com/cong-cu).
+// Danh mục công cụ — 10 nhóm, 55 công cụ hiển thị, như trang Công cụ trong app gốc (boingay.com/app/cong-cu).
+// Các công cụ con đã gộp vào công cụ khác (tử vi tuần/tháng/năm, chủ đề thần số học, luận theo chủ đề) vẫn chạy
+// qua liên kết #/cc/<id> nhưng đánh dấu `hidden` để không hiện trong danh mục.
 // Nguồn duy nhất: mini-app tải qua GET /api/catalog, trang quản trị dùng cho prompt/nhật ký.
 // `ready: true` là công cụ đã chạy được; còn lại hiển thị "Sắp có".
 
@@ -25,14 +27,13 @@ export interface ToolDef {
   hot?: boolean;
   /** Đường dẫn riêng (mặc định #/cc/<id>). */
   href?: string;
+  /** Không hiện trong danh mục / gợi ý (đã gộp vào công cụ khác như trang gốc), vẫn mở được qua liên kết. */
+  hidden?: boolean;
 }
 
 export const GROUPS: ToolGroup[] = [
   { id: 'tu-vi', title: 'Tử vi', icon: 'yin-yang', desc: 'Lá số, bát tự, vận khí, cân xương' },
-  { id: 'tu-vi-theo-ky', title: 'Tử vi theo kỳ', icon: 'spiral-calendar', desc: 'Tuần, tháng, năm theo 12 con giáp' },
   { id: 'van-han', title: 'Vận hạn', icon: 'warning', desc: 'Sao chiếu mệnh, Tam Tai, Thái Tuế, Kim Lâu' },
-  { id: 'than-so-hoc', title: 'Thần số học', icon: 'input-numbers', desc: 'Con số chủ đạo, biểu đồ ngày sinh' },
-  { id: 'chu-de', title: 'Luận theo chủ đề', icon: 'open-book', desc: 'Từng cung, tài vận, tình duyên, dụng thần' },
   { id: 'gieo-que', title: 'Bói bài & gieo quẻ', icon: 'flower-playing-cards', desc: 'Kinh Dịch, xin xăm, mai hoa' },
   { id: 'xem-ngay', title: 'Xem ngày', icon: 'calendar', desc: 'Ngày tốt xấu, cưới hỏi, khai trương' },
   { id: 'tarot', title: 'Tarot', icon: 'crystal-ball', desc: 'Rút bài theo chủ đề' },
@@ -44,7 +45,7 @@ export const GROUPS: ToolGroup[] = [
 ];
 
 export const TOOLS: ToolDef[] = [
-  // --- Tử vi (9) ---
+  // --- Tử vi (10) ---
   { id: 'la-so-tu-vi', group: 'tu-vi', title: 'Lập lá số tử vi', short: 'Lập lá số', desc: 'An sao 12 cung, luận giải từng cung', icon: 'yin-yang', ready: true, hot: true, href: '#/tu-vi' },
   { id: 'tu-vi-tron-doi', group: 'tu-vi', title: 'Tử vi trọn đời', desc: 'Bản luận giải tổng hợp trọn đời', icon: 'scroll', ready: true },
   { id: 'luan-van-menh', group: 'tu-vi', title: 'Luận vận mệnh', desc: 'Nạp âm, ba trụ, số chủ đạo — không cần giờ sinh', icon: 'herb', ready: true },
@@ -53,12 +54,13 @@ export const TOOLS: ToolDef[] = [
   { id: 'van-khi', group: 'tu-vi', title: 'Vận khí', desc: 'Vận khí hôm nay, tháng này, năm nay', icon: 'sun-behind-cloud', ready: true },
   { id: 'doan-gio-sinh', group: 'tu-vi', title: 'Đoán giờ sinh', desc: 'Gợi ý giờ sinh khi không nhớ rõ', icon: 'hourglass-not-done', ready: true },
   { id: 'can-xuong', group: 'tu-vi', title: 'Cân xương tính số', desc: 'Tính lượng chỉ theo năm, tháng, ngày, giờ', icon: 'balance-scale', ready: true },
-  { id: 'tu-vi-hang-ngay', group: 'tu-vi', title: 'Tử vi hằng ngày', desc: 'Vận trình hôm nay của 12 con giáp', icon: 'sun', ready: true },
+  { id: 'tu-vi-hang-ngay', group: 'tu-vi', title: 'Tử vi hằng ngày', desc: 'Hôm nay, tuần, tháng, năm theo 12 con giáp', icon: 'sun', ready: true },
+  { id: 'than-so-hoc', group: 'tu-vi', title: 'Thần số học', short: 'Thần số học', desc: 'Con số chủ đạo từ ngày sinh và họ tên', icon: 'input-numbers', ready: true, hot: true },
 
-  // --- Tử vi theo kỳ (3) ---
-  { id: 'tu-vi-tuan', group: 'tu-vi-theo-ky', title: 'Tử vi tuần', desc: 'Vận trình tuần này theo con giáp', icon: 'keycap-7', ready: true },
-  { id: 'tu-vi-thang', group: 'tu-vi-theo-ky', title: 'Tử vi tháng', desc: 'Vận trình tháng này theo con giáp', icon: 'full-moon', ready: true },
-  { id: 'tu-vi-nam', group: 'tu-vi-theo-ky', title: 'Tử vi năm', desc: 'Tổng quan cả năm theo con giáp', icon: 'fireworks', ready: true },
+  // --- Gộp trong "Tử vi hằng ngày" (ẩn khỏi danh mục) ---
+  { id: 'tu-vi-tuan', group: 'tu-vi', title: 'Tử vi tuần', desc: 'Vận trình tuần này theo con giáp', icon: 'keycap-7', ready: true, hidden: true },
+  { id: 'tu-vi-thang', group: 'tu-vi', title: 'Tử vi tháng', desc: 'Vận trình tháng này theo con giáp', icon: 'full-moon', ready: true, hidden: true },
+  { id: 'tu-vi-nam', group: 'tu-vi', title: 'Tử vi năm', desc: 'Tổng quan cả năm theo con giáp', icon: 'fireworks', ready: true, hidden: true },
 
   // --- Vận hạn (5) ---
   { id: 'xem-van-han-nam', group: 'van-han', title: 'Xem vận hạn năm', desc: 'Sao chiếu mệnh, hạn, Thái Tuế, Tam Tai', icon: 'glowing-star', ready: true, hot: true },
@@ -67,38 +69,37 @@ export const TOOLS: ToolDef[] = [
   { id: 'han-kim-lau', group: 'van-han', title: 'Hạn Kim Lâu', desc: 'Tuổi cưới hỏi, làm nhà có phạm Kim Lâu', icon: 'japanese-castle', ready: true },
   { id: 'han-hoang-oc', group: 'van-han', title: 'Hạn Hoang Ốc', desc: 'Tuổi làm nhà theo 6 cung Hoang Ốc', icon: 'derelict-house', ready: true },
 
-  // --- Thần số học (9) ---
-  { id: 'than-so-hoc', group: 'than-so-hoc', title: 'Thần số học', short: 'Thần số học', desc: 'Toàn bộ chỉ số theo ngày sinh và tên', icon: 'input-numbers', ready: true, hot: true },
-  { id: 'con-so-chu-dao', group: 'than-so-hoc', title: 'Con số chủ đạo', desc: 'Số đường đời từ ngày sinh', icon: 'keycap-1', ready: true },
-  { id: 'bieu-do-ngay-sinh', group: 'than-so-hoc', title: 'Biểu đồ ngày sinh', desc: 'Lưới Pythagoras và mũi tên', icon: 'abacus', ready: true },
-  { id: 'nam-ca-nhan', group: 'than-so-hoc', title: 'Năm cá nhân', desc: 'Chu kỳ 9 năm của bạn', icon: 'repeat-button', ready: true },
-  { id: 'thang-ca-nhan', group: 'than-so-hoc', title: 'Tháng cá nhân', desc: 'Năng lượng tháng này', icon: 'spiral-calendar', ready: true },
-  { id: 'ngay-ca-nhan', group: 'than-so-hoc', title: 'Ngày cá nhân', desc: 'Con số của ngày hôm nay', icon: 'round-pushpin', ready: true },
-  { id: 'dinh-cao-cuoc-doi', group: 'than-so-hoc', title: 'Đỉnh cao cuộc đời', desc: '4 đỉnh cao và thời điểm', icon: 'snow-capped-mountain', ready: true },
-  { id: 'thu-thach-cuoc-doi', group: 'than-so-hoc', title: 'Thử thách cuộc đời', desc: '4 thử thách cần vượt qua', icon: 'person-climbing', ready: true },
-  { id: 'bieu-do-ten', group: 'than-so-hoc', title: 'Biểu đồ tên', desc: 'Chỉ số linh hồn, nhân cách từ tên', icon: 'input-latin-letters', ready: true },
+  // --- Gộp trong "Thần số học" (ẩn khỏi danh mục) ---
+  { id: 'con-so-chu-dao', group: 'tu-vi', title: 'Con số chủ đạo', desc: 'Số đường đời từ ngày sinh', icon: 'keycap-1', ready: true, hidden: true },
+  { id: 'bieu-do-ngay-sinh', group: 'tu-vi', title: 'Biểu đồ ngày sinh', desc: 'Lưới Pythagoras và mũi tên', icon: 'abacus', ready: true, hidden: true },
+  { id: 'nam-ca-nhan', group: 'tu-vi', title: 'Năm cá nhân', desc: 'Chu kỳ 9 năm của bạn', icon: 'repeat-button', ready: true, hidden: true },
+  { id: 'thang-ca-nhan', group: 'tu-vi', title: 'Tháng cá nhân', desc: 'Năng lượng tháng này', icon: 'spiral-calendar', ready: true, hidden: true },
+  { id: 'ngay-ca-nhan', group: 'tu-vi', title: 'Ngày cá nhân', desc: 'Con số của ngày hôm nay', icon: 'round-pushpin', ready: true, hidden: true },
+  { id: 'dinh-cao-cuoc-doi', group: 'tu-vi', title: 'Đỉnh cao cuộc đời', desc: '4 đỉnh cao và thời điểm', icon: 'snow-capped-mountain', ready: true, hidden: true },
+  { id: 'thu-thach-cuoc-doi', group: 'tu-vi', title: 'Thử thách cuộc đời', desc: '4 thử thách cần vượt qua', icon: 'person-climbing', ready: true, hidden: true },
+  { id: 'bieu-do-ten', group: 'tu-vi', title: 'Biểu đồ tên', desc: 'Chỉ số linh hồn, nhân cách từ tên', icon: 'input-latin-letters', ready: true, hidden: true },
 
-  // --- Luận theo chủ đề (20) ---
-  { id: 'cung-menh', group: 'chu-de', title: 'Cung Mệnh', desc: 'Tính cách, năng lực bẩm sinh', icon: 'identification-card', ready: true },
-  { id: 'cung-than', group: 'chu-de', title: 'Cung Thân', desc: 'Con người hành động, hậu vận', icon: 'person-standing', ready: true },
-  { id: 'cung-phu-the', group: 'chu-de', title: 'Cung Phu Thê', desc: 'Hôn nhân, người bạn đời', icon: 'two-hearts', ready: true },
-  { id: 'cung-tai-bach', group: 'chu-de', title: 'Cung Tài Bạch', desc: 'Cách kiếm tiền, giữ tiền', icon: 'money-bag', ready: true },
-  { id: 'cung-quan-loc', group: 'chu-de', title: 'Cung Quan Lộc', desc: 'Sự nghiệp, công danh', icon: 'briefcase', ready: true },
-  { id: 'cung-dien-trach', group: 'chu-de', title: 'Cung Điền Trạch', desc: 'Nhà cửa, bất động sản', icon: 'house-with-garden', ready: true },
-  { id: 'cung-tu-tuc', group: 'chu-de', title: 'Cung Tử Tức', desc: 'Con cái, hậu duệ', icon: 'baby', ready: true },
-  { id: 'cung-phuc-duc', group: 'chu-de', title: 'Cung Phúc Đức', desc: 'Phúc phần, đời sống tinh thần', icon: 'folded-hands', ready: true },
-  { id: 'dai-van', group: 'chu-de', title: 'Đại vận 10 năm', desc: 'Luận đại hạn hiện tại và kế tiếp', icon: 'keycap-10', ready: true },
-  { id: 'tieu-van', group: 'chu-de', title: 'Tiểu vận, lưu niên', desc: 'Vận hạn năm nay trên lá số', icon: 'tear-off-calendar', ready: true },
-  { id: 'tai-van', group: 'chu-de', title: 'Tài vận', desc: 'Tiền bạc qua Tài – Phúc – Điền', icon: 'coin', ready: true },
-  { id: 'tinh-duyen', group: 'chu-de', title: 'Tình duyên', desc: 'Đào hoa, hôn nhân, thời điểm', icon: 'red-heart', ready: true },
-  { id: 'cong-danh', group: 'chu-de', title: 'Công danh', desc: 'Học hành, thi cử, thăng tiến', icon: 'graduation-cap', ready: true },
-  { id: 'gia-dao-con-cai', group: 'chu-de', title: 'Gia đạo, con cái', desc: 'Cha mẹ, anh em, con cái', icon: 'houses', ready: true },
-  { id: 'suc-khoe', group: 'chu-de', title: 'Sức khỏe', desc: 'Cung Tật Ách và lời khuyên', icon: 'stethoscope', ready: true },
-  { id: 'dung-than', group: 'chu-de', title: 'Dụng thần', desc: 'Ngũ hành cần bổ sung trong bát tự', icon: 'bullseye', ready: true },
-  { id: 'hy-ky-than', group: 'chu-de', title: 'Hỷ thần, kỵ thần', desc: 'Hành nên dùng và nên tránh', icon: 'balance-scale', ready: true },
-  { id: 'vuong-suy-ngu-hanh', group: 'chu-de', title: 'Vượng suy ngũ hành', desc: 'Nhật chủ mạnh hay yếu', icon: 'bar-chart', ready: true },
-  { id: 'ngu-hanh-ban-menh', group: 'chu-de', title: 'Ngũ hành bản mệnh', desc: 'Mệnh nạp âm và màu, hướng hợp', icon: 'fire', ready: true },
-  { id: 'thien-can-dia-chi', group: 'chu-de', title: 'Thiên can địa chi', desc: 'Giải nghĩa can chi trong tứ trụ', icon: 'ox', ready: true },
+  // --- Luận theo chủ đề: đã có trong lá số / bát tự (ẩn khỏi danh mục, vẫn dùng cho AI gợi ý) ---
+  { id: 'cung-menh', group: 'tu-vi', title: 'Cung Mệnh', desc: 'Tính cách, năng lực bẩm sinh', icon: 'identification-card', ready: true, hidden: true },
+  { id: 'cung-than', group: 'tu-vi', title: 'Cung Thân', desc: 'Con người hành động, hậu vận', icon: 'person-standing', ready: true, hidden: true },
+  { id: 'cung-phu-the', group: 'tu-vi', title: 'Cung Phu Thê', desc: 'Hôn nhân, người bạn đời', icon: 'two-hearts', ready: true, hidden: true },
+  { id: 'cung-tai-bach', group: 'tu-vi', title: 'Cung Tài Bạch', desc: 'Cách kiếm tiền, giữ tiền', icon: 'money-bag', ready: true, hidden: true },
+  { id: 'cung-quan-loc', group: 'tu-vi', title: 'Cung Quan Lộc', desc: 'Sự nghiệp, công danh', icon: 'briefcase', ready: true, hidden: true },
+  { id: 'cung-dien-trach', group: 'tu-vi', title: 'Cung Điền Trạch', desc: 'Nhà cửa, bất động sản', icon: 'house-with-garden', ready: true, hidden: true },
+  { id: 'cung-tu-tuc', group: 'tu-vi', title: 'Cung Tử Tức', desc: 'Con cái, hậu duệ', icon: 'baby', ready: true, hidden: true },
+  { id: 'cung-phuc-duc', group: 'tu-vi', title: 'Cung Phúc Đức', desc: 'Phúc phần, đời sống tinh thần', icon: 'folded-hands', ready: true, hidden: true },
+  { id: 'dai-van', group: 'tu-vi', title: 'Đại vận 10 năm', desc: 'Luận đại hạn hiện tại và kế tiếp', icon: 'keycap-10', ready: true, hidden: true },
+  { id: 'tieu-van', group: 'tu-vi', title: 'Tiểu vận, lưu niên', desc: 'Vận hạn năm nay trên lá số', icon: 'tear-off-calendar', ready: true, hidden: true },
+  { id: 'tai-van', group: 'tu-vi', title: 'Tài vận', desc: 'Tiền bạc qua Tài – Phúc – Điền', icon: 'coin', ready: true, hidden: true },
+  { id: 'tinh-duyen', group: 'tu-vi', title: 'Tình duyên', desc: 'Đào hoa, hôn nhân, thời điểm', icon: 'red-heart', ready: true, hidden: true },
+  { id: 'cong-danh', group: 'tu-vi', title: 'Công danh', desc: 'Học hành, thi cử, thăng tiến', icon: 'graduation-cap', ready: true, hidden: true },
+  { id: 'gia-dao-con-cai', group: 'tu-vi', title: 'Gia đạo, con cái', desc: 'Cha mẹ, anh em, con cái', icon: 'houses', ready: true, hidden: true },
+  { id: 'suc-khoe', group: 'tu-vi', title: 'Sức khỏe', desc: 'Cung Tật Ách và lời khuyên', icon: 'stethoscope', ready: true, hidden: true },
+  { id: 'dung-than', group: 'tu-vi', title: 'Dụng thần', desc: 'Ngũ hành cần bổ sung trong bát tự', icon: 'bullseye', ready: true, hidden: true },
+  { id: 'hy-ky-than', group: 'tu-vi', title: 'Hỷ thần, kỵ thần', desc: 'Hành nên dùng và nên tránh', icon: 'balance-scale', ready: true, hidden: true },
+  { id: 'vuong-suy-ngu-hanh', group: 'tu-vi', title: 'Vượng suy ngũ hành', desc: 'Nhật chủ mạnh hay yếu', icon: 'bar-chart', ready: true, hidden: true },
+  { id: 'ngu-hanh-ban-menh', group: 'tu-vi', title: 'Ngũ hành bản mệnh', desc: 'Mệnh nạp âm và màu, hướng hợp', icon: 'fire', ready: true, hidden: true },
+  { id: 'thien-can-dia-chi', group: 'tu-vi', title: 'Thiên can địa chi', desc: 'Giải nghĩa can chi trong tứ trụ', icon: 'ox', ready: true, hidden: true },
 
   // --- Bói bài và gieo quẻ (6) ---
   { id: 'boi-bai-tay', group: 'gieo-que', title: 'Bói bài tây', desc: 'Bộ 52 lá', icon: 'joker', ready: true },

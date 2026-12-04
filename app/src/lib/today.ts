@@ -6,6 +6,8 @@ export interface Today {
   lunarYear: number;
   date: string;
   text: string;
+  /** Dòng chào đầu trang chủ, theo giờ Việt Nam. */
+  greeting?: { date: string; hello: string; lunar: string };
 }
 
 let cached: Today | null = null;

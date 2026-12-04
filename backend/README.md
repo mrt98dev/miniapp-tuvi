@@ -49,7 +49,7 @@ Bản chạy thật: `npm run build && npm start` (esbuild gói `src/` thành `d
 | POST | `/api/tool/<key>` `{q, extra?}` | chạy công cụ với query của trang → `{data}` |
 | POST | `/api/birth/check` `{input}` | kiểm tra ngày sinh có tồn tại |
 | GET | `/api/today` | năm âm lịch hiện tại… |
-| GET | `/api/catalog` | danh mục 13 nhóm / 86 công cụ (`src/catalog.ts`) + `homeDefault` (gợi ý mặc định khi chưa đăng nhập) |
+| GET | `/api/catalog` | danh mục 10 nhóm / 55 công cụ hiển thị, kèm công cụ con đã gộp (`hidden`) (`src/catalog.ts`) + `homeDefault` (gợi ý mặc định khi chưa đăng nhập) |
 | GET | `/api/icon/<tên>.svg` | icon màu của danh mục (Fluent Emoji Flat, MIT) |
 | POST | `/api/ai/chat` `{tool, key?, q?, withFamily?, messages, stream}` | cần đăng nhập; backend tự tính ngữ cảnh |
 | * | `/api/admin/*` | chỉ quản trị viên |

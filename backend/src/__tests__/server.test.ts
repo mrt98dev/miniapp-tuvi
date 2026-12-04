@@ -245,9 +245,10 @@ describe('API công cụ', () => {
   it('trả danh mục công cụ cho mini-app', async () => {
     const r = await call('/api/catalog');
     expect(r.status).toBe(200);
-    const c = (await r.json()) as { groups: { id: string }[]; tools: { id: string; group: string }[] };
-    expect(c.groups).toHaveLength(13);
-    expect(c.tools).toHaveLength(86);
+    const c = (await r.json()) as { groups: { id: string }[]; tools: { id: string; group: string; hidden?: boolean }[] };
+    // Như trang Công cụ trong app gốc: 10 nhóm, 55 công cụ hiển thị (công cụ con đã gộp thì ẩn).
+    expect(c.groups).toHaveLength(10);
+    expect(c.tools.filter((t) => !t.hidden)).toHaveLength(55);
     const groupIds = new Set(c.groups.map((g) => g.id));
     expect(c.tools.every((t) => groupIds.has(t.group))).toBe(true);
     expect(new Set(c.tools.map((t) => t.id)).size).toBe(c.tools.length);

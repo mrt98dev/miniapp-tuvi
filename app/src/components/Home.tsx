@@ -1,11 +1,15 @@
 import { useEffect, useState } from 'react';
 import { Check, Plus, X } from 'lucide-react';
 import { go } from '../lib/nav';
+import { useAuth } from '../lib/auth';
 import { useHome, type Answer } from '../lib/home';
+import { getActiveProfile } from '../lib/profiles';
+import { useToday } from '../lib/today';
 import { loadHistory, removeHistory } from '../lib/params';
 import { SAMPLE_QUESTIONS } from './AskAi';
-import { GROUPS, TOOLS, findTool, toolHref } from '../tools/registry';
+import { GROUPS, findTool, listedTools, toolHref } from '../tools/registry';
 import ToolIcon from './ToolIcon';
+import SapToi from './SapToi';
 import Van7Ngay from './Van7Ngay';
 
 /** Tối đa số công cụ gợi ý (khớp backend). */
@@ -73,7 +77,7 @@ function AddSheet({ have, onAdd, onClose }: { have: string[]; onAdd: (id: string
         </div>
         <p className="small muted">{full ? `Đã đủ ${MAX} công cụ — bỏ bớt để thêm.` : `Chọn tối đa ${MAX} công cụ (${have.length}/${MAX}).`}</p>
         {GROUPS.map((g) => {
-          const list = TOOLS.filter((t) => t.group === g.id && t.ready && !have.includes(t.id));
+          const list = listedTools().filter((t) => t.group === g.id && t.ready && !have.includes(t.id));
           if (!list.length) return null;
           return (
             <div key={g.id} className="pick-group">
@@ -143,7 +147,7 @@ function Suggested({ state, saveTools }: Pick<ReturnType<typeof useHome>, 'state
         </p>
       )}
       {!edit && (
-        <button className="link-btn small" style={{ marginTop: 8 }} onClick={() => go('#/cong-cu')}>Xem tất cả {TOOLS.length} công cụ ›</button>
+        <button className="link-btn small" style={{ marginTop: 8 }} onClick={() => go('#/cong-cu')}>Xem tất cả {listedTools().length} công cụ ›</button>
       )}
       {err && <p className="error" role="alert">{err}</p>}
       {adding && <AddSheet have={tools} onAdd={(id) => save([...tools, id])} onClose={() => setAdding(false)} />}
@@ -151,8 +155,34 @@ function Suggested({ state, saveTools }: Pick<ReturnType<typeof useHome>, 'state
   );
 }
 
+/** Lời chào đầu trang như trang gốc: thứ/ngày, "Chào buổi …, tên", ngày âm lịch. Chữ do backend tính. */
+function Greeting() {
+  const { user } = useAuth();
+  const g = useToday().greeting;
+  if (!g) return null;
+  const profile = getActiveProfile();
+  const name = (user?.name || (profile?.relation === 'Bản thân' ? profile.name : '') || '').trim();
+  const first = name.split(/\s+/).pop() ?? '';
+  return (
+    <header className="greet">
+      <div>
+        <p className="greet-k">{g.date}</p>
+        <h1>{g.hello}{first ? `, ${first}` : ''}</h1>
+        <p className="greet-l">{g.lunar}</p>
+      </div>
+      <button type="button" className="greet-av" aria-label="Hồ sơ" onClick={() => go('#/ho-so')}>
+        {(first[0] ?? '☺').toUpperCase()}
+      </button>
+    </header>
+  );
+}
+
+/** Số lá số đã xem hiện sẵn trên trang chủ; còn lại bấm "Xem thêm". */
+const HISTORY_SHOWN = 3;
+
 export default function Home() {
   const [history, setHistory] = useState(loadHistory);
+  const [allHistory, setAllHistory] = useState(false);
   const [ask, setAsk] = useState('');
   const { state, signedIn, saveTools, answerToday } = useHome();
   const today = state?.today;
@@ -160,6 +190,7 @@ export default function Home() {
 
   return (
     <div className="page">
+      <Greeting />
       {signedIn && today && (today.ask || answered) && (
         <EveningCard
           answer={today.answer}
@@ -170,6 +201,7 @@ export default function Home() {
         />
       )}
       <Van7Ngay />
+      <SapToi />
 
       <section className="hero">
         <h2>Khám phá vận mệnh cùng AI</h2>
@@ -196,7 +228,7 @@ export default function Home() {
       {history.length > 0 && (
         <section className="card">
           <h2>Lá số đã xem</h2>
-          {history.map((h) => (
+          {(allHistory ? history : history.slice(0, HISTORY_SHOWN)).map((h) => (
             <div className="history-item" key={h.qs}>
               <button className="link-btn" onClick={() => go('#/la-so?' + h.qs)}>
                 {h.label}
@@ -214,6 +246,11 @@ export default function Home() {
               </button>
             </div>
           ))}
+          {history.length > HISTORY_SHOWN && (
+            <button type="button" className="link-btn small" onClick={() => setAllHistory((v) => !v)}>
+              {allHistory ? 'Thu gọn' : `Xem thêm ${history.length - HISTORY_SHOWN} lá số`}
+            </button>
+          )}
         </section>
       )}
 

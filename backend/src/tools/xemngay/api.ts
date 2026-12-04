@@ -6,6 +6,7 @@ import { handler, needInput, qInt, ToolInputError, type ToolReq } from '../types
 import { ZODIAC_EMOJI } from '../congiap/engine';
 import { CYCLE_INFO } from '../thansohoc/data';
 import { nowVN } from '../bazi/view';
+import { sapToi, sapToiContext } from './saptoi';
 import {
   LEVEL_LABEL, PURPOSES, WEEKDAY, bestDays, dayInfo, daySummary, flagText, isXung, levelOf, monthDays, personalDays, purposeLabel, scoreDay,
   type DayInfo, type Purpose,
@@ -333,6 +334,7 @@ function van7Ngay(req: ToolReq) {
 }
 
 export const handlers = {
+  'sap-toi': handler({ run: sapToi, context: sapToiContext }),
   'van-7-ngay': handler({
     run: van7Ngay,
     context: (r) =>

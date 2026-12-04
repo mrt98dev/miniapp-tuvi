@@ -1,5 +1,5 @@
 import { go } from '../lib/nav';
-import { GROUPS, TOOLS, findGroup, toolHref, type ToolDef } from '../tools/registry';
+import { GROUPS, findGroup, listedTools, toolHref, type ToolDef } from '../tools/registry';
 import { ChevronRight } from 'lucide-react';
 import ToolIcon from './ToolIcon';
 
@@ -17,12 +17,12 @@ export function ToolCard({ t }: { t: ToolDef }) {
   );
 }
 
-/** Lưới 13 nhóm công cụ. */
+/** Lưới các nhóm công cụ. */
 export function GroupGrid() {
   return (
     <div className="group-grid">
       {GROUPS.map((g) => {
-        const list = TOOLS.filter((t) => t.group === g.id);
+        const list = listedTools().filter((t) => t.group === g.id);
         const ready = list.filter((t) => t.ready).length;
         return (
           <button key={g.id} className="group-card" onClick={() => go(`#/nhom/${g.id}`)}>
@@ -46,7 +46,7 @@ export function CatalogPage() {
   return (
     <div className="page">
       <p className="muted" style={{ margin: 0 }}>
-        {TOOLS.length} công cụ chia theo {GROUPS.length} nhóm. Chạm vào một nhóm để xem các công cụ bên trong.
+        {listedTools().length} công cụ chia theo {GROUPS.length} nhóm. Chạm vào một nhóm để xem các công cụ bên trong.
       </p>
       <GroupGrid />
     </div>
@@ -56,7 +56,7 @@ export function CatalogPage() {
 export function GroupPage({ id }: { id: string }) {
   const g = findGroup(id);
   if (!g) return <div className="page"><div className="card error">Không tìm thấy nhóm công cụ.</div></div>;
-  const list = TOOLS.filter((t) => t.group === id);
+  const list = listedTools().filter((t) => t.group === id);
   return (
     <div className="page">
       <div className="tool-intro">

@@ -4,6 +4,7 @@ import type { handlers } from '@be/tools/congiap/api';
 import { setHashQuery, useHashQuery } from '../../components/ToolShell';
 import Score from '../../components/Score';
 import ToolStatus from '../../components/ToolStatus';
+import { go } from '../../lib/nav';
 import { useTool } from '../../lib/useTool';
 import './congiap.css';
 
@@ -13,6 +14,7 @@ type Res = NonNullable<Data['result']>;
 type Update = (p: Record<string, string | null>) => void;
 
 const TOOL_ID: Record<Ky, keyof typeof handlers> = { ngay: 'tu-vi-hang-ngay', tuan: 'tu-vi-tuan', thang: 'tu-vi-thang', nam: 'tu-vi-nam' };
+const KY_TABS: [Ky, string][] = [['ngay', 'Hôm nay'], ['tuan', 'Tuần'], ['thang', 'Tháng'], ['nam', 'Năm']];
 const TITLE: Record<Ky, string> = { ngay: 'Tử vi hằng ngày', tuan: 'Tử vi tuần', thang: 'Tử vi tháng', nam: 'Tử vi năm' };
 
 export default function ConGiap({ ky }: { ky: Ky }) {
@@ -40,6 +42,15 @@ export default function ConGiap({ ky }: { ky: Ky }) {
   const b = data.birth;
 
   return (
+    <>
+      {/* Như trang gốc: "Tử vi hằng ngày" gồm hôm nay, tuần, tháng, năm. Giữ con giáp và năm sinh khi chuyển kỳ. */}
+      <nav className="tabs" role="tablist" aria-label="Kỳ xem">
+        {KY_TABS.map(([k, l]) => (
+          <button key={k} role="tab" aria-selected={k === ky} className={k === ky ? 'on' : ''} onClick={() => k !== ky && go(`#/cc/${TOOL_ID[k]}${q.toString() ? '?' + q : ''}`)}>
+            {l}
+          </button>
+        ))}
+      </nav>
     <div className="page cg">
       <section className="card">
         <h2>Chọn con giáp</h2>
@@ -100,6 +111,7 @@ export default function ConGiap({ ky }: { ky: Ky }) {
         <Result r={data.result} />
       )}
     </div>
+    </>
   );
 }
 

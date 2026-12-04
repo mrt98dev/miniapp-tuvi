@@ -24,6 +24,9 @@ export function loadCatalog(): Promise<void> {
   return pending;
 }
 
+/** Công cụ hiện trong danh mục (bỏ các công cụ con đã gộp vào công cụ khác). */
+export const listedTools = () => TOOLS.filter((t) => !t.hidden);
+
 export const toolHref = (t: ToolDef) => t.href ?? `#/cc/${t.id}`;
 export const findTool = (id: string) => TOOLS.find((t) => t.id === id);
 export const findGroup = (id: string) => GROUPS.find((g) => g.id === id);

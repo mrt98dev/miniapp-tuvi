@@ -1,6 +1,6 @@
 # Tử Vi Mini — giao diện
 
-Mini app xem bói gồm **86 công cụ trong 13 nhóm** (bố cục tham khảo boingay.com).
+Mini app xem bói gồm **55 công cụ trong 10 nhóm** (bố cục theo trang Công cụ của app boingay.com).
 React + TypeScript + Vite, giao diện mobile-first, có thể đóng gói thành Zalo Mini App / WebView.
 
 **Mini-app chỉ hiển thị.** Mọi phép tính (lịch âm, lá số, bát tự, thần số học, xem ngày, Tarot, gieo quẻ…),

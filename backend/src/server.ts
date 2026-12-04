@@ -10,6 +10,7 @@ import { addLog, recentLogs, stats } from './logs.js';
 import { DEFAULT_GLOBAL, DEFAULT_SCOPES } from './prompts.js';
 import { loadConfig, maskKey, saveConfig, type Config, type Settings } from './store.js';
 import { profileContext, todayContext } from './lib/aiContext.js';
+import { greeting } from './lib/greeting.js';
 import { sanitizeProfile, sanitizeProfiles, type Profile } from './lib/profile.js';
 import { resolveBirth } from './engine/birth.js';
 import { currentLunarYear, type BirthInput } from './engine/chart.js';
@@ -241,7 +242,7 @@ function checkBirth(body: Record<string, unknown>) {
 
 function todayInfo() {
   const now = new Date();
-  return { lunarYear: currentLunarYear(), date: `${now.getFullYear()}-${now.getMonth() + 1}-${now.getDate()}`, text: todayContext(now) };
+  return { lunarYear: currentLunarYear(), date: `${now.getFullYear()}-${now.getMonth() + 1}-${now.getDate()}`, text: todayContext(now), greeting: greeting(now) };
 }
 
 // ---------- tài khoản ----------
