@@ -4,6 +4,7 @@ import { useAuth } from '../lib/auth';
 import { useAiChat } from '../lib/useAiChat';
 import { ChatInput, ChatMessages, SuggestChips } from './AiChat';
 import { loginHref } from './LoginPage';
+import RelatedTools from './RelatedTools';
 
 export interface AiReadingProps {
   toolName: string;
@@ -49,6 +50,7 @@ export default function AiReading({
   const started = messages.length > 0 || streaming;
 
   return (
+    <>
     <section className="card ai-reading">
       <h2>✨ AI luận giải</h2>
       {!user ? (
@@ -74,5 +76,7 @@ export default function AiReading({
         </>
       )}
     </section>
+    <RelatedTools toolId={toolId} />
+    </>
   );
 }

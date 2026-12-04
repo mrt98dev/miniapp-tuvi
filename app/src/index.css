@@ -208,6 +208,19 @@ button { cursor: pointer; }
 .up-verdict { display: flex; flex-direction: column; gap: 4px; padding: 10px 12px; border-radius: 12px; font-size: 13.5px; border-left: 3px solid var(--gold); background: color-mix(in srgb, var(--gold) 10%, transparent); }
 .up-verdict.good { border-color: var(--good); background: color-mix(in srgb, var(--good) 10%, transparent); }
 .up-verdict.bad { border-color: var(--bad); background: color-mix(in srgb, var(--bad) 9%, transparent); }
+/* "Xem thêm cho bạn" cuối màn kết quả */
+.related { margin: 16px 0 8px; }
+.related .related-title { font-size: 15px; margin: 0 0 8px; color: var(--ink); }
+.related-list { display: grid; gap: 8px; }
+@media (min-width: 720px) { .related-list { grid-template-columns: repeat(3, 1fr); } }
+.related-item { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 64px; padding: 10px 12px; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); text-align: left; cursor: pointer; font: inherit; transition: border-color .15s, background .15s; }
+.related-item:hover { border-color: var(--gold); background: color-mix(in srgb, var(--gold) 7%, var(--surface)); }
+.related-item:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.related-icon { flex: none; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 11px; background: var(--surface-2); }
+.related-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.related-text b { font-size: 14px; line-height: 1.3; }
+.related-text small { font-size: 12.5px; line-height: 1.35; color: var(--ink-2); }
+.related-go { flex: none; color: var(--gold); }
 .up-alt { margin-top: 6px; display: flex; align-items: center; gap: 10px; width: 100%; padding: 10px 12px; border-radius: 12px; border: 1.5px solid var(--good); background: var(--surface); color: var(--good); text-align: left; cursor: pointer; font: inherit; }
 .up-alt:hover { background: color-mix(in srgb, var(--good) 8%, var(--surface)); }
 .up-alt > span { flex: 1; display: flex; flex-direction: column; }

@@ -6,6 +6,7 @@ import type { ToolData } from '@be/tools/types';
 import type { handlers, CountdownEvent } from '@be/tools/doisong/api';
 import { ToolIntro } from '../quaanh/common';
 import './doisong.css';
+import RelatedTools from '../../components/RelatedTools';
 
 type Data = ToolData<typeof handlers, 'dem-nguoc'>;
 
@@ -207,6 +208,7 @@ export default function DemNguoc() {
         <h2>Ngày lễ sắp tới</h2>
         {r.holidays.map((e) => <Row key={e.id} e={e} now={now} />)}
       </section>
+      <RelatedTools toolId="dem-nguoc" />
     </div>
   );
 }

@@ -16,6 +16,7 @@ import { resolveBirth } from './engine/birth.js';
 import { currentLunarYear, type BirthInput } from './engine/chart.js';
 import { hasHandler, makeReq, runTool, toolContext, ToolInputError } from './tools/run.js';
 import { adminToolsMeta, GROUPS, TOOLS } from './catalog.js';
+import { RELATED } from './related.js';
 import ICONS from './icons.gen.json' with { type: 'json' };
 import { HOME_DEFAULT, homeTools, recordUsage, setFeedback, setHomeTools, todayState, tongKet } from './tongket.js';
 
@@ -524,7 +525,7 @@ export function createApp() {
 
       if (route === 'GET /api/health') return send(res, 200, { ok: true, configured: !!cfg.settings.apiKey }, cors);
       if (route === 'GET /api/today') return send(res, 200, todayInfo(), cors);
-      if (route === 'GET /api/catalog') return send(res, 200, { groups: GROUPS, tools: TOOLS, homeDefault: HOME_DEFAULT }, cors);
+      if (route === 'GET /api/catalog') return send(res, 200, { groups: GROUPS, tools: TOOLS, homeDefault: HOME_DEFAULT, related: RELATED }, cors);
       const im = url.pathname.match(/^\/api\/icon\/([a-z0-9-]+)\.svg$/);
       if (im && req.method === 'GET') {
         const svg = (ICONS as Record<string, string>)[im[1]];
