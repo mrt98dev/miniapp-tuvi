@@ -1,5 +1,5 @@
 // Vận 7 ngày (trang chủ): điểm từng ngày do backend chấm (theo tuổi trong hồ sơ nếu có). Ở đây chỉ vẽ.
-import { useState } from 'react';
+import { useLayoutEffect, useRef, useState } from 'react';
 import { Sparkles, Star } from 'lucide-react';
 import type { ToolData } from '@be/tools/types';
 import type { handlers } from '@be/tools/xemngay/api';
@@ -61,8 +61,9 @@ function sample(segs: [Pt, Pt, Pt, Pt][]): Pt[] {
 }
 
 type Box = { x0: number; y0: number; x1: number; y1: number };
-const LABEL_FONT = 9;
-const labelWidth = (t: string) => t.length * LABEL_FONT * 0.78 + 4;
+/** Cỡ chữ nhãn mốc, tính bằng px trên màn hình (cố định dù biểu đồ co giãn theo bề ngang). */
+const LABEL_PX = 10;
+const labelWidth = (t: string, font: number) => t.length * font * 0.78 + 4 * (font / 9);
 const dist = (p: Pt, b: Box) => Math.hypot(Math.max(b.x0 - p[0], 0, p[0] - b.x1), Math.max(b.y0 - p[1], 0, p[1] - b.y1));
 const overlap = (a: Box, b: Box) => a.x0 < b.x1 + 4 && b.x0 < a.x1 + 4 && a.y0 < b.y1 + 2 && b.y0 < a.y1 + 2;
 
@@ -70,14 +71,14 @@ const overlap = (a: Box, b: Box) => a.x0 < b.x1 + 4 && b.x0 < a.x1 + 4 && a.y0 <
  * Chọn chỗ đặt nhãn mốc (sát trên hoặc dưới đường kẻ mốc) sao cho xa đường cong và các điểm nhất.
  * Ưu tiên hai đầu khung; giữa khung chỉ dùng khi hai đầu bị đường cong che.
  */
-function placeLabel(text: string, ry: number, curve: Pt[], dots: Pt[], taken: Box[], preferBelow: boolean): Box {
-  const w = labelWidth(text);
-  const h = LABEL_FONT + 1;
+function placeLabel(text: string, ry: number, curve: Pt[], dots: Pt[], taken: Box[], preferBelow: boolean, font: number): Box {
+  const w = labelWidth(text, font);
+  const h = font + 1;
   const xs = [PX, W - PX - w];
   for (let v = PX + 4; v < W - PX - w; v += 4) xs.push(v);
   // Sát đường mốc trước; nếu không còn chỗ thì lùi xa thêm một chút.
   const near = preferBelow ? [ry + 2, ry - 2 - h] : [ry - 2 - h, ry + 2];
-  const ys = [...near, ...[6, 10, 14, 20].flatMap((o) => (preferBelow ? [ry + o, ry - o - h] : [ry - o - h, ry + o]))];
+  const ys = [...near, ...[6, 10, 14, 20, 26, 32].flatMap((o) => (preferBelow ? [ry + o, ry - o - h] : [ry - o - h, ry + o]))];
   let best: Box | null = null;
   let bestScore = -Infinity;
   xs.forEach((x0, xi) => {
@@ -97,6 +98,19 @@ function placeLabel(text: string, ry: number, curve: Pt[], dots: Pt[], taken: Bo
 }
 
 function Chart({ r, sel, onSel, y, inRange }: { r: Data; sel: number; onSel: (i: number) => void } & ReturnType<typeof scaleY>) {
+  // Biểu đồ co giãn theo bề ngang (viewBox), nên đổi cỡ chữ px cố định sang đơn vị của viewBox.
+  const ref = useRef<SVGSVGElement>(null);
+  const [unit, setUnit] = useState(1);
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const measure = () => el.clientWidth && setUnit(W / el.clientWidth);
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+  const font = LABEL_PX * unit;
   const pts = r.days.map((d, i) => [x(i), y(d.score)] as Pt);
   const segs = segments(pts);
   const line = pathOf(segs);
@@ -107,9 +121,9 @@ function Chart({ r, sel, onSel, y, inRange }: { r: Data; sel: number; onSel: (i:
     { cls: 'bad', text: 'Cẩn trọng', v: r.carefulAt, below: true },
   ];
   for (const m of marks)
-    if (inRange(m.v)) labels.push({ cls: m.cls, text: m.text, b: placeLabel(m.text.toUpperCase(), y(m.v), curve, pts, labels.map((l) => l.b), m.below) });
+    if (inRange(m.v)) labels.push({ cls: m.cls, text: m.text, b: placeLabel(m.text.toUpperCase(), y(m.v), curve, pts, labels.map((l) => l.b), m.below, font) });
   return (
-    <svg className="v7-chart" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={r.aria}>
+    <svg ref={ref} className="v7-chart" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={r.aria}>
       <defs>
         <linearGradient id="v7-fill" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stopColor="var(--gold)" stopOpacity="0.34" />
@@ -123,7 +137,7 @@ function Chart({ r, sel, onSel, y, inRange }: { r: Data; sel: number; onSel: (i:
       <line className="v7-cursor" x1={x(sel)} x2={x(sel)} y1={y(r.days[sel].score)} y2={BOTTOM + 8} />
       {/* Nhãn mốc vẽ sau đường cong, có viền nền để không bao giờ bị đường đè lên chữ. */}
       {labels.map((l) => (
-        <text key={l.cls} className={'v7-label ' + l.cls} x={l.b.x0} y={l.b.y1 - 1.5} fontSize={LABEL_FONT} aria-hidden>
+        <text key={l.cls} className={'v7-label ' + l.cls} x={l.b.x0} y={l.b.y1 - 1.5 * unit} fontSize={font} strokeWidth={3 * unit} aria-hidden>
           {l.text}
         </text>
       ))}

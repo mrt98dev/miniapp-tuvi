@@ -630,7 +630,7 @@ button.chip { cursor: pointer; color: inherit; min-height: 32px; }
 }
 .v7-plot { position: relative; }
 .v7-chart { display: block; width: 100%; height: auto; overflow: visible; }
-.v7-label { font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+.v7-label { font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; paint-order: stroke; stroke: var(--surface); stroke-linejoin: round; pointer-events: none; }
 .v7-label.good { fill: var(--good); }
 .v7-label.bad { fill: var(--bad); }
 .v7-ref { stroke-width: 1; stroke-dasharray: 3 4; vector-effect: non-scaling-stroke; }
