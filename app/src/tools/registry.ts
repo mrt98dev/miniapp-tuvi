@@ -7,15 +7,18 @@ export type { ToolDef, ToolGroup };
 /** Được điền tại chỗ bởi loadCatalog() trước khi ứng dụng hiển thị. */
 export const GROUPS: ToolGroup[] = [];
 export const TOOLS: ToolDef[] = [];
+/** Công cụ gợi ý mặc định ở trang chủ (khi chưa đăng nhập / chưa có lượt dùng). */
+export const HOME_DEFAULT: string[] = [];
 
 let pending: Promise<void> | null = null;
 
 export function loadCatalog(): Promise<void> {
   if (TOOLS.length) return Promise.resolve();
-  pending ??= api<{ groups: ToolGroup[]; tools: ToolDef[] }>('/api/catalog')
+  pending ??= api<{ groups: ToolGroup[]; tools: ToolDef[]; homeDefault: string[] }>('/api/catalog')
     .then((r) => {
       GROUPS.splice(0, GROUPS.length, ...r.groups);
       TOOLS.splice(0, TOOLS.length, ...r.tools);
+      HOME_DEFAULT.splice(0, HOME_DEFAULT.length, ...r.homeDefault);
     })
     .finally(() => (pending = null));
   return pending;

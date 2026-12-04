@@ -7,6 +7,13 @@ services:
     environment:
       ADMIN_ACCOUNTS: ${ADMIN_ACCOUNTS:-}
       SESSION_DAYS: ${SESSION_DAYS:-30}
+      HOST_VERIFY_URL: ${HOST_VERIFY_URL:-}
+      HOST_VERIFY_METHOD: ${HOST_VERIFY_METHOD:-GET}
+      HOST_API_KEY: ${HOST_API_KEY:-}
+      HOST_API_KEY_HEADER: ${HOST_API_KEY_HEADER:-X-Api-Key}
+      HOST_ID_FIELD: ${HOST_ID_FIELD:-id}
+      HOST_NAME_FIELD: ${HOST_NAME_FIELD:-name}
+      HOST_PHONE_FIELD: ${HOST_PHONE_FIELD:-phone}
       TRUST_PROXY: "1"
     volumes:
       - tuvi-data:/data

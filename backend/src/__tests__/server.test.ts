@@ -130,6 +130,98 @@ describe('hồ sơ trong tài khoản', () => {
   });
 });
 
+describe('trang chủ & tổng kết', () => {
+  it('công cụ gợi ý: mặc định, theo lượt dùng, tự chọn', async () => {
+    const cat = await (await call('/api/catalog')).json();
+    expect(cat.homeDefault).toEqual(['la-so-tu-vi', 'xem-ngay', 'tarot', 'than-so-hoc']);
+    let h = await (await call('/api/me/home', user)).json();
+    expect(h.custom).toBe(false);
+    expect(h.tools).toEqual(cat.homeDefault);
+    expect(h.today.iso).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+    expect(await (await call('/api/me/usage', user, { body: { tool: 'can-xuong' } })).json()).toEqual({ ok: true });
+    expect(await (await call('/api/me/usage', user, { body: { tool: 'khong-co' } })).json()).toEqual({ ok: false });
+    h = await (await call('/api/me/home', user)).json();
+    expect(h.tools[0]).toBe('can-xuong');
+    expect(h.tools).toHaveLength(4);
+    const put = await (await call('/api/me/home-tools', user, { method: 'PUT', body: { tools: ['tarot', 'tarot', 'bua-lung-tung', 'xem-ngay'] } })).json();
+    expect(put).toEqual({ tools: ['tarot', 'xem-ngay'], custom: true });
+    const reset = await (await call('/api/me/home-tools', user, { method: 'PUT', body: { tools: null } })).json();
+    expect(reset.custom).toBe(false);
+  });
+  it('phản hồi chỉ nhận hôm nay và 7 ngày trước', async () => {
+    const { today } = await (await call('/api/me/home', user)).json();
+    const r = await (await call('/api/me/feedback', user, { method: 'PUT', body: { date: today.iso, answer: 'dung' } })).json();
+    expect(r.today).toMatchObject({ answer: 'dung', ask: false });
+    expect((await call('/api/me/feedback', user, { method: 'PUT', body: { date: '2001-01-01', answer: 'dung' } })).status).toBe(400);
+    expect((await call('/api/me/feedback', user, { method: 'PUT', body: { date: today.iso, answer: 'bua' } })).status).toBe(400);
+  });
+  it('tổng kết tháng theo hồ sơ đang chọn', async () => {
+    const r = await (await call('/api/me/tong-ket', user)).json();
+    expect(r.needProfile).toBe(false);
+    expect(r.isCurrent).toBe(true);
+    expect(r.next).toBeNull();
+    expect(r.cells.length).toBeGreaterThanOrEqual(28);
+    expect(r.stats.answered).toBe(1);
+    expect(r.need).toBe(6);
+    expect(r.tools[0]).toMatchObject({ id: 'can-xuong', count: 1 });
+    expect(r.nextGood.length).toBe(3);
+    const old = await (await call('/api/me/tong-ket?m=2025-02', user)).json();
+    expect(old.title).toBe('Tháng 2/2025');
+    expect(old.cells).toHaveLength(28);
+    expect(old.lead).toBe(5); // 1/2/2025 là thứ bảy
+    expect((await call('/api/me/tong-ket')).status).toBe(401);
+  });
+});
+
+describe('đăng nhập bằng token app chủ & chào mừng', () => {
+  let hostBase = '';
+  let hostToken = '';
+  beforeAll(async () => {
+    const host = http.createServer((req, res) => {
+      const auth = String(req.headers.authorization ?? '');
+      res.setHeader('content-type', 'application/json');
+      if (req.headers['x-api-key'] !== 'k1') return res.writeHead(403).end('{}');
+      if (auth === 'Bearer good-1') return res.end(JSON.stringify({ code: 0, data: { id: 9001, name: 'Lan', phone: '0901234567' } }));
+      res.writeHead(401).end('{}');
+    });
+    servers.push(host);
+    hostBase = await listen(host);
+  });
+  it('chưa cấu hình thì báo 503', async () => {
+    delete process.env.HOST_VERIFY_URL;
+    expect((await call('/api/auth/host', '', { body: { token: 'good-1' } })).status).toBe(503);
+  });
+  it('xác thực qua app chủ, tạo tài khoản, cần chào mừng', async () => {
+    process.env.HOST_VERIFY_URL = hostBase + '/verify';
+    process.env.HOST_API_KEY = 'k1';
+    expect((await call('/api/auth/host', '', { body: { token: 'bad' } })).status).toBe(401);
+    const r = await (await call('/api/auth/host', '', { body: { token: 'good-1' } })).json();
+    expect(r.user).toMatchObject({ name: 'Lan', via: 'host', role: 'user', identifier: 'host:9001' });
+    expect(r.needOnboard).toBe(true);
+    hostToken = r.token;
+    // Lần sau cùng tài khoản.
+    const again = await (await call('/api/auth/host', '', { body: { token: 'good-1' } })).json();
+    expect(again.user.id).toBe(r.user.id);
+    expect((await call('/api/auth/me', hostToken, { method: 'PATCH', body: { oldPassword: '', newPassword: 'abcdef123' } })).status).toBe(400);
+  });
+  it('xem trước và hoàn tất chào mừng', async () => {
+    const opts = await (await call('/api/onboard/options')).json();
+    expect(opts.topics).toHaveLength(6);
+    const pv = await (await call('/api/onboard/preview', '', { body: { input: { calendar: 'solar', day: 19, month: 11, year: 1998, gender: 'nam' } } })).json();
+    expect(pv).toMatchObject({ ok: true, canChi: 'Mậu Dần', napAm: 'Thành Đầu Thổ', lifePath: 3, cungPhi: 'Khôn' });
+    const bad = await (await call('/api/onboard/preview', '', { body: { input: { calendar: 'solar', day: 31, month: 2, year: 1998, gender: 'nam' } } })).json();
+    expect(bad.ok).toBe(false);
+    const profile = { name: 'Lan', gender: 'nu', calendar: 'solar', day: 19, month: 11, year: 1998, hourChi: 3 };
+    expect((await call('/api/me/onboard', hostToken, { body: { profile, topics: [], consent: false } })).status).toBe(400);
+    const r = await (await call('/api/me/onboard', hostToken, { body: { profile, topics: ['tinh-duyen', 'xx', 'tien-bac', 'cong-viec', 'gia-dao'], relationship: 'doc-than', consent: true } })).json();
+    expect(r.profiles).toHaveLength(1);
+    expect(r.activeId).toBe(r.profiles[0].id);
+    expect(r.profiles[0]).toMatchObject({ name: 'Lan', relation: 'Bản thân', hourChi: 3 });
+    const again = await (await call('/api/auth/host', '', { body: { token: 'good-1' } })).json();
+    expect(again.needOnboard).toBe(false);
+  });
+});
+
 describe('API công cụ', () => {
   it('tính kết quả ở backend', async () => {
     const r = await call('/api/tool/can-xuong', '', { body: { q: BIRTH } });
@@ -199,7 +291,7 @@ describe('quản trị', () => {
 
   it('quản lý người dùng', async () => {
     const list = await (await call('/api/admin/users', boss)).json();
-    expect(list.total).toBe(3);
+    expect(list.total).toBe(4); // 3 tài khoản mật khẩu + 1 tài khoản app chủ;
     expect(JSON.stringify(list)).not.toContain('passHash');
     // Không tự bỏ quyền / khóa chính mình.
     const me = list.users.find((u: { identifier: string }) => u.identifier === 'boss@tuvi.vn');

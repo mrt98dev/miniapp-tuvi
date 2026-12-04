@@ -33,14 +33,23 @@ Bản chạy thật: `npm run build && npm start` (esbuild gói `src/` thành `d
 |---|---|---|
 | POST | `/api/auth/register` `{name, identifier, password}` | → `{token, user}` |
 | POST | `/api/auth/login` `{identifier, password}` | → `{token, user}` |
+| POST | `/api/auth/host` `{token}` | đăng nhập bằng token app chủ (`HOST_VERIFY_URL`) → `{token, user, needOnboard}` |
 | POST | `/api/auth/logout` | |
 | GET / PATCH | `/api/auth/me` | đổi tên, đổi mật khẩu `{oldPassword, newPassword}` |
 | GET / PUT | `/api/me/profiles` | hồ sơ bản thân + người thân |
 | GET / PUT | `/api/me/chat` | cuộc hỏi đang mở ở trang Hỏi AI |
+| GET | `/api/onboard/options` | chủ đề quan tâm, tình trạng cho luồng chào mừng |
+| POST | `/api/onboard/preview` `{input}` | thẻ "Hồ sơ của bạn": tuổi, mệnh, số chủ đạo, cung phi |
+| POST | `/api/me/onboard` `{profile, topics, relationship, hasChildren, consent}` | hoàn tất chào mừng: lưu hồ sơ "Bản thân" (đặt làm hồ sơ đang chọn) + sở thích (đưa vào ngữ cảnh Hỏi AI) |
+| GET | `/api/me/home` | công cụ gợi ý trang chủ `{tools, custom, today}`; mặc định = dùng nhiều nhất tháng này, bù bằng `homeDefault` |
+| PUT | `/api/me/home-tools` `{tools}` | lưu danh sách tự chọn (tối đa 8); `tools: null` = về mặc định |
+| POST | `/api/me/usage` `{tool}` | ghi một lượt mở công cụ (mini-app gửi khi vào trang công cụ) |
+| PUT | `/api/me/feedback` `{date, answer}` | "vận hôm nay có đúng không": `dung` / `mot-phan` / `chua` / `null`; chỉ hôm nay và 7 ngày trước |
+| GET | `/api/me/tong-ket?m=YYYY-MM` | Tổng kết tháng theo hồ sơ đang chọn (`src/tongket.ts`): lịch điểm, thống kê, nhận xét khi đủ 7 câu trả lời, công cụ đã dùng, ngày đáng chú ý tháng sau |
 | POST | `/api/tool/<key>` `{q, extra?}` | chạy công cụ với query của trang → `{data}` |
 | POST | `/api/birth/check` `{input}` | kiểm tra ngày sinh có tồn tại |
 | GET | `/api/today` | năm âm lịch hiện tại… |
-| GET | `/api/catalog` | danh mục 13 nhóm / 86 công cụ (`src/catalog.ts`) |
+| GET | `/api/catalog` | danh mục 13 nhóm / 86 công cụ (`src/catalog.ts`) + `homeDefault` (gợi ý mặc định khi chưa đăng nhập) |
 | GET | `/api/icon/<tên>.svg` | icon màu của danh mục (Fluent Emoji Flat, MIT) |
 | POST | `/api/ai/chat` `{tool, key?, q?, withFamily?, messages, stream}` | cần đăng nhập; backend tự tính ngữ cảnh |
 | * | `/api/admin/*` | chỉ quản trị viên |

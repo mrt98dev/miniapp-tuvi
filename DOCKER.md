@@ -49,9 +49,34 @@ Kết quả `{"ok":true,"configured":false}` — `configured: false` nghĩa là 
 | `WEB_PORT` | `8080` | Cổng mở trên máy chủ. |
 | `ADMIN_ACCOUNTS` | trống | Email/SĐT tự được cấp quyền quản trị, cách nhau dấu phẩy. |
 | `SESSION_DAYS` | `30` | Số ngày giữ phiên đăng nhập. |
+| `HOST_VERIFY_URL` … `HOST_PHONE_FIELD` | trống | Đăng nhập bằng token của app chủ — xem mục dưới. |
 | `VITE_API_BASE` | trống | Chỉ đặt khi backend ở domain riêng (xem dưới). Đổi biến này phải build lại: `docker compose up -d --build web`. |
 
 Backend chạy với `TZ=Asia/Ho_Chi_Minh` và `TRUST_PROXY=1` (lấy IP thật từ nginx cho giới hạn tần suất đăng nhập).
+
+## Đăng nhập từ app chủ (`?token=`)
+
+App chủ mở mini-app bằng link `https://domain-mini-app/?token=<token của app chủ>` (cũng nhận `#/...?token=`). Khi mở:
+
+1. Mini-app lấy token khỏi thanh địa chỉ và gửi `POST /api/auth/host {token}` cho backend.
+2. Backend gọi `HOST_VERIFY_URL` của app chủ để xác thực. Lần đầu sẽ tạo tài khoản (mã `host:<id>`, không có mật khẩu), rồi cấp phiên của mini-app.
+3. Nếu tài khoản **đã có hồ sơ** thì mở trang chủ, **chưa có** thì vào luồng chào mừng 4 bước (ngày sinh → giờ sinh → quan tâm → xác nhận). "Để sau" chỉ bỏ qua trong phiên đó.
+4. Token sai hoặc hết hạn: báo lỗi và đăng xuất phiên cũ trên máy.
+
+Cấu hình trong `.env`:
+
+| Biến | Mặc định | Ý nghĩa |
+|---|---|---|
+| `HOST_VERIFY_URL` | trống (tắt) | URL xác thực của app chủ. Có thể chứa `{token}`. |
+| `HOST_VERIFY_METHOD` | `GET` | `GET`: gửi `Authorization: Bearer <token>`. `POST`: gửi thêm JSON `{"token": "..."}`. |
+| `HOST_API_KEY` / `HOST_API_KEY_HEADER` | trống / `X-Api-Key` | Khóa riêng nếu app chủ yêu cầu. |
+| `HOST_ID_FIELD` | `id` | Trường mã người dùng trong JSON trả về (tìm ở gốc, rồi `data`, `user`, `data.user`, `result`; hỗ trợ dạng `a.b`). |
+| `HOST_NAME_FIELD` | `name` | Trường tên hiển thị. |
+| `HOST_PHONE_FIELD` | `phone` | Trường số điện thoại (không bắt buộc). Số có trong `ADMIN_ACCOUNTS` sẽ được cấp quyền quản trị. |
+
+App chủ trả HTTP 401/403/404 nghĩa là token không hợp lệ. Ví dụ phản hồi hợp lệ: `{"data": {"id": 123, "name": "Lan", "phone": "0901234567"}}`.
+
+Sau khi sửa `.env`: `docker compose up -d backend`.
 
 ## Lệnh thường dùng
 
@@ -91,7 +116,7 @@ Thêm `--remove` sau email/SĐT để bỏ quyền.
 
 ## Sao lưu & khôi phục dữ liệu
 
-Dữ liệu (`db.json` – tài khoản, hồ sơ; `config.json` – cấu hình AI; `logs.jsonl` – nhật ký) nằm trong volume `<tên-thư-mục>_tuvi-data`.
+Dữ liệu (`db.json` – tài khoản, hồ sơ, công cụ gợi ý, lượt dùng, câu trả lời Tổng kết; `config.json` – cấu hình AI; `logs.jsonl` – nhật ký) nằm trong volume `<tên-thư-mục>_tuvi-data`.
 
 Sao lưu ra `backup.tgz`:
 

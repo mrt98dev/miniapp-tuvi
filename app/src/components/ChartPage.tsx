@@ -22,7 +22,10 @@ export default function ChartPage({ input, qs }: { input: BirthInput; qs: string
   useEffect(() => {
     if (!res.data) return;
     setLast(res.data);
-    saveHistory({ qs, label: res.data.historyLabel, at: Date.now() });
+    // Lịch sử lưu theo người (bỏ năm xem), để chuyển năm không tạo thêm mục trùng.
+    const q = new URLSearchParams(qs);
+    q.delete('xem');
+    saveHistory({ qs: q.toString(), label: res.data.historyLabel, at: Date.now() });
   }, [res.data, qs]);
 
   const data = res.data ?? (res.loading ? last : undefined);

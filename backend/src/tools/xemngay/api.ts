@@ -5,8 +5,9 @@ import { profileToBirthInput } from '../../lib/profile';
 import { handler, needInput, qInt, ToolInputError, type ToolReq } from '../types';
 import { ZODIAC_EMOJI } from '../congiap/engine';
 import { CYCLE_INFO } from '../thansohoc/data';
+import { nowVN } from '../bazi/view';
 import {
-  LEVEL_LABEL, PURPOSES, WEEKDAY, bestDays, daySummary, flagText, isXung, levelOf, monthDays, personalDays, purposeLabel, scoreDay,
+  LEVEL_LABEL, PURPOSES, WEEKDAY, bestDays, dayInfo, daySummary, flagText, isXung, levelOf, monthDays, personalDays, purposeLabel, scoreDay,
   type DayInfo, type Purpose,
 } from './engine';
 
@@ -254,7 +255,92 @@ function lichNgay(req: ToolReq) {
   };
 }
 
+
+// ---------------- Vận 7 ngày (trang chủ) ----------------
+const WD_SHORT = ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'];
+const GOOD_AT = 68;
+const CAREFUL_AT = 48;
+/** "Ngọ 11–13h" cho một canh giờ. */
+/** Viết thường chữ đầu để nối thành câu ("cưới hỏi, đi xa"). */
+const lowerFirst = (t: string) => t.charAt(0).toLocaleLowerCase('vi') + t.slice(1);
+const gioNgan = (c: number) => `${CHI[c]} ${(2 * c + 23) % 24}–${(2 * c + 1) % 24}h`;
+
+function verdict(score: number, rel: string | null): string {
+  if (rel === 'Xung tuổi') return 'Ngày xung tuổi — giữ nhịp chậm, hoãn quyết định lớn và đi xa.';
+  if (score >= 80) return 'Ngày rất thuận — thời điểm tốt để khởi sự việc quan trọng.';
+  if (score >= GOOD_AT) return 'Ngày thuận lợi, có thể chủ động xúc tiến việc đang ấp ủ.';
+  if (score >= CAREFUL_AT) return 'Ngày bình ổn, hợp với việc thường nhật và chuẩn bị.';
+  return 'Ngày kém thuận — làm chắc từng việc nhỏ, chưa nên mở việc lớn.';
+}
+
+function startDate(req: ToolReq): { d: number; m: number; y: number } {
+  const tu = req.q.get('tu');
+  if (tu) {
+    const mt = tu.match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/);
+    const dt = mt && new Date(Date.UTC(+mt[1], +mt[2] - 1, +mt[3]));
+    if (!dt || dt.getUTCDate() !== +mt![3] || +mt![1] < 1800 || +mt![1] > 2199) throw new ToolInputError('Ngày bắt đầu không hợp lệ.');
+    return { d: +mt![3], m: +mt![2], y: +mt![1] };
+  }
+  const n = nowVN();
+  return { d: n.day, m: n.month, y: n.year };
+}
+
+function van7Ngay(req: ToolReq) {
+  const start = startDate(req);
+  const base = Date.UTC(start.y, start.m - 1, start.d);
+  const infos = Array.from({ length: 7 }, (_, i) => {
+    const dt = new Date(base + i * 86_400_000);
+    return dayInfo(dt.getUTCDate(), dt.getUTCMonth() + 1, dt.getUTCFullYear());
+  });
+  // Ngày sinh: ưu tiên query của trang, sau đó hồ sơ đang chọn.
+  let birth: ReturnType<typeof resolveBirth> | null = null;
+  try {
+    const input = req.input ?? (req.profile ? profileToBirthInput(req.profile) : null);
+    if (input) birth = resolveBirth(input);
+  } catch { birth = null; }
+  const scored = birth
+    ? personalDays(infos, birth.yearChi, birth.solar.day, birth.solar.month).map((p) => ({ info: p.info, score: p.score, rel: p.rel as string | null, relTone: p.relTone as Tone }))
+    : infos.map((info) => ({ info, score: scoreDay(info, 'moi-viec').score, rel: null as string | null, relTone: '' as Tone }));
+
+  const best = scored.reduce((b, x, i) => (x.score > scored[b].score ? i : b), 0);
+  const days = scored.map(({ info, score, rel, relTone }, i) => ({
+    iso: `${info.y}-${pad(info.m)}-${pad(info.d)}`,
+    d: info.d,
+    dm: `${info.d}/${info.m}`,
+    short: i === 0 ? 'Nay' : WD_SHORT[info.weekday],
+    title: i === 0 ? `Hôm nay, ${info.d}/${info.m}` : `${WEEKDAY[info.weekday]} ${info.d}/${info.m}`,
+    lunar: `${info.lunar.day}/${info.lunar.month}${info.lunar.leap ? ' nhuận' : ''} âm · ${info.canChi.day}`,
+    score,
+    level: levelOf(score),
+    verdict: verdict(score, rel),
+    rel: rel && birth ? { label: rel === 'Trùng tuổi' ? `Trùng chi tuổi ${CHI[birth.yearChi]}` : `${rel} với tuổi ${CHI[birth.yearChi]}`, tone: relTone } : null,
+    than: `${info.than.good ? 'Hoàng đạo' : 'Hắc đạo'} ${info.than.name}`,
+    // Ưu tiên giờ hoàng đạo ban ngày (Mão–Tuất, 5h–21h), thiếu mới lấy giờ đêm.
+    hours: [...info.gioHoangDao.filter((c) => c >= 3 && c <= 10), ...info.gioHoangDao.filter((c) => c < 3 || c > 10)].slice(0, 3).map(gioNgan).join(' · '),
+    nen: info.nen.map(lowerFirst),
+    kieng: info.kieng.map(lowerFirst),
+  }));
+  return {
+    personal: !!birth,
+    tuoi: birth ? `Tuổi ${birth.canChi.year}` : null,
+    goodAt: GOOD_AT,
+    carefulAt: CAREFUL_AT,
+    best,
+    bestLabel: `Đẹp nhất ${days[best].dm}`,
+    days,
+    aria: 'Điểm vận 7 ngày: ' + days.map((x, i) => `${i === 0 ? 'hôm nay' : x.dm} ${x.score}`).join(', '),
+  };
+}
+
 export const handlers = {
+  'van-7-ngay': handler({
+    run: van7Ngay,
+    context: (r) =>
+      [
+        `Vận 7 ngày tới${r.tuoi ? ` (${r.tuoi})` : ' (chưa có hồ sơ, chấm theo ngày chung)'}. Ngày đẹp nhất: ${r.days[r.best].title}.`,
+        ...r.days.map((x) => `- ${x.title} (${x.lunar}): ${x.score}/100, ${x.than}${x.rel ? `, ${x.rel.label}` : ''}. Giờ tốt: ${x.hours}. Nên: ${x.nen.join(', ')}. Tránh: ${x.kieng.join(', ')}.`),
+      ].join('\n'),
+  }),
   'xem-ngay': xn('moi-viec'),
   'xem-ngay-cuoi-hoi': xn('cuoi-hoi'),
   'xem-ngay-khai-truong': xn('khai-truong'),

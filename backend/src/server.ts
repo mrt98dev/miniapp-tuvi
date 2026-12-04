@@ -2,7 +2,9 @@ import http, { type IncomingMessage, type ServerResponse } from 'node:http';
 import { pathToFileURL } from 'node:url';
 import { MAX_BODY_BYTES, PORT, TRUST_PROXY } from './config.js';
 import { BadRequest, KEY, MAX_CONTEXT, ProviderError, buildProviderBody, callProvider, contentOf, hasImage, parseRequest, type AiRequest, type Msg, type ResolvedAi } from './ai.js';
-import { AuthError, changePassword, login, logout, publicUser, register, revokeSessions, setPassword, userFromToken } from './auth.js';
+import { AuthError, changePassword, login, loginWithHost, logout, publicUser, register, revokeSessions, setPassword, userFromToken } from './auth.js';
+import { HostAuthError, verifyHostToken } from './hostAuth.js';
+import { complete as completeOnboard, MAX_TOPICS, OnboardError, prefsContext, preview as onboardPreview, RELATIONSHIPS, TOPICS } from './onboard.js';
 import { getDb, persist, userData, type User } from './db.js';
 import { addLog, recentLogs, stats } from './logs.js';
 import { DEFAULT_GLOBAL, DEFAULT_SCOPES } from './prompts.js';
@@ -14,6 +16,7 @@ import { currentLunarYear, type BirthInput } from './engine/chart.js';
 import { hasHandler, makeReq, runTool, toolContext, ToolInputError } from './tools/run.js';
 import { adminToolsMeta, GROUPS, TOOLS } from './catalog.js';
 import ICONS from './icons.gen.json' with { type: 'json' };
+import { HOME_DEFAULT, homeTools, recordUsage, setFeedback, setHomeTools, todayState, tongKet } from './tongket.js';
 
 // ---------- tiện ích HTTP ----------
 class HttpError extends Error {
@@ -126,7 +129,7 @@ function resolveAi(r: AiRequest, user: User): ResolvedAi {
   if (r.tool === 'hoi-ai') {
     const d = userData(user.id);
     const active = d.profiles.find((p) => p.id === d.activeProfileId);
-    context = profileContext(active, r.withFamily ? d.profiles.filter((p) => p.id !== active?.id) : []);
+    context = [profileContext(active, r.withFamily ? d.profiles.filter((p) => p.id !== active?.id) : []), prefsContext(d.prefs)].filter(Boolean).join('\n\n');
   } else if (hasHandler(r.key)) {
     const { profile, profiles } = profilesFor(user, {});
     context = `${todayContext()}\n\n${toolContext(r.key, makeReq(r.q, profile, profiles, r.extra))}`;
@@ -257,6 +260,19 @@ async function handleAuth(req: IncomingMessage, res: ServerResponse, route: stri
     const r = await login(body);
     return send(res, 200, r, cors);
   }
+  if (route === 'POST /api/auth/host') {
+    if (!allow('host:' + ip, 30, 15 * 60_000)) throw new HttpError(429, 'Thử đăng nhập quá nhiều lần, vui lòng đợi ít phút.');
+    const body = await readJson(req);
+    try {
+      const identity = await verifyHostToken(String(body.token ?? '').trim());
+      const r = loginWithHost(identity);
+      const d = userData(r.user.id);
+      return send(res, 200, { token: r.token, user: r.user, needOnboard: d.profiles.length === 0 }, cors);
+    } catch (e) {
+      if (e instanceof HostAuthError) throw new HttpError(e.status, e.message);
+      throw e;
+    }
+  }
   if (route === 'POST /api/auth/logout') {
     logout(req.headers.authorization);
     return send(res, 200, { ok: true }, cors);
@@ -292,6 +308,53 @@ async function handleMe(req: IncomingMessage, res: ServerResponse, route: string
     d.updatedAt = new Date().toISOString();
     persist();
     return send(res, 200, { profiles: d.profiles, activeId: d.activeProfileId }, cors);
+  }
+  const save = () => {
+    d.updatedAt = new Date().toISOString();
+    persist();
+  };
+  if (route === 'POST /api/me/onboard') {
+    const b = await readJson(req);
+    try {
+      completeOnboard(d, b);
+    } catch (e) {
+      if (e instanceof OnboardError) throw new HttpError(400, e.message);
+      throw e;
+    }
+    save();
+    return send(res, 200, { profiles: d.profiles, activeId: d.activeProfileId }, cors);
+  }
+  if (route === 'GET /api/me/home') return send(res, 200, { ...homeTools(d), today: todayState(d) }, cors);
+  if (route === 'PUT /api/me/home-tools') {
+    const b = await readJson(req);
+    try {
+      setHomeTools(d, b.tools ?? null);
+    } catch (e) {
+      throw new HttpError(400, (e as Error).message);
+    }
+    save();
+    return send(res, 200, homeTools(d), cors);
+  }
+  if (route === 'POST /api/me/usage') {
+    const b = await readJson(req);
+    if (!allow('usage:' + user.id, 120)) return send(res, 200, { ok: false }, cors);
+    const ok = recordUsage(d, b.tool);
+    if (ok) save();
+    return send(res, 200, { ok }, cors);
+  }
+  if (route === 'PUT /api/me/feedback') {
+    const b = await readJson(req);
+    try {
+      setFeedback(d, b.date, b.answer ?? null);
+    } catch (e) {
+      throw new HttpError(400, (e as Error).message);
+    }
+    save();
+    return send(res, 200, { ok: true, today: todayState(d) }, cors);
+  }
+  if (route === 'GET /api/me/tong-ket') {
+    const m = new URL(req.url ?? '/', 'http://x').searchParams.get('m');
+    return send(res, 200, tongKet(d, d.profiles.find((p) => p.id === d.activeProfileId) ?? null, m), cors);
   }
   if (route === 'GET /api/me/chat') return send(res, 200, { messages: d.chat }, cors);
   if (route === 'PUT /api/me/chat') {
@@ -460,7 +523,7 @@ export function createApp() {
 
       if (route === 'GET /api/health') return send(res, 200, { ok: true, configured: !!cfg.settings.apiKey }, cors);
       if (route === 'GET /api/today') return send(res, 200, todayInfo(), cors);
-      if (route === 'GET /api/catalog') return send(res, 200, { groups: GROUPS, tools: TOOLS }, cors);
+      if (route === 'GET /api/catalog') return send(res, 200, { groups: GROUPS, tools: TOOLS, homeDefault: HOME_DEFAULT }, cors);
       const im = url.pathname.match(/^\/api\/icon\/([a-z0-9-]+)\.svg$/);
       if (im && req.method === 'GET') {
         const svg = (ICONS as Record<string, string>)[im[1]];
@@ -469,6 +532,8 @@ export function createApp() {
         return res.end(svg);
       }
       if (route === 'POST /api/birth/check') return send(res, 200, checkBirth(await readJson(req)), cors);
+      if (route === 'GET /api/onboard/options') return send(res, 200, { topics: TOPICS, relationships: RELATIONSHIPS, maxTopics: MAX_TOPICS }, cors);
+      if (route === 'POST /api/onboard/preview') return send(res, 200, onboardPreview((await readJson(req)).input), cors);
       if (route === 'POST /api/ai/chat') return await handleChat(req, res, cfg, cors);
       const tm = url.pathname.match(/^\/api\/tool\/([a-z0-9.-]+)$/);
       if (tm && req.method === 'POST') return await handleTool(req, tm[1], cors, res);

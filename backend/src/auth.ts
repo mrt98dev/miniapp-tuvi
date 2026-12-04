@@ -52,6 +52,8 @@ export interface PublicUser {
   name: string;
   role: Role;
   locked: boolean;
+  /** Đăng nhập qua app chủ: không đổi mật khẩu được. */
+  via: 'host' | 'password';
   createdAt: string;
   lastLoginAt?: string;
 }
@@ -62,6 +64,7 @@ export const publicUser = (u: User): PublicUser => ({
   name: u.name,
   role: u.role,
   locked: !!u.locked,
+  via: u.via === 'host' ? 'host' : 'password',
   createdAt: u.createdAt,
   lastLoginAt: u.lastLoginAt,
 });
@@ -104,6 +107,33 @@ export async function register(body: { identifier?: unknown; password?: unknown;
   const token = createSession(u);
   persist();
   return { token, user: publicUser(u) };
+}
+
+/** Đăng nhập bằng danh tính app chủ đã xác thực: tạo tài khoản ở lần đầu, cấp phiên của mini-app. */
+export function loginWithHost(id: { id: string; name: string; phone?: string }) {
+  const identifier = `host:${id.id}`;
+  const d = getDb();
+  let u = d.users.find((x) => x.identifier === identifier);
+  const created = !u;
+  if (!u) {
+    u = {
+      id: crypto.randomUUID(),
+      identifier,
+      name: id.name || 'Bạn',
+      // Không có mật khẩu: verifyPassword luôn sai với chuỗi rỗng.
+      passHash: '',
+      via: 'host',
+      role: isBootstrapAdmin(identifier) || (!!id.phone && isBootstrapAdmin(normalizeIdentifier(id.phone) ?? '')) ? 'admin' : 'user',
+      createdAt: new Date().toISOString(),
+    };
+    d.users.push(u);
+  }
+  if (u.locked) throw new AuthError(403, 'Tài khoản đã bị khóa. Vui lòng liên hệ quản trị viên.');
+  if (id.phone) u.phone = id.phone;
+  u.lastLoginAt = new Date().toISOString();
+  const token = createSession(u);
+  persist();
+  return { token, user: publicUser(u), created };
 }
 
 // Băm giả để thời gian phản hồi như nhau khi tài khoản không tồn tại.
@@ -150,6 +180,7 @@ export function revokeSessions(userId: string, exceptHash?: string) {
 }
 
 export async function changePassword(u: User, header: string | undefined, oldPw: string, newPw: string) {
+  if (u.via === 'host') throw new AuthError(400, 'Tài khoản đăng nhập qua app chủ không dùng mật khẩu.');
   if (!(await verifyPassword(oldPw, u.passHash))) throw new AuthError(400, 'Mật khẩu hiện tại không đúng.');
   checkPasswordRule(newPw);
   u.passHash = await hashPassword(newPw);

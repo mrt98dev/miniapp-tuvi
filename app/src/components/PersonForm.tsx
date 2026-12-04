@@ -2,7 +2,6 @@ import { useState, type ReactNode } from 'react';
 import type { BirthInput, Gender } from '@be/engine/chart';
 import { GIO_LABELS } from '../lib/labels';
 import { api } from '../lib/api';
-import { useToday } from '../lib/today';
 
 const range = (a: number, b: number) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 
@@ -17,8 +16,9 @@ export interface PersonFormOptions {
   hour?: 'required' | 'chart' | 'optional' | 'none';
   gender?: boolean;
   name?: boolean;
+  /** Giữ năm xem đang có (từ link/trang kết quả) khi gửi lại form. Form không hỏi năm xem: backend mặc định năm hiện tại, trang kết quả có nút ‹ › đổi năm. */
   viewYear?: boolean;
-  /** Hiện tùy chọn nâng cao (giờ Tý muộn, tháng nhuận). */
+  /** Giữ quy ước tháng nhuận có sẵn trong link khi gửi lại form (form không hỏi; backend mặc định 1–15 tháng trước, 16–30 tháng sau). */
   advanced?: boolean;
 }
 
@@ -47,9 +47,6 @@ export default function PersonForm({
   const [hourChi, setHourChi] = useState(
     initial?.hourChi ?? (initial?.hour !== undefined ? Math.floor((initial.hour + 1) / 2) % 12 : hourMode === 'chart' ? 0 : -1),
   );
-  const today = useToday();
-  const [viewYear, setViewYear] = useState(initial?.viewYear ?? today.lunarYear);
-  const [leapRule, setLeapRule] = useState(initial?.leapMonthRule ?? 'split_15');
   const [error, setError] = useState('');
   const [needGuess, setNeedGuess] = useState(false);
   const [checking, setChecking] = useState(false);
@@ -60,8 +57,8 @@ export default function PersonForm({
     setNeedGuess(false);
     const input: BirthInput = { calendar, year, month, day, gender };
     if (askName && name.trim()) input.name = name.trim();
-    if (askView) input.viewYear = viewYear;
-    if (advanced) input.leapMonthRule = leapRule;
+    if (askView && initial?.viewYear) input.viewYear = initial.viewYear;
+    if (advanced && initial?.leapMonthRule) input.leapMonthRule = initial.leapMonthRule;
     if (calendar === 'lunar' && leap) input.leapMonth = true;
     if (hourMode !== 'none') {
       if (hourChi >= 0) input.hourChi = hourChi;
@@ -152,31 +149,7 @@ export default function PersonForm({
         </div>
       )}
 
-      {askView && (
-        <div className="field">
-          <label htmlFor="pf-xem">Năm xem (âm lịch)</label>
-          <input id="pf-xem" type="number" className="input" min={1900} max={2200} value={viewYear} onChange={(e) => setViewYear(+e.target.value)} />
-        </div>
-      )}
-
       {children}
-
-      {advanced && (
-        <details className="adv">
-          <summary>Tùy chọn nâng cao</summary>
-          <div className="form">
-            <div className="field">
-              <label htmlFor="pf-nr">Sinh tháng nhuận</label>
-              <select id="pf-nr" className="select" value={leapRule} onChange={(e) => setLeapRule(e.target.value as 'split_15')}>
-                <option value="split_15">Ngày 1–15 tính tháng trước, 16–30 tính tháng sau</option>
-                <option value="current">Tính theo tháng chính (tháng trước)</option>
-                <option value="next">Tính sang tháng sau</option>
-              </select>
-            </div>
-            <p className="hint">Lịch âm tính theo múi giờ Việt Nam (UTC+7), thuật toán Hồ Ngọc Đức.</p>
-          </div>
-        </details>
-      )}
 
       {error && (
         <p className="error" role="alert">

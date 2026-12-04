@@ -44,9 +44,21 @@ export function decodeInput(qs: string): BirthInput | null {
 const KEY = 'tuvi.history.v1';
 export interface HistoryItem { qs: string; label: string; at: number }
 
+/** Bỏ năm xem khỏi khóa lịch sử (mục cũ có thể còn tham số này). */
+const historyKey = (qs: string) => {
+  const q = new URLSearchParams(qs);
+  q.delete('xem');
+  return q.toString();
+};
+
 export function loadHistory(): HistoryItem[] {
   try {
-    return JSON.parse(localStorage.getItem(KEY) || '[]');
+    const list = JSON.parse(localStorage.getItem(KEY) || '[]') as HistoryItem[];
+    const seen = new Set<string>();
+    return list.filter((h) => {
+      const k = historyKey(h.qs);
+      return !seen.has(k) && !!seen.add(k);
+    });
   } catch {
     return [];
   }
@@ -54,7 +66,7 @@ export function loadHistory(): HistoryItem[] {
 
 export function saveHistory(item: HistoryItem) {
   try {
-    const list = loadHistory().filter((h) => h.qs !== item.qs);
+    const list = loadHistory().filter((h) => historyKey(h.qs) !== historyKey(item.qs));
     list.unshift(item);
     localStorage.setItem(KEY, JSON.stringify(list.slice(0, 12)));
   } catch {
@@ -64,7 +76,7 @@ export function saveHistory(item: HistoryItem) {
 
 export function removeHistory(qs: string) {
   try {
-    localStorage.setItem(KEY, JSON.stringify(loadHistory().filter((h) => h.qs !== qs)));
+    localStorage.setItem(KEY, JSON.stringify(loadHistory().filter((h) => historyKey(h.qs) !== historyKey(qs))));
   } catch {
     /* bỏ qua */
   }

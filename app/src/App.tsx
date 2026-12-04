@@ -1,17 +1,21 @@
 import { Suspense, lazy, useEffect, useState } from 'react';
-import { ChevronLeft, House, LayoutGrid, Settings2, Sparkles, UserRound, type LucideIcon } from 'lucide-react';
+import { CalendarCheck, ChevronLeft, House, LayoutGrid, Sparkles, UserRound, type LucideIcon } from 'lucide-react';
 import Home from './components/Home';
 import BirthForm from './components/BirthForm';
 import ChartPage from './components/ChartPage';
 import ProfilePage from './components/ProfilePage';
 import AskAi from './components/AskAi';
 import LoginPage from './components/LoginPage';
+import TongKet from './components/TongKet';
+import Onboarding, { onboardLater } from './components/Onboarding';
+import { listProfiles } from './lib/profiles';
+import { recordUsage } from './lib/home';
 import { useAuth } from './lib/auth';
 import { CatalogPage, ComingSoon, GroupPage } from './components/Catalog';
 import { Boundary } from './components/ToolShell';
 import { decodeInput } from './lib/params';
 import { go } from './lib/nav';
-import { findGroup, findTool } from './tools/registry';
+import { TOOLS, findGroup, findTool, toolHref } from './tools/registry';
 import { TOOL_COMPONENTS } from './tools';
 
 const AdminPage = lazy(() => import('./components/admin/AdminPage'));
@@ -37,20 +41,37 @@ export default function App() {
   const hash = useHashRoute();
   const [path, qs = ''] = hash.slice(1).split('?');
   const seg = path.split('/').filter(Boolean); // ['cc', 'bat-tu']
-  const { user } = useAuth();
-  const tabs = user?.role === 'admin' ? [...TABS, ADMIN_TAB] : TABS;
+  const { user, ready, hostError } = useAuth();
+  const tabs = TABS;
   const isTab = tabs.some(([p]) => p === (path || '/'));
+
+  // Ghi lượt mở công cụ (cho gợi ý trang chủ và Tổng kết); chỉ gửi khi đã đăng nhập.
+  const usedTool = seg[0] === 'cc' ? findTool(seg[1]) : TOOLS.find((t) => t.href && toolHref(t) === '#' + path);
+  const usedId = usedTool?.ready ? usedTool.id : null;
+  useEffect(() => {
+    if (user && usedId) recordUsage(usedId);
+  }, [user, usedId]);
+
+  // Đã đăng nhập mà chưa có hồ sơ → luồng chào mừng (trừ khi đã bấm "Để sau" trong phiên này).
+  const needOnboard = ready && !!user && path in { '': 1, '/': 1 } && listProfiles().length === 0 && !onboardLater();
+  useEffect(() => {
+    if (needOnboard) go('#/chao-mung');
+  }, [needOnboard]);
 
   let body: React.ReactNode;
   let title = 'Tử Vi Mini';
   let back: string | null = null;
 
-  if (path === '/dang-nhap') {
+  if (path === '/chao-mung') {
+    title = 'Chào mừng';
+    body = <Onboarding />;
+  } else if (path === '/dang-nhap') {
     title = 'Tài khoản';
     back = '#/ho-so';
     body = <LoginPage />;
   } else if (path === '/quan-tri') {
     title = 'Quản trị';
+    back = '#/ho-so';
     body = (
       <Boundary>
         <Suspense fallback={<div className="page"><div className="card muted">Đang tải…</div></div>}>
@@ -61,6 +82,9 @@ export default function App() {
   } else if (path === '/hoi-ai') {
     title = 'Hỏi AI';
     body = <AskAi />;
+  } else if (path === '/tong-ket') {
+    title = 'Tổng kết';
+    body = <TongKet />;
   } else if (path === '/ho-so') {
     title = 'Hồ sơ';
     body = <ProfilePage />;
@@ -119,6 +143,11 @@ export default function App() {
           )}
         </div>
       </header>
+      {hostError && (
+        <div className="page" style={{ paddingBottom: 0 }}>
+          <div className="card error" role="alert">{hostError}</div>
+        </div>
+      )}
       {body}
       {isTab && <TabBar tabs={tabs} path={path || '/'} />}
     </div>
@@ -130,10 +159,9 @@ const TABS: Tab[] = [
   ['/', House, 'Trang chủ'],
   ['/cong-cu', LayoutGrid, 'Công cụ'],
   ['/hoi-ai', Sparkles, 'Hỏi AI'],
+  ['/tong-ket', CalendarCheck, 'Tổng kết'],
   ['/ho-so', UserRound, 'Hồ sơ'],
 ];
-/** Chỉ tài khoản quản trị mới thấy. */
-const ADMIN_TAB: Tab = ['/quan-tri', Settings2, 'Quản trị'];
 
 function TabBar({ tabs, path }: { tabs: Tab[]; path: string }) {
   const active = Math.max(0, tabs.findIndex(([p]) => p === path));

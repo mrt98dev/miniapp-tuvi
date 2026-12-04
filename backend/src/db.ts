@@ -16,6 +16,10 @@ export interface User {
   passHash: string;
   role: Role;
   locked?: boolean;
+  /** 'host' = tài khoản tạo khi đăng nhập bằng token của app chủ (không có mật khẩu). */
+  via?: 'host';
+  /** Số điện thoại app chủ cung cấp (nếu có). */
+  phone?: string;
   createdAt: string;
   lastLoginAt?: string;
 }
@@ -32,6 +36,16 @@ export interface UserData {
   activeProfileId: string | null;
   /** Cuộc hỏi AI đang mở ở trang Hỏi AI (không lưu ảnh). */
   chat: Msg[];
+  /** Công cụ gợi ý ở trang chủ do người dùng tự chọn; null/thiếu = tự động theo lượt dùng. */
+  homeTools?: string[] | null;
+  /** Lượt mở công cụ theo tháng: { 'YYYY-MM': { toolId: số lần } }. */
+  usage?: Record<string, Record<string, number>>;
+  /** Phản hồi "vận hôm nay có đúng không": { 'YYYY-MM-DD': câu trả lời }. */
+  feedback?: Record<string, 'dung' | 'mot-phan' | 'chua'>;
+  /** Đã qua (hoặc bỏ qua) luồng chào mừng. */
+  onboarded?: boolean;
+  /** Thông tin thêm từ luồng chào mừng, dùng để cá nhân hóa câu trả lời AI. */
+  prefs?: { topics: string[]; relationship: string | null; hasChildren: boolean; consentAt?: string };
   updatedAt: string;
 }
 

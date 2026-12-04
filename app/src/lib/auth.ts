@@ -9,6 +9,8 @@ export interface User {
   name: string;
   role: 'user' | 'admin';
   locked: boolean;
+  /** 'host' = đăng nhập qua token của app chủ (không có mật khẩu). */
+  via: 'host' | 'password';
   createdAt: string;
   lastLoginAt?: string;
 }
@@ -17,9 +19,30 @@ interface State {
   user: User | null;
   /** Đã kiểm tra xong phiên lúc mở app. */
   ready: boolean;
+  /** Lỗi khi đăng nhập bằng token app chủ (link ?token=...). */
+  hostError?: string;
 }
 
-let state: State = { user: null, ready: !getToken() };
+/** Token app chủ trong link (`?token=` hoặc `#/...?token=`): lấy ra rồi xóa khỏi thanh địa chỉ để không lộ khi chia sẻ link. */
+function takeHostToken(): string | null {
+  try {
+    const url = new URL(window.location.href);
+    let t = url.searchParams.get('token');
+    url.searchParams.delete('token');
+    const [hp, hq = ''] = url.hash.slice(1).split('?');
+    const hs = new URLSearchParams(hq);
+    t ||= hs.get('token');
+    hs.delete('token');
+    url.hash = hp + (hs.toString() ? '?' + hs : '');
+    if (t) window.history.replaceState(null, '', url.toString());
+    return t?.trim() || null;
+  } catch {
+    return null;
+  }
+}
+const hostToken = takeHostToken();
+
+let state: State = { user: null, ready: !getToken() && !hostToken };
 const subs = new Set<() => void>();
 const set = (s: Partial<State>) => {
   state = { ...state, ...s };
@@ -54,6 +77,23 @@ async function afterLogin(token: string, user: User) {
 
 /** Gọi một lần khi mở app. */
 export async function initAuth() {
+  if (hostToken) {
+    try {
+      const r = await api<{ token: string; user: User; needOnboard: boolean }>('/api/auth/host', { body: { token: hostToken } });
+      setToken(r.token);
+      await pullProfiles(false).catch(() => undefined);
+      // Chưa có hồ sơ → luồng chào mừng; có rồi → trang chủ (giữ trang trong link nếu có).
+      const path = (window.location.hash || '#/').split('?')[0];
+      if (r.needOnboard) window.location.hash = '#/chao-mung';
+      else if (path === '#/chao-mung') window.location.hash = '#/';
+      return set({ user: r.user, ready: true, hostError: undefined });
+    } catch (e) {
+      // Không xác thực được: bỏ phiên cũ trên máy (có thể là người dùng khác của app chủ).
+      setToken(null);
+      clearLocalProfiles();
+      return set({ user: null, ready: true, hostError: (e as Error).message });
+    }
+  }
   if (!getToken()) return set({ ready: true });
   try {
     const { user } = await api<{ user: User }>('/api/auth/me');

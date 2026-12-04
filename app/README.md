@@ -35,7 +35,7 @@ Chạy cả hệ thống bằng Docker: xem [`../DOCKER.md`](../DOCKER.md).
 | `src/tools/registry.ts` | Bản danh mục tải từ `GET /api/catalog` (dữ liệu gốc: `backend/src/catalog.ts`) |
 | `src/tools/index.tsx` | Ánh xạ id công cụ → component hiển thị (tải lười) |
 | `src/tools/<nhóm>/` | Component hiển thị kết quả từng công cụ |
-| `src/components/` | Trang chủ, danh mục, form, khung công cụ, lá số 12 cung, Hỏi AI, Quản trị |
+| `src/components/` | Trang chủ (vận 7 ngày, công cụ gợi ý sửa được, câu hỏi buổi tối), Tổng kết tháng, danh mục, form, khung công cụ, lá số 12 cung, Hỏi AI, Quản trị |
 
 Icon công cụ/nhóm: trường `icon` trong danh mục là tên icon màu [Fluent Emoji Flat](https://icon-sets.iconify.design/fluent-emoji-flat/)
 (vd. `compass`). Backend phục vụ ảnh ở `GET /api/icon/<tên>.svg`, mini-app hiển thị qua `src/components/ToolIcon.tsx`.

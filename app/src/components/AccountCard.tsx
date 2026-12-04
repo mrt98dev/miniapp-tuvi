@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { ChevronRight, Settings2 } from 'lucide-react';
 import { logout, updateAccount, useAuth } from '../lib/auth';
 import { go } from '../lib/nav';
 import { loginHref } from './LoginPage';
@@ -58,10 +59,20 @@ export default function AccountCard() {
         <span className="acc-avatar" aria-hidden>{user.name.slice(0, 1).toUpperCase()}</span>
         <div style={{ flex: 1, minWidth: 0 }}>
           <strong>{user.name}</strong> {user.role === 'admin' && <span className="badge hot">Quản trị viên</span>}
-          <div className="small muted acc-id">{user.identifier}</div>
+          <div className="small muted acc-id">{user.via === 'host' ? 'Đăng nhập qua ứng dụng chủ' : user.identifier}</div>
         </div>
       </div>
       {msg && <p className="small good-text">{msg}</p>}
+      {user.role === 'admin' && open === 'none' && (
+        <button className="menu-row" onClick={() => go('#/quan-tri')}>
+          <span className="menu-ic" aria-hidden><Settings2 size={18} /></span>
+          <span className="menu-text">
+            <strong>Quản trị</strong>
+            <span className="small muted">Kết nối AI, prompt, người dùng, nhật ký</span>
+          </span>
+          <ChevronRight size={18} className="muted" aria-hidden />
+        </button>
+      )}
       {open !== 'none' ? (
         <form className="form" onSubmit={save}>
           {open === 'name' ? (
@@ -90,9 +101,8 @@ export default function AccountCard() {
         </form>
       ) : (
         <div className="acc-actions">
-          {user.role === 'admin' && <button className="btn gold small" onClick={() => go('#/quan-tri')}>Quản trị</button>}
           <button className="btn ghost small" onClick={() => { setName(user.name); setOpen('name'); setMsg(''); }}>Đổi tên</button>
-          <button className="btn ghost small" onClick={() => { setOpen('pw'); setMsg(''); }}>Đổi mật khẩu</button>
+          {user.via !== 'host' && <button className="btn ghost small" onClick={() => { setOpen('pw'); setMsg(''); }}>Đổi mật khẩu</button>}
           <button className="btn ghost small" onClick={() => logout()}>Đăng xuất</button>
         </div>
       )}

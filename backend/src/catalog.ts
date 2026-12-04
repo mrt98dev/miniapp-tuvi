@@ -17,6 +17,8 @@ export interface ToolDef {
   desc: string;
   /** Tên icon Fluent Emoji Flat (https://icon-sets.iconify.design/fluent-emoji-flat/), phục vụ ở GET /api/icon/<tên>.svg. */
   icon: string;
+  /** Tên ngắn cho ô nhỏ (công cụ gợi ý ở trang chủ). */
+  short?: string;
   ready?: boolean;
   /** Công cụ mà AI là phần chính (đọc ảnh, giải mộng…). */
   ai?: boolean;
@@ -43,7 +45,7 @@ export const GROUPS: ToolGroup[] = [
 
 export const TOOLS: ToolDef[] = [
   // --- Tử vi (9) ---
-  { id: 'la-so-tu-vi', group: 'tu-vi', title: 'Lập lá số tử vi', desc: 'An sao 12 cung, luận giải từng cung', icon: 'yin-yang', ready: true, hot: true, href: '#/tu-vi' },
+  { id: 'la-so-tu-vi', group: 'tu-vi', title: 'Lập lá số tử vi', short: 'Lập lá số', desc: 'An sao 12 cung, luận giải từng cung', icon: 'yin-yang', ready: true, hot: true, href: '#/tu-vi' },
   { id: 'tu-vi-tron-doi', group: 'tu-vi', title: 'Tử vi trọn đời', desc: 'Bản luận giải tổng hợp trọn đời', icon: 'scroll', ready: true },
   { id: 'luan-van-menh', group: 'tu-vi', title: 'Luận vận mệnh', desc: 'Nạp âm, ba trụ, số chủ đạo — không cần giờ sinh', icon: 'herb', ready: true },
   { id: 'giai-doan-cuoc-doi', group: 'tu-vi', title: 'Giai đoạn cuộc đời', desc: 'Tiền vận, trung vận, hậu vận qua các đại hạn', icon: 'chart-increasing', ready: true },
@@ -66,7 +68,7 @@ export const TOOLS: ToolDef[] = [
   { id: 'han-hoang-oc', group: 'van-han', title: 'Hạn Hoang Ốc', desc: 'Tuổi làm nhà theo 6 cung Hoang Ốc', icon: 'derelict-house', ready: true },
 
   // --- Thần số học (9) ---
-  { id: 'than-so-hoc', group: 'than-so-hoc', title: 'Thần số học', desc: 'Toàn bộ chỉ số theo ngày sinh và tên', icon: 'input-numbers', ready: true, hot: true },
+  { id: 'than-so-hoc', group: 'than-so-hoc', title: 'Thần số học', short: 'Thần số học', desc: 'Toàn bộ chỉ số theo ngày sinh và tên', icon: 'input-numbers', ready: true, hot: true },
   { id: 'con-so-chu-dao', group: 'than-so-hoc', title: 'Con số chủ đạo', desc: 'Số đường đời từ ngày sinh', icon: 'keycap-1', ready: true },
   { id: 'bieu-do-ngay-sinh', group: 'than-so-hoc', title: 'Biểu đồ ngày sinh', desc: 'Lưới Pythagoras và mũi tên', icon: 'abacus', ready: true },
   { id: 'nam-ca-nhan', group: 'than-so-hoc', title: 'Năm cá nhân', desc: 'Chu kỳ 9 năm của bạn', icon: 'repeat-button', ready: true },
@@ -107,7 +109,7 @@ export const TOOLS: ToolDef[] = [
   { id: 'boi-kieu', group: 'gieo-que', title: 'Bói Kiều', desc: 'Lẩy Kiều đoán việc', icon: 'green-book', ready: true },
 
   // --- Xem ngày (6) ---
-  { id: 'xem-ngay', group: 'xem-ngay', title: 'Xem ngày tốt xấu', desc: 'Hoàng đạo, hắc đạo, giờ tốt', icon: 'calendar', ready: true },
+  { id: 'xem-ngay', group: 'xem-ngay', title: 'Xem ngày tốt xấu', short: 'Xem ngày', desc: 'Hoàng đạo, hắc đạo, giờ tốt', icon: 'calendar', ready: true },
   { id: 'lich-van-trinh', group: 'xem-ngay', title: 'Lịch vận trình', desc: 'Lịch cá nhân theo tuổi', icon: 'spiral-notepad', ready: true },
   { id: 'xem-ngay-cuoi-hoi', group: 'xem-ngay', title: 'Ngày cưới hỏi', desc: 'Chọn ngày đẹp cưới hỏi', icon: 'ring', ready: true },
   { id: 'xem-ngay-khai-truong', group: 'xem-ngay', title: 'Ngày khai trương', desc: 'Ngày mở hàng, khai trương', icon: 'convenience-store', ready: true },
@@ -115,7 +117,7 @@ export const TOOLS: ToolDef[] = [
   { id: 'xem-ngay-nhap-trach', group: 'xem-ngay', title: 'Ngày nhập trạch', desc: 'Ngày về nhà mới', icon: 'key', ready: true },
 
   // --- Tarot (7) ---
-  { id: 'tarot', group: 'tarot', title: 'Tarot hôm nay', desc: 'Một lá cho ngày mới', icon: 'crystal-ball', ready: true },
+  { id: 'tarot', group: 'tarot', title: 'Tarot hôm nay', short: 'Tarot', desc: 'Một lá cho ngày mới', icon: 'crystal-ball', ready: true },
   { id: 'tarot-tinh-yeu', ai: true, group: 'tarot', title: 'Tarot tình yêu', desc: 'Trải bài tình cảm', icon: 'revolving-hearts', ready: true },
   { id: 'tarot-cong-viec', group: 'tarot', title: 'Tarot công việc', desc: 'Trải bài sự nghiệp', icon: 'office-worker', ready: true },
   { id: 'tarot-tai-chinh', group: 'tarot', title: 'Tarot tài chính', desc: 'Trải bài tiền bạc', icon: 'dollar-banknote', ready: true },

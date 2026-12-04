@@ -47,3 +47,30 @@ describe('API Xem ngày', () => {
     expect(handlers['lich-van-trinh.ngay'].context!(d, req).length).toBeGreaterThan(0);
   });
 });
+
+describe('API Vận 7 ngày', () => {
+  const p = { id: 'a', name: 'A', gender: 'nam' as const, calendar: 'solar' as const, day: 1, month: 1, year: 1999, createdAt: 0 };
+  it('chấm 7 ngày theo tuổi trong hồ sơ', () => {
+    const req = makeReq('tu=2026-12-04', p, [p]);
+    const r = handlers['van-7-ngay'].run(req);
+    rt(r);
+    expect(r.personal).toBe(true);
+    expect(r.days).toHaveLength(7);
+    expect(r.days[0].short).toBe('Nay');
+    expect(r.days[0].title).toBe('Hôm nay, 4/12');
+    expect(r.days[6].iso).toBe('2026-12-10');
+    expect(r.days.every((d) => d.score >= 0 && d.score <= 100 && d.rel)).toBe(true);
+    expect(r.days[r.best].score).toBe(Math.max(...r.days.map((d) => d.score)));
+    expect(JSON.stringify(r)).not.toMatch(/undefined|NaN/);
+    expect(handlers['van-7-ngay'].context!(r, req)).toContain('Ngày đẹp nhất');
+  });
+  it('chưa có hồ sơ: chấm theo ngày chung, qua được cuối tháng/năm', () => {
+    const r = handlers['van-7-ngay'].run(makeReq('tu=2026-12-29', null, []));
+    expect(r.personal).toBe(false);
+    expect(r.days.map((d) => d.iso)).toEqual(['2026-12-29', '2026-12-30', '2026-12-31', '2027-01-01', '2027-01-02', '2027-01-03', '2027-01-04']);
+    expect(r.days.every((d) => d.rel === null)).toBe(true);
+  });
+  it('ngày bắt đầu sai', () => {
+    expect(() => handlers['van-7-ngay'].run(makeReq('tu=2026-02-30', null, []))).toThrow(ToolInputError);
+  });
+});
