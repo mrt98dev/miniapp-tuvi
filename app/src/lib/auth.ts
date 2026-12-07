@@ -8,6 +8,8 @@ export interface User {
   identifier: string;
   name: string;
   role: 'user' | 'admin';
+  /** Quản trị cấp cao nhất. */
+  superAdmin: boolean;
   locked: boolean;
   /** 'host' = đăng nhập qua token của app chủ (không có mật khẩu). */
   via: 'host' | 'password';

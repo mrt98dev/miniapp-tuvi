@@ -405,6 +405,8 @@ function LogsTab() {
 // ---------------- Người dùng ----------------
 interface AdminUser extends User {
   profiles: number;
+  /** Backend quyết định người đang xem được làm gì với tài khoản này. */
+  actions: { role: boolean; lock: boolean; password: boolean; delete: boolean };
 }
 
 function UsersTab({ me }: { me: User }) {
@@ -467,7 +469,7 @@ function UsersTab({ me }: { me: User }) {
               <span className="acc-avatar" aria-hidden>{u.name.slice(0, 1).toUpperCase()}</span>
               <div style={{ flex: 1, minWidth: 0 }}>
                 <strong>{u.name}</strong>{' '}
-                {u.role === 'admin' && <span className="badge hot">Quản trị</span>}{' '}
+                {u.superAdmin ? <span className="badge hot">Quản trị cấp cao nhất</span> : u.role === 'admin' && <span className="badge hot">Quản trị</span>}{' '}
                 {u.locked && <span className="badge">Đã khóa</span>}
                 <div className="small muted acc-id">{u.identifier}</div>
                 <div className="small muted">
@@ -476,21 +478,31 @@ function UsersTab({ me }: { me: User }) {
                 </div>
               </div>
             </div>
-            {u.id !== me.id ? (
+            {u.id === me.id ? (
+              <p className="small muted" style={{ margin: 0 }}>Đây là tài khoản của bạn.</p>
+            ) : Object.values(u.actions).some(Boolean) ? (
               <div className="acc-actions">
-                <button className="btn ghost small" disabled={busyId === u.id} onClick={() => act(u, { role: u.role === 'admin' ? 'user' : 'admin' }, u.role === 'admin' ? `Bỏ quyền quản trị của ${u.name}?` : `Cấp quyền quản trị cho ${u.name}?`)}>
-                  {u.role === 'admin' ? 'Bỏ quyền QT' : 'Cấp quyền QT'}
-                </button>
-                <button className="btn ghost small" disabled={busyId === u.id} onClick={() => act(u, { locked: !u.locked }, u.locked ? undefined : `Khóa tài khoản ${u.name}? Người này sẽ bị đăng xuất.`)}>
-                  {u.locked ? 'Mở khóa' : 'Khóa'}
-                </button>
-                <button className="btn ghost small" disabled={busyId === u.id} onClick={() => resetPw(u)}>Đặt lại mật khẩu</button>
-                <button className="btn ghost small danger" disabled={busyId === u.id} onClick={() => act(u, null, `Xóa vĩnh viễn tài khoản ${u.name} cùng toàn bộ hồ sơ? Không thể hoàn tác.`)}>
-                  Xóa
-                </button>
+                {u.actions.role && (
+                  <button className="btn ghost small" disabled={busyId === u.id} onClick={() => act(u, { role: u.role === 'admin' ? 'user' : 'admin' }, u.role === 'admin' ? `Bỏ quyền quản trị của ${u.name}?` : `Cấp quyền quản trị cho ${u.name}?`)}>
+                    {u.role === 'admin' ? 'Bỏ quyền QT' : 'Cấp quyền QT'}
+                  </button>
+                )}
+                {u.actions.lock && (
+                  <button className="btn ghost small" disabled={busyId === u.id} onClick={() => act(u, { locked: !u.locked }, u.locked ? undefined : `Khóa tài khoản ${u.name}? Người này sẽ bị đăng xuất.`)}>
+                    {u.locked ? 'Mở khóa' : 'Khóa'}
+                  </button>
+                )}
+                {u.actions.password && <button className="btn ghost small" disabled={busyId === u.id} onClick={() => resetPw(u)}>Đặt lại mật khẩu</button>}
+                {u.actions.delete && (
+                  <button className="btn ghost small danger" disabled={busyId === u.id} onClick={() => act(u, null, `Xóa vĩnh viễn tài khoản ${u.name} cùng toàn bộ hồ sơ? Không thể hoàn tác.`)}>
+                    Xóa
+                  </button>
+                )}
               </div>
             ) : (
-              <p className="small muted" style={{ margin: 0 }}>Đây là tài khoản của bạn.</p>
+              <p className="small muted" style={{ margin: 0 }}>
+                {u.superAdmin ? 'Chỉ quản trị cấp cao nhất mới quản lý được tài khoản này.' : 'Bạn không có quyền thao tác với tài khoản này.'}
+              </p>
             )}
           </section>
         ))}

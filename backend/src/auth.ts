@@ -1,7 +1,7 @@
 // Đăng ký, đăng nhập, phiên (token Bearer lưu dạng băm), vai trò.
 import crypto from 'node:crypto';
 import { promisify } from 'node:util';
-import { ADMIN_ACCOUNTS, SESSION_DAYS } from './config.js';
+import { ADMIN_ACCOUNTS, SESSION_DAYS, SUPER_ADMIN_ACCOUNTS } from './config.js';
 import { getDb, persist, type Role, type User } from './db.js';
 
 const scrypt = promisify(crypto.scrypt) as (pw: string, salt: Buffer, len: number, opts: crypto.ScryptOptions) => Promise<Buffer>;
@@ -44,13 +44,48 @@ export function checkPasswordRule(pw: string) {
 }
 
 const isBootstrapAdmin = (identifier: string) =>
-  ADMIN_ACCOUNTS().some((a) => normalizeIdentifier(a) === identifier);
+  isBootstrapSuper(identifier) || ADMIN_ACCOUNTS().some((a) => normalizeIdentifier(a) === identifier);
+
+const isBootstrapSuper = (identifier: string) =>
+  SUPER_ADMIN_ACCOUNTS().some((a) => (a.startsWith('host:') ? a : normalizeIdentifier(a)) === identifier);
+
+/** Tài khoản nằm trong SUPER_ADMIN_ACCOUNTS được nâng lên quản trị cấp cao nhất. */
+function applyBootstrap(u: User, ...ids: string[]) {
+  if (ids.some(isBootstrapSuper)) {
+    u.superAdmin = true;
+    u.role = 'admin';
+  } else if (u.role !== 'admin' && ids.some(isBootstrapAdmin)) u.role = 'admin';
+}
+
+export interface AdminActions {
+  /** Cấp hoặc thu quyền quản trị. */
+  role: boolean;
+  lock: boolean;
+  password: boolean;
+  delete: boolean;
+}
+
+/**
+ * Quyền của một quản trị viên với tài khoản khác. Dùng cho cả kiểm tra ở API lẫn
+ * danh sách hiển thị (client chỉ đọc kết quả này, không tự quyết).
+ * - Không ai tác động lên chính mình qua đây.
+ * - Admin thường không đụng được quản trị cấp cao nhất, và không cấp/thu quyền quản trị.
+ * - Quản trị cấp cao nhất không bị hạ quyền, khóa hay xóa qua API (chỉ đặt lại mật khẩu).
+ */
+export function adminActions(actor: User, target: User): AdminActions {
+  const none = { role: false, lock: false, password: false, delete: false };
+  if (actor.id === target.id || actor.role !== 'admin') return none;
+  if (target.superAdmin) return actor.superAdmin ? { ...none, password: true } : none;
+  return { role: !!actor.superAdmin, lock: true, password: true, delete: true };
+}
 
 export interface PublicUser {
   id: string;
   identifier: string;
   name: string;
   role: Role;
+  /** Quản trị cấp cao nhất. */
+  superAdmin: boolean;
   locked: boolean;
   /** Đăng nhập qua app chủ: không đổi mật khẩu được. */
   via: 'host' | 'password';
@@ -63,6 +98,7 @@ export const publicUser = (u: User): PublicUser => ({
   identifier: u.identifier,
   name: u.name,
   role: u.role,
+  superAdmin: !!u.superAdmin,
   locked: !!u.locked,
   via: u.via === 'host' ? 'host' : 'password',
   createdAt: u.createdAt,
@@ -97,12 +133,15 @@ export async function register(body: { identifier?: unknown; password?: unknown;
     name,
     passHash: await hashPassword(password),
     // Tài khoản đầu tiên của hệ thống hoặc có trong ADMIN_ACCOUNTS là quản trị viên.
-    role: d.users.length === 0 || isBootstrapAdmin(identifier) ? 'admin' : 'user',
+    role: d.users.length === 0 ? 'admin' : 'user',
+    // Tài khoản đầu tiên là quản trị cấp cao nhất, để hệ thống luôn có ít nhất một.
+    superAdmin: d.users.length === 0 ? true : undefined,
     createdAt: new Date().toISOString(),
     lastLoginAt: new Date().toISOString(),
   };
   // Kiểm tra lại sau await để tránh hai yêu cầu đăng ký trùng cùng lúc.
   if (d.users.some((x) => x.identifier === identifier)) throw new AuthError(409, 'Tài khoản này đã được đăng ký.');
+  applyBootstrap(u, identifier);
   d.users.push(u);
   const token = createSession(u);
   persist();
@@ -123,9 +162,10 @@ export function loginWithHost(id: { id: string; name: string; phone?: string }) 
       // Không có mật khẩu: verifyPassword luôn sai với chuỗi rỗng.
       passHash: '',
       via: 'host',
-      role: isBootstrapAdmin(identifier) || (!!id.phone && isBootstrapAdmin(normalizeIdentifier(id.phone) ?? '')) ? 'admin' : 'user',
+      role: 'user',
       createdAt: new Date().toISOString(),
     };
+    applyBootstrap(u, identifier, ...(id.phone ? [normalizeIdentifier(id.phone) ?? ''] : []));
     d.users.push(u);
   }
   if (u.locked) throw new AuthError(403, 'Tài khoản đã bị khóa. Vui lòng liên hệ quản trị viên.');
@@ -147,7 +187,7 @@ export async function login(body: { identifier?: unknown; password?: unknown }) 
   const ok = await verifyPassword(password, u?.passHash ?? (await dummyHash));
   if (!u || !ok) throw new AuthError(401, 'Sai tài khoản hoặc mật khẩu.');
   if (u.locked) throw new AuthError(403, 'Tài khoản đã bị khóa. Vui lòng liên hệ quản trị viên.');
-  if (u.role !== 'admin' && isBootstrapAdmin(u.identifier)) u.role = 'admin';
+  applyBootstrap(u, u.identifier);
   u.lastLoginAt = new Date().toISOString();
   const token = createSession(u);
   persist();

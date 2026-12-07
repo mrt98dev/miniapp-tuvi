@@ -15,6 +15,8 @@ export interface User {
   name: string;
   passHash: string;
   role: Role;
+  /** Quản trị cấp cao nhất: luôn là admin; admin thường không tác động được tài khoản này. */
+  superAdmin?: boolean;
   locked?: boolean;
   /** 'host' = tài khoản tạo khi đăng nhập bằng token của app chủ (không có mật khẩu). */
   via?: 'host';
@@ -67,7 +69,19 @@ export function getDb(): Db {
     if ((e as NodeJS.ErrnoException).code !== 'ENOENT') throw e;
     db = { users: [], sessions: [], data: {} };
   }
+  ensureSuperAdmin(db);
   return db;
+}
+
+/**
+ * Dữ liệu cũ chưa có quản trị cấp cao nhất: chọn quản trị viên tạo sớm nhất.
+ * Quản trị cấp cao nhất luôn mang vai trò admin.
+ */
+function ensureSuperAdmin(d: Db) {
+  for (const u of d.users) if (u.superAdmin) u.role = 'admin';
+  if (d.users.some((u) => u.superAdmin)) return;
+  const first = d.users.filter((u) => u.role === 'admin').sort((a, b) => a.createdAt.localeCompare(b.createdAt))[0];
+  if (first) first.superAdmin = true;
 }
 
 export function persist() {

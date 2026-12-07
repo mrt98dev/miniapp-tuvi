@@ -64,6 +64,7 @@ describe('đăng ký / đăng nhập', () => {
     expect(r.status).toBe(201);
     const j = await r.json();
     expect(j.user.role).toBe('admin');
+    expect(j.user.superAdmin).toBe(true);
     expect(j.user).not.toHaveProperty('passHash');
     first = j.token;
   });
@@ -93,6 +94,7 @@ describe('đăng ký / đăng nhập', () => {
   it('ADMIN_ACCOUNTS được cấp quyền quản trị', async () => {
     const j = await (await call('/api/auth/register', '', { body: { name: 'Sếp', identifier: 'boss@tuvi.vn', password: 'matkhau123' } })).json();
     expect(j.user.role).toBe('admin');
+    expect(j.user.superAdmin).toBe(false);
     boss = j.token;
   });
 
@@ -304,6 +306,50 @@ describe('quản trị', () => {
     expect(login.status).toBe(403);
     await call(`/api/admin/users/${userId}`, boss, { method: 'PATCH', body: { locked: false } });
     user = (await (await call('/api/auth/login', '', { body: { identifier: '0912345678', password: 'matkhau456' } })).json()).token;
+  });
+
+  it('quản trị cấp cao nhất', async () => {
+    const list = await (await call('/api/admin/users', boss)).json();
+    type U = { id: string; identifier: string; superAdmin: boolean; actions: Record<string, boolean> };
+    const find = (l: { users: U[] }, id: string) => l.users.find((u) => u.identifier === id)!;
+    const chu = find(list, 'chu@tuvi.vn');
+    const bossU = find(list, 'boss@tuvi.vn');
+    expect(chu.superAdmin).toBe(true);
+    // Admin thường không thấy thao tác nào với quản trị cấp cao nhất, và không cấp/thu quyền.
+    expect(chu.actions).toEqual({ role: false, lock: false, password: false, delete: false });
+    expect(find(list, '0912345678').actions).toEqual({ role: false, lock: true, password: true, delete: true });
+
+    // Admin thường bị chặn mọi thao tác lên quản trị cấp cao nhất.
+    for (const body of [{ role: 'user' }, { role: 'admin' }, { locked: true }, { password: 'matkhau999' }, { superAdmin: false }]) {
+      expect((await call(`/api/admin/users/${chu.id}`, boss, { method: 'PATCH', body })).status).toBe(403);
+    }
+    expect((await call(`/api/admin/users/${chu.id}`, boss, { method: 'DELETE' })).status).toBe(403);
+    // Không đổi gì: vẫn đăng nhập được bằng mật khẩu cũ, vẫn là quản trị cấp cao nhất.
+    const again = await (await call('/api/auth/login', '', { body: { identifier: 'chu@tuvi.vn', password: 'matkhau123' } })).json();
+    expect(again.user).toMatchObject({ role: 'admin', superAdmin: true, locked: false });
+    first = again.token;
+
+    // Admin thường không cấp/thu quyền quản trị, không tự nâng lên cấp cao nhất.
+    expect((await call(`/api/admin/users/${userId}`, boss, { method: 'PATCH', body: { role: 'admin' } })).status).toBe(403);
+    expect((await call(`/api/admin/users/${bossU.id}`, boss, { method: 'PATCH', body: { superAdmin: true } })).status).toBe(403);
+    expect((await call(`/api/admin/users/${userId}`, boss, { method: 'PATCH', body: { superAdmin: true } })).status).toBe(403);
+    expect((await (await call('/api/auth/me', boss)).json()).user.superAdmin).toBe(false);
+
+    // Quản trị cấp cao nhất cấp và thu quyền quản trị.
+    expect((await call(`/api/admin/users/${userId}`, first, { method: 'PATCH', body: { role: 'admin' } })).status).toBe(200);
+    const promoted = await (await call('/api/auth/me', user)).json();
+    expect(promoted.user).toMatchObject({ role: 'admin', superAdmin: false });
+    // Admin mới cũng không đụng được quản trị cấp cao nhất.
+    expect((await call(`/api/admin/users/${chu.id}`, user, { method: 'DELETE' })).status).toBe(403);
+    expect((await call(`/api/admin/users/${userId}`, first, { method: 'PATCH', body: { role: 'user' } })).status).toBe(200);
+    expect((await call('/api/admin/users', user)).status).toBe(403);
+
+    // Quản trị cấp cao nhất không tự hạ quyền, khóa hay xóa mình.
+    expect((await call(`/api/admin/users/${chu.id}`, first, { method: 'PATCH', body: { role: 'user' } })).status).toBe(400);
+    expect((await call(`/api/admin/users/${chu.id}`, first, { method: 'PATCH', body: { locked: true } })).status).toBe(400);
+    expect((await call(`/api/admin/users/${chu.id}`, first, { method: 'DELETE' })).status).toBe(400);
+    const own = await (await call('/api/admin/users', first)).json();
+    expect(find(own, 'boss@tuvi.vn').actions).toEqual({ role: true, lock: true, password: true, delete: true });
   });
 });
 

@@ -2,7 +2,7 @@ import http, { type IncomingMessage, type ServerResponse } from 'node:http';
 import { pathToFileURL } from 'node:url';
 import { MAX_BODY_BYTES, PORT, TRUST_PROXY } from './config.js';
 import { BadRequest, KEY, MAX_CONTEXT, ProviderError, buildProviderBody, callProvider, contentOf, hasImage, parseRequest, type AiRequest, type Msg, type ResolvedAi } from './ai.js';
-import { AuthError, changePassword, login, loginWithHost, logout, publicUser, register, revokeSessions, setPassword, userFromToken } from './auth.js';
+import { adminActions, AuthError, changePassword, login, loginWithHost, logout, publicUser, register, revokeSessions, setPassword, userFromToken } from './auth.js';
 import { HostAuthError, verifyHostToken } from './hostAuth.js';
 import { complete as completeOnboard, MAX_TOPICS, OnboardError, prefsContext, preview as onboardPreview, RELATIONSHIPS, TOPICS } from './onboard.js';
 import { getDb, persist, userData, type User } from './db.js';
@@ -464,7 +464,7 @@ async function handleAdmin(req: IncomingMessage, res: ServerResponse, url: URL, 
     const term = (url.searchParams.get('q') ?? '').trim().toLowerCase();
     const list = db.users
       .filter((u) => !term || u.identifier.includes(term) || u.name.toLowerCase().includes(term))
-      .map((u) => ({ ...publicUser(u), profiles: db.data[u.id]?.profiles.length ?? 0 }))
+      .map((u) => ({ ...publicUser(u), profiles: db.data[u.id]?.profiles.length ?? 0, actions: adminActions(admin, u) }))
       .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
     return send(res, 200, { users: list.slice(0, 500), total: db.users.length, admins: db.users.filter((u) => u.role === 'admin').length }, cors);
   }
@@ -473,15 +473,29 @@ async function handleAdmin(req: IncomingMessage, res: ServerResponse, url: URL, 
     const u = db.users.find((x) => x.id === m[1]);
     if (!u) throw new HttpError(404, 'Không tìm thấy người dùng.');
     const self = u.id === admin.id;
+    const can = adminActions(admin, u);
+    // Admin thường không được tác động gì lên quản trị cấp cao nhất.
+    if (u.superAdmin && !admin.superAdmin) throw new HttpError(403, 'Không thể tác động đến tài khoản quản trị cấp cao nhất.');
+    const SUPER_FIXED = 'Tài khoản quản trị cấp cao nhất không thể bị hạ quyền, khóa hay xóa.';
     if (req.method === 'PATCH') {
       const b = await readJson(req);
+      if (b.superAdmin !== undefined) throw new HttpError(403, 'Không thể cấp hoặc thu quyền quản trị cấp cao nhất.');
       if (b.role !== undefined) {
         if (b.role !== 'admin' && b.role !== 'user') throw new HttpError(400, 'Vai trò không hợp lệ.');
         if (self && b.role !== 'admin') throw new HttpError(400, 'Không thể tự bỏ quyền quản trị của mình.');
-        u.role = b.role;
+        if (b.role !== u.role) {
+          if (!admin.superAdmin) throw new HttpError(403, 'Chỉ quản trị cấp cao nhất mới được cấp hoặc thu quyền quản trị.');
+          if (!can.role) throw new HttpError(400, SUPER_FIXED);
+        }
       }
       if (b.locked !== undefined) {
         if (self) throw new HttpError(400, 'Không thể tự khóa tài khoản của mình.');
+        if (!can.lock) throw new HttpError(400, SUPER_FIXED);
+      }
+      if (b.password !== undefined && !self && !can.password) throw new HttpError(403, 'Bạn không được đặt lại mật khẩu tài khoản này.');
+      // Kiểm tra xong mới ghi, để yêu cầu bị chặn không đổi gì.
+      if (b.role !== undefined) u.role = b.role as 'admin' | 'user';
+      if (b.locked !== undefined) {
         u.locked = b.locked === true;
         if (u.locked) revokeSessions(u.id);
       }
@@ -498,6 +512,7 @@ async function handleAdmin(req: IncomingMessage, res: ServerResponse, url: URL, 
     }
     if (req.method === 'DELETE') {
       if (self) throw new HttpError(400, 'Không thể tự xóa tài khoản của mình.');
+      if (!can.delete) throw new HttpError(400, SUPER_FIXED);
       db.users = db.users.filter((x) => x.id !== u.id);
       delete db.data[u.id];
       revokeSessions(u.id);
