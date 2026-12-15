@@ -1,0 +1,8165 @@
+[
+ {
+  "key": "sap-toi",
+  "q": ""
+ },
+ {
+  "key": "sap-toi",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "sap-toi",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "sap-toi",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "van-7-ngay",
+  "q": ""
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xem-ngay",
+  "q": ""
+ },
+ {
+  "key": "xem-ngay",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xem-ngay",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "xem-ngay",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": ""
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": ""
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": ""
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": ""
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": ""
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": ""
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2026-12"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-1"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-2"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2026-2"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2026-1"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2025-7"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2025-8"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2023-3"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2023-4"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2020-5"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2026-11"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=1900-1"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2199-12"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2033-12"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2034-1"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=1985-2"
+ },
+ {
+  "key": "xem-ngay",
+  "q": ""
+ },
+ {
+  "key": "xem-ngay",
+  "q": "",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay",
+  "q": "",
+  "profile": 2
+ },
+ {
+  "key": "xem-ngay",
+  "q": "t=-1",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay",
+  "q": "t=12",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay",
+  "q": "t=abc"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "t="
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-1&t=0&ng=1"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-2&t=1&ng=3"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-3&t=2&ng=5"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-4&t=3&ng=7"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-5&t=4&ng=9"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-6&t=5&ng=11"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-7&t=6&ng=13"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-8&t=7&ng=15"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-9&t=8&ng=17"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-10&t=9&ng=19"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-11&t=10&ng=21"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-12&t=11&ng=23"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2026-13"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=abc"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m="
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=1799-12"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2026-02&ng=29"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2026-12&ng=7"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2026-12&ng=31&t=5"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2026-12&ng=0"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2026-12&ng=2.5"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2026-12"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-1"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-2"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2026-2"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2026-1"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2025-7"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2025-8"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2023-3"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2023-4"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2020-5"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2026-11"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=1900-1"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2199-12"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2033-12"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2034-1"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=1985-2"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": ""
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "",
+  "profile": 2
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "t=-1",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "t=12",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "t=abc"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "t="
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-1&t=0&ng=1"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-2&t=1&ng=3"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-3&t=2&ng=5"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-4&t=3&ng=7"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-5&t=4&ng=9"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-6&t=5&ng=11"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-7&t=6&ng=13"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-8&t=7&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-9&t=8&ng=17"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-10&t=9&ng=19"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-11&t=10&ng=21"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-12&t=11&ng=23"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2026-13"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=abc"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m="
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=1799-12"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2026-02&ng=29"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2026-12&ng=7"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2026-12&ng=31&t=5"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2026-12&ng=0"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2026-12&ng=2.5"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2026-12"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2027-1"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2027-2"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2026-2"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2026-1"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2025-7"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2025-8"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2023-3"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2023-4"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2020-5"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2026-11"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=1900-1"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2199-12"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2033-12"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2034-1"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=1985-2"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": ""
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "",
+  "profile": 2
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "t=-1",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "t=12",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "t=abc"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "t="
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2027-1&t=0&ng=1"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2027-2&t=1&ng=3"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2027-3&t=2&ng=5"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2027-4&t=3&ng=7"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2027-5&t=4&ng=9"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2027-6&t=5&ng=11"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2027-7&t=6&ng=13"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2027-8&t=7&ng=15"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2027-9&t=8&ng=17"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2027-10&t=9&ng=19"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2027-11&t=10&ng=21"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2027-12&t=11&ng=23"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2026-13"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=abc"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m="
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=1799-12"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2026-02&ng=29"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2026-12&ng=7"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2026-12&ng=31&t=5"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2026-12&ng=0"
+ },
+ {
+  "key": "xem-ngay-khai-truong",
+  "q": "m=2026-12&ng=2.5"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2026-12"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2027-1"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2027-2"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2026-2"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2026-1"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2025-7"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2025-8"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2023-3"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2023-4"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2020-5"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2026-11"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=1900-1"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2199-12"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2033-12"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2034-1"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=1985-2"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": ""
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "",
+  "profile": 2
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "t=-1",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "t=12",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "t=abc"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "t="
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2027-1&t=0&ng=1"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2027-2&t=1&ng=3"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2027-3&t=2&ng=5"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2027-4&t=3&ng=7"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2027-5&t=4&ng=9"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2027-6&t=5&ng=11"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2027-7&t=6&ng=13"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2027-8&t=7&ng=15"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2027-9&t=8&ng=17"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2027-10&t=9&ng=19"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2027-11&t=10&ng=21"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2027-12&t=11&ng=23"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2026-13"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=abc"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m="
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=1799-12"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2026-02&ng=29"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2026-12&ng=7"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2026-12&ng=31&t=5"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2026-12&ng=0"
+ },
+ {
+  "key": "xem-ngay-xuat-hanh",
+  "q": "m=2026-12&ng=2.5"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2026-12"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2027-1"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2027-2"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2026-2"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2026-1"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2025-7"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2025-8"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2023-3"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2023-4"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2020-5"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2026-11"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=1900-1"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2199-12"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2033-12"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2034-1"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=1985-2"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": ""
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "",
+  "profile": 2
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "t=-1",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "t=12",
+  "profile": 0
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "t=abc"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "t="
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2027-1&t=0&ng=1"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2027-2&t=1&ng=3"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2027-3&t=2&ng=5"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2027-4&t=3&ng=7"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2027-5&t=4&ng=9"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2027-6&t=5&ng=11"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2027-7&t=6&ng=13"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2027-8&t=7&ng=15"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2027-9&t=8&ng=17"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2027-10&t=9&ng=19"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2027-11&t=10&ng=21"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2027-12&t=11&ng=23"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2026-13"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=abc"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m="
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=1799-12"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2026-02&ng=29"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2026-12&ng=7"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2026-12&ng=31&t=5"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2026-12&ng=0"
+ },
+ {
+  "key": "xem-ngay-nhap-trach",
+  "q": "m=2026-12&ng=2.5"
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2026-12&v=moi-viec&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2026-12&v=moi-viec&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-2&v=moi-viec&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-2&v=moi-viec&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2025-7&v=moi-viec&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2025-7&v=moi-viec&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2026-12&v=cuoi-hoi&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2026-12&v=cuoi-hoi&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-2&v=cuoi-hoi&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-2&v=cuoi-hoi&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2025-7&v=cuoi-hoi&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2025-7&v=cuoi-hoi&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2026-12&v=khai-truong&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2026-12&v=khai-truong&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-2&v=khai-truong&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-2&v=khai-truong&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2025-7&v=khai-truong&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2025-7&v=khai-truong&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2026-12&v=xuat-hanh&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2026-12&v=xuat-hanh&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-2&v=xuat-hanh&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-2&v=xuat-hanh&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2025-7&v=xuat-hanh&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2025-7&v=xuat-hanh&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2026-12&v=nhap-trach&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2026-12&v=nhap-trach&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-2&v=nhap-trach&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-2&v=nhap-trach&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2025-7&v=nhap-trach&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2025-7&v=nhap-trach&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2026-12&v=dong-tho&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2026-12&v=dong-tho&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-2&v=dong-tho&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-2&v=dong-tho&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2025-7&v=dong-tho&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2025-7&v=dong-tho&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2026-12&v=mua-xe&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2026-12&v=mua-xe&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-2&v=mua-xe&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-2&v=mua-xe&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2025-7&v=mua-xe&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2025-7&v=mua-xe&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2026-12&v=xx&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2026-12&v=xx&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-2&v=xx&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-2&v=xx&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2025-7&v=xx&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2025-7&v=xx&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2026-12&v=&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2026-12&v=&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2027-2&v=&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2027-2&v=&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "xem-ngay",
+  "q": "m=2025-7&v=&t=3&ng=15"
+ },
+ {
+  "key": "xem-ngay-cuoi-hoi",
+  "q": "m=2025-7&v=&ng=10",
+  "profile": 1
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1990-8-15&g=nam&t=7:30"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1990-8-15&g=nam&t=7:30&th=2026-12"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1990-8-15&g=nam&t=7:30&th=2027-1"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1990-8-15&g=nam&t=7:30&th=2027-2"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1990-8-15&g=nam&t=7:30&th=2026-2"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1990-8-15&g=nam&t=7:30&th=2025-7"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1990-8-15&g=nam&t=7:30&th=2023-3"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1990-8-15&g=nam&t=7:30&th=2026-12&ng=1"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1990-8-15&g=nam&t=7:30&th=2027-2&ng=1"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1990-8-15&g=nam&t=7:30&th=2026-12&ng=7"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1990-8-15&g=nam&t=7:30&th=2027-2&ng=7"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1990-8-15&g=nam&t=7:30&th=2026-12&ng=15"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1990-8-15&g=nam&t=7:30&th=2027-2&ng=15"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1990-8-15&g=nam&t=7:30&th=2026-12&ng=28"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1990-8-15&g=nam&t=7:30&th=2027-2&ng=28"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1990-8-15&g=nam&t=7:30&th=2026-12&ng=31"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1990-8-15&g=nam&t=7:30&th=2027-2&ng=31"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1993-2-3&g=nu&gio=6"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1993-2-3&g=nu&gio=6&th=2026-12"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1993-2-3&g=nu&gio=6&th=2027-1"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1993-2-3&g=nu&gio=6&th=2027-2"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1993-2-3&g=nu&gio=6&th=2026-2"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1993-2-3&g=nu&gio=6&th=2025-7"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1993-2-3&g=nu&gio=6&th=2023-3"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1993-2-3&g=nu&gio=6&th=2026-12&ng=1"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1993-2-3&g=nu&gio=6&th=2027-2&ng=1"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1993-2-3&g=nu&gio=6&th=2026-12&ng=7"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1993-2-3&g=nu&gio=6&th=2027-2&ng=7"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1993-2-3&g=nu&gio=6&th=2026-12&ng=15"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1993-2-3&g=nu&gio=6&th=2027-2&ng=15"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1993-2-3&g=nu&gio=6&th=2026-12&ng=28"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1993-2-3&g=nu&gio=6&th=2027-2&ng=28"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1993-2-3&g=nu&gio=6&th=2026-12&ng=31"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1993-2-3&g=nu&gio=6&th=2027-2&ng=31"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "c=am&d=1962-4-12&g=nam"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "c=am&d=1962-4-12&g=nam&th=2026-12"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "c=am&d=1962-4-12&g=nam&th=2027-1"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "c=am&d=1962-4-12&g=nam&th=2027-2"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "c=am&d=1962-4-12&g=nam&th=2026-2"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "c=am&d=1962-4-12&g=nam&th=2025-7"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "c=am&d=1962-4-12&g=nam&th=2023-3"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "c=am&d=1962-4-12&g=nam&th=2026-12&ng=1"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "c=am&d=1962-4-12&g=nam&th=2027-2&ng=1"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "c=am&d=1962-4-12&g=nam&th=2026-12&ng=7"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "c=am&d=1962-4-12&g=nam&th=2027-2&ng=7"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "c=am&d=1962-4-12&g=nam&th=2026-12&ng=15"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "c=am&d=1962-4-12&g=nam&th=2027-2&ng=15"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "c=am&d=1962-4-12&g=nam&th=2026-12&ng=28"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "c=am&d=1962-4-12&g=nam&th=2027-2&ng=28"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "c=am&d=1962-4-12&g=nam&th=2026-12&ng=31"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "c=am&d=1962-4-12&g=nam&th=2027-2&ng=31"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=2020-2-29&g=nu&t=23:40"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=2020-2-29&g=nu&t=23:40&th=2026-12"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=2020-2-29&g=nu&t=23:40&th=2027-1"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=2020-2-29&g=nu&t=23:40&th=2027-2"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=2020-2-29&g=nu&t=23:40&th=2026-2"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=2020-2-29&g=nu&t=23:40&th=2025-7"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=2020-2-29&g=nu&t=23:40&th=2023-3"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=2020-2-29&g=nu&t=23:40&th=2026-12&ng=1"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=2020-2-29&g=nu&t=23:40&th=2027-2&ng=1"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=2020-2-29&g=nu&t=23:40&th=2026-12&ng=7"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=2020-2-29&g=nu&t=23:40&th=2027-2&ng=7"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=2020-2-29&g=nu&t=23:40&th=2026-12&ng=15"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=2020-2-29&g=nu&t=23:40&th=2027-2&ng=15"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=2020-2-29&g=nu&t=23:40&th=2026-12&ng=28"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=2020-2-29&g=nu&t=23:40&th=2027-2&ng=28"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=2020-2-29&g=nu&t=23:40&th=2026-12&ng=31"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=2020-2-29&g=nu&t=23:40&th=2027-2&ng=31"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1975-6-1&g=nu"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1975-6-1&g=nu&th=2026-12"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1975-6-1&g=nu&th=2027-1"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1975-6-1&g=nu&th=2027-2"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1975-6-1&g=nu&th=2026-2"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1975-6-1&g=nu&th=2025-7"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1975-6-1&g=nu&th=2023-3"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1975-6-1&g=nu&th=2026-12&ng=1"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1975-6-1&g=nu&th=2027-2&ng=1"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1975-6-1&g=nu&th=2026-12&ng=7"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1975-6-1&g=nu&th=2027-2&ng=7"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1975-6-1&g=nu&th=2026-12&ng=15"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1975-6-1&g=nu&th=2027-2&ng=15"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1975-6-1&g=nu&th=2026-12&ng=28"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1975-6-1&g=nu&th=2027-2&ng=28"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1975-6-1&g=nu&th=2026-12&ng=31"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1975-6-1&g=nu&th=2027-2&ng=31"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=2001-1-20&g=nam"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=2001-1-20&g=nam&th=2026-12"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=2001-1-20&g=nam&th=2027-1"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=2001-1-20&g=nam&th=2027-2"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=2001-1-20&g=nam&th=2026-2"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=2001-1-20&g=nam&th=2025-7"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=2001-1-20&g=nam&th=2023-3"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=2001-1-20&g=nam&th=2026-12&ng=1"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=2001-1-20&g=nam&th=2027-2&ng=1"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=2001-1-20&g=nam&th=2026-12&ng=7"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=2001-1-20&g=nam&th=2027-2&ng=7"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=2001-1-20&g=nam&th=2026-12&ng=15"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=2001-1-20&g=nam&th=2027-2&ng=15"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=2001-1-20&g=nam&th=2026-12&ng=28"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=2001-1-20&g=nam&th=2027-2&ng=28"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=2001-1-20&g=nam&th=2026-12&ng=31"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=2001-1-20&g=nam&th=2027-2&ng=31"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": ""
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "",
+  "profile": 0
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1990-2-30&g=nam&ng=3"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1990-2-3&g=nam&th=2026-13&ng=3"
+ },
+ {
+  "key": "lich-van-trinh",
+  "q": "d=1990-2-3&g=nam&th=xx"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": ""
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "",
+  "profile": 0
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1990-2-30&g=nam&ng=3"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1990-2-3&g=nam&th=2026-13&ng=3"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1990-2-3&g=nam&th=xx"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1990-2-3&g=nam&th=2026-2&ng=30"
+ },
+ {
+  "key": "lich-van-trinh.ngay",
+  "q": "d=1990-2-3&g=nam&ng=abc"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": ""
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "",
+  "profile": 0
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "",
+  "profile": 3,
+  "noProfiles": true
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "d=1993-2-3&g=nu&gio=6"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "d=1990-2-30&g=nam",
+  "profile": 2
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-12-07"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-12-07",
+  "profile": 0
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-12-07",
+  "profile": 3,
+  "noProfiles": true
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-12-07&d=1993-2-3&g=nu&gio=6"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-12-07&d=1990-2-30&g=nam",
+  "profile": 2
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2027-02-03"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2027-02-03",
+  "profile": 0
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2027-02-03",
+  "profile": 3,
+  "noProfiles": true
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2027-02-03&d=1993-2-3&g=nu&gio=6"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2027-02-03&d=1990-2-30&g=nam",
+  "profile": 2
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2027-2-5"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2027-2-5",
+  "profile": 0
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2027-2-5",
+  "profile": 3,
+  "noProfiles": true
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2027-2-5&d=1993-2-3&g=nu&gio=6"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2027-2-5&d=1990-2-30&g=nam",
+  "profile": 2
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-02-14"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-02-14",
+  "profile": 0
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-02-14",
+  "profile": 3,
+  "noProfiles": true
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-02-14&d=1993-2-3&g=nu&gio=6"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-02-14&d=1990-2-30&g=nam",
+  "profile": 2
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2025-12-30"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2025-12-30",
+  "profile": 0
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2025-12-30",
+  "profile": 3,
+  "noProfiles": true
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2025-12-30&d=1993-2-3&g=nu&gio=6"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2025-12-30&d=1990-2-30&g=nam",
+  "profile": 2
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-13-01"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-13-01",
+  "profile": 0
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-13-01",
+  "profile": 3,
+  "noProfiles": true
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-13-01&d=1993-2-3&g=nu&gio=6"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-13-01&d=1990-2-30&g=nam",
+  "profile": 2
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-02-30"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-02-30",
+  "profile": 0
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-02-30",
+  "profile": 3,
+  "noProfiles": true
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-02-30&d=1993-2-3&g=nu&gio=6"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-02-30&d=1990-2-30&g=nam",
+  "profile": 2
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-2-0"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-2-0",
+  "profile": 0
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-2-0",
+  "profile": 3,
+  "noProfiles": true
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-2-0&d=1993-2-3&g=nu&gio=6"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2026-2-0&d=1990-2-30&g=nam",
+  "profile": 2
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=1799-1-1"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=1799-1-1",
+  "profile": 0
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=1799-1-1",
+  "profile": 3,
+  "noProfiles": true
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=1799-1-1&d=1993-2-3&g=nu&gio=6"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=1799-1-1&d=1990-2-30&g=nam",
+  "profile": 2
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2199-12-28"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2199-12-28",
+  "profile": 0
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2199-12-28",
+  "profile": 3,
+  "noProfiles": true
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2199-12-28&d=1993-2-3&g=nu&gio=6"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2199-12-28&d=1990-2-30&g=nam",
+  "profile": 2
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=abc"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=abc",
+  "profile": 0
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=abc",
+  "profile": 3,
+  "noProfiles": true
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=abc&d=1993-2-3&g=nu&gio=6"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=abc&d=1990-2-30&g=nam",
+  "profile": 2
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2023-03-20"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2023-03-20",
+  "profile": 0
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2023-03-20",
+  "profile": 3,
+  "noProfiles": true
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2023-03-20&d=1993-2-3&g=nu&gio=6"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2023-03-20&d=1990-2-30&g=nam",
+  "profile": 2
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2025-07-24"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2025-07-24",
+  "profile": 0
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2025-07-24",
+  "profile": 3,
+  "noProfiles": true
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2025-07-24&d=1993-2-3&g=nu&gio=6"
+ },
+ {
+  "key": "van-7-ngay",
+  "q": "tu=2025-07-24&d=1990-2-30&g=nam",
+  "profile": 2
+ },
+ {
+  "key": "sap-toi",
+  "q": ""
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "profile": 2
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "profile": 3
+ },
+ {
+  "key": "sap-toi",
+  "q": "d=1990-8-15&g=nam&t=7:30"
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-20"
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-20",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2025-07-10",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2026-12-07&d=1975-6-1&g=nu"
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    }
+   ]
+  },
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    }
+   ]
+  },
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    }
+   ]
+  },
+  "profile": 2
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    }
+   ]
+  },
+  "profile": 3
+ },
+ {
+  "key": "sap-toi",
+  "q": "d=1990-8-15&g=nam&t=7:30",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-20",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-20",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    }
+   ]
+  },
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2025-07-10",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    }
+   ]
+  },
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2026-12-07&d=1975-6-1&g=nu",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  "profile": 2
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  "profile": 3
+ },
+ {
+  "key": "sap-toi",
+  "q": "d=1990-8-15&g=nam&t=7:30",
+  "extra": {
+   "events": [
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-20",
+  "extra": {
+   "events": [
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-20",
+  "extra": {
+   "events": [
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2025-07-10",
+  "extra": {
+   "events": [
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2026-12-07&d=1975-6-1&g=nu",
+  "extra": {
+   "events": [
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Hôm nay",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e2",
+     "title": "Quá khứ",
+     "date": "2026-12-01"
+    },
+    {
+     "id": "e3",
+     "title": "Tết",
+     "date": "2027-02-06"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "x",
+     "title": "  ",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "",
+     "title": "No id",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "y",
+     "title": "Bad date",
+     "date": "2026-02-30"
+    },
+    {
+     "id": "z",
+     "title": "Bad fmt",
+     "date": "12/10/2026"
+    },
+    {
+     "id": 5,
+     "title": 123,
+     "date": "2026-12-9"
+    },
+    null,
+    "abc",
+    {
+     "title": "nid",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "longlonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglong",
+     "title": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "n",
+     "title": null,
+     "date": "2026-12-13"
+    },
+    {
+     "id": "b",
+     "title": true,
+     "date": "2026-12-14"
+    },
+    {
+     "id": [
+      "a",
+      "b"
+     ],
+     "title": [
+      "x",
+      null,
+      1
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "o",
+     "title": {
+      "a": 1
+     },
+     "date": "2026-12-16"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Hôm nay",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e2",
+     "title": "Quá khứ",
+     "date": "2026-12-01"
+    },
+    {
+     "id": "e3",
+     "title": "Tết",
+     "date": "2027-02-06"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "x",
+     "title": "  ",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "",
+     "title": "No id",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "y",
+     "title": "Bad date",
+     "date": "2026-02-30"
+    },
+    {
+     "id": "z",
+     "title": "Bad fmt",
+     "date": "12/10/2026"
+    },
+    {
+     "id": 5,
+     "title": 123,
+     "date": "2026-12-9"
+    },
+    null,
+    "abc",
+    {
+     "title": "nid",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "longlonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglong",
+     "title": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "n",
+     "title": null,
+     "date": "2026-12-13"
+    },
+    {
+     "id": "b",
+     "title": true,
+     "date": "2026-12-14"
+    },
+    {
+     "id": [
+      "a",
+      "b"
+     ],
+     "title": [
+      "x",
+      null,
+      1
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "o",
+     "title": {
+      "a": 1
+     },
+     "date": "2026-12-16"
+    }
+   ]
+  },
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Hôm nay",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e2",
+     "title": "Quá khứ",
+     "date": "2026-12-01"
+    },
+    {
+     "id": "e3",
+     "title": "Tết",
+     "date": "2027-02-06"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "x",
+     "title": "  ",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "",
+     "title": "No id",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "y",
+     "title": "Bad date",
+     "date": "2026-02-30"
+    },
+    {
+     "id": "z",
+     "title": "Bad fmt",
+     "date": "12/10/2026"
+    },
+    {
+     "id": 5,
+     "title": 123,
+     "date": "2026-12-9"
+    },
+    null,
+    "abc",
+    {
+     "title": "nid",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "longlonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglong",
+     "title": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "n",
+     "title": null,
+     "date": "2026-12-13"
+    },
+    {
+     "id": "b",
+     "title": true,
+     "date": "2026-12-14"
+    },
+    {
+     "id": [
+      "a",
+      "b"
+     ],
+     "title": [
+      "x",
+      null,
+      1
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "o",
+     "title": {
+      "a": 1
+     },
+     "date": "2026-12-16"
+    }
+   ]
+  },
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Hôm nay",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e2",
+     "title": "Quá khứ",
+     "date": "2026-12-01"
+    },
+    {
+     "id": "e3",
+     "title": "Tết",
+     "date": "2027-02-06"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "x",
+     "title": "  ",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "",
+     "title": "No id",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "y",
+     "title": "Bad date",
+     "date": "2026-02-30"
+    },
+    {
+     "id": "z",
+     "title": "Bad fmt",
+     "date": "12/10/2026"
+    },
+    {
+     "id": 5,
+     "title": 123,
+     "date": "2026-12-9"
+    },
+    null,
+    "abc",
+    {
+     "title": "nid",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "longlonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglong",
+     "title": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "n",
+     "title": null,
+     "date": "2026-12-13"
+    },
+    {
+     "id": "b",
+     "title": true,
+     "date": "2026-12-14"
+    },
+    {
+     "id": [
+      "a",
+      "b"
+     ],
+     "title": [
+      "x",
+      null,
+      1
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "o",
+     "title": {
+      "a": 1
+     },
+     "date": "2026-12-16"
+    }
+   ]
+  },
+  "profile": 2
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Hôm nay",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e2",
+     "title": "Quá khứ",
+     "date": "2026-12-01"
+    },
+    {
+     "id": "e3",
+     "title": "Tết",
+     "date": "2027-02-06"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "x",
+     "title": "  ",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "",
+     "title": "No id",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "y",
+     "title": "Bad date",
+     "date": "2026-02-30"
+    },
+    {
+     "id": "z",
+     "title": "Bad fmt",
+     "date": "12/10/2026"
+    },
+    {
+     "id": 5,
+     "title": 123,
+     "date": "2026-12-9"
+    },
+    null,
+    "abc",
+    {
+     "title": "nid",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "longlonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglong",
+     "title": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "n",
+     "title": null,
+     "date": "2026-12-13"
+    },
+    {
+     "id": "b",
+     "title": true,
+     "date": "2026-12-14"
+    },
+    {
+     "id": [
+      "a",
+      "b"
+     ],
+     "title": [
+      "x",
+      null,
+      1
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "o",
+     "title": {
+      "a": 1
+     },
+     "date": "2026-12-16"
+    }
+   ]
+  },
+  "profile": 3
+ },
+ {
+  "key": "sap-toi",
+  "q": "d=1990-8-15&g=nam&t=7:30",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Hôm nay",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e2",
+     "title": "Quá khứ",
+     "date": "2026-12-01"
+    },
+    {
+     "id": "e3",
+     "title": "Tết",
+     "date": "2027-02-06"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "x",
+     "title": "  ",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "",
+     "title": "No id",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "y",
+     "title": "Bad date",
+     "date": "2026-02-30"
+    },
+    {
+     "id": "z",
+     "title": "Bad fmt",
+     "date": "12/10/2026"
+    },
+    {
+     "id": 5,
+     "title": 123,
+     "date": "2026-12-9"
+    },
+    null,
+    "abc",
+    {
+     "title": "nid",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "longlonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglong",
+     "title": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "n",
+     "title": null,
+     "date": "2026-12-13"
+    },
+    {
+     "id": "b",
+     "title": true,
+     "date": "2026-12-14"
+    },
+    {
+     "id": [
+      "a",
+      "b"
+     ],
+     "title": [
+      "x",
+      null,
+      1
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "o",
+     "title": {
+      "a": 1
+     },
+     "date": "2026-12-16"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-20",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Hôm nay",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e2",
+     "title": "Quá khứ",
+     "date": "2026-12-01"
+    },
+    {
+     "id": "e3",
+     "title": "Tết",
+     "date": "2027-02-06"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "x",
+     "title": "  ",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "",
+     "title": "No id",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "y",
+     "title": "Bad date",
+     "date": "2026-02-30"
+    },
+    {
+     "id": "z",
+     "title": "Bad fmt",
+     "date": "12/10/2026"
+    },
+    {
+     "id": 5,
+     "title": 123,
+     "date": "2026-12-9"
+    },
+    null,
+    "abc",
+    {
+     "title": "nid",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "longlonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglong",
+     "title": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "n",
+     "title": null,
+     "date": "2026-12-13"
+    },
+    {
+     "id": "b",
+     "title": true,
+     "date": "2026-12-14"
+    },
+    {
+     "id": [
+      "a",
+      "b"
+     ],
+     "title": [
+      "x",
+      null,
+      1
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "o",
+     "title": {
+      "a": 1
+     },
+     "date": "2026-12-16"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-20",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Hôm nay",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e2",
+     "title": "Quá khứ",
+     "date": "2026-12-01"
+    },
+    {
+     "id": "e3",
+     "title": "Tết",
+     "date": "2027-02-06"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "x",
+     "title": "  ",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "",
+     "title": "No id",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "y",
+     "title": "Bad date",
+     "date": "2026-02-30"
+    },
+    {
+     "id": "z",
+     "title": "Bad fmt",
+     "date": "12/10/2026"
+    },
+    {
+     "id": 5,
+     "title": 123,
+     "date": "2026-12-9"
+    },
+    null,
+    "abc",
+    {
+     "title": "nid",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "longlonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglong",
+     "title": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "n",
+     "title": null,
+     "date": "2026-12-13"
+    },
+    {
+     "id": "b",
+     "title": true,
+     "date": "2026-12-14"
+    },
+    {
+     "id": [
+      "a",
+      "b"
+     ],
+     "title": [
+      "x",
+      null,
+      1
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "o",
+     "title": {
+      "a": 1
+     },
+     "date": "2026-12-16"
+    }
+   ]
+  },
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2025-07-10",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Hôm nay",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e2",
+     "title": "Quá khứ",
+     "date": "2026-12-01"
+    },
+    {
+     "id": "e3",
+     "title": "Tết",
+     "date": "2027-02-06"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "x",
+     "title": "  ",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "",
+     "title": "No id",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "y",
+     "title": "Bad date",
+     "date": "2026-02-30"
+    },
+    {
+     "id": "z",
+     "title": "Bad fmt",
+     "date": "12/10/2026"
+    },
+    {
+     "id": 5,
+     "title": 123,
+     "date": "2026-12-9"
+    },
+    null,
+    "abc",
+    {
+     "title": "nid",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "longlonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglong",
+     "title": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "n",
+     "title": null,
+     "date": "2026-12-13"
+    },
+    {
+     "id": "b",
+     "title": true,
+     "date": "2026-12-14"
+    },
+    {
+     "id": [
+      "a",
+      "b"
+     ],
+     "title": [
+      "x",
+      null,
+      1
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "o",
+     "title": {
+      "a": 1
+     },
+     "date": "2026-12-16"
+    }
+   ]
+  },
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2026-12-07&d=1975-6-1&g=nu",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Hôm nay",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e2",
+     "title": "Quá khứ",
+     "date": "2026-12-01"
+    },
+    {
+     "id": "e3",
+     "title": "Tết",
+     "date": "2027-02-06"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "x",
+     "title": "  ",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "",
+     "title": "No id",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "y",
+     "title": "Bad date",
+     "date": "2026-02-30"
+    },
+    {
+     "id": "z",
+     "title": "Bad fmt",
+     "date": "12/10/2026"
+    },
+    {
+     "id": 5,
+     "title": 123,
+     "date": "2026-12-9"
+    },
+    null,
+    "abc",
+    {
+     "title": "nid",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "longlonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglong",
+     "title": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "n",
+     "title": null,
+     "date": "2026-12-13"
+    },
+    {
+     "id": "b",
+     "title": true,
+     "date": "2026-12-14"
+    },
+    {
+     "id": [
+      "a",
+      "b"
+     ],
+     "title": [
+      "x",
+      null,
+      1
+     ],
+     "date": "2026-12-15"
+    },
+    {
+     "id": "o",
+     "title": {
+      "a": 1
+     },
+     "date": "2026-12-16"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    },
+    {
+     "id": "e20",
+     "title": "Việc 20",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e21",
+     "title": "Việc 21",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e22",
+     "title": "Việc 22",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e23",
+     "title": "Việc 23",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e24",
+     "title": "Việc 24",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e25",
+     "title": "Việc 25",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e26",
+     "title": "Việc 26",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e27",
+     "title": "Việc 27",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e28",
+     "title": "Việc 28",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e29",
+     "title": "Việc 29",
+     "date": "2026-12-17"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    },
+    {
+     "id": "e20",
+     "title": "Việc 20",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e21",
+     "title": "Việc 21",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e22",
+     "title": "Việc 22",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e23",
+     "title": "Việc 23",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e24",
+     "title": "Việc 24",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e25",
+     "title": "Việc 25",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e26",
+     "title": "Việc 26",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e27",
+     "title": "Việc 27",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e28",
+     "title": "Việc 28",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e29",
+     "title": "Việc 29",
+     "date": "2026-12-17"
+    }
+   ]
+  },
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    },
+    {
+     "id": "e20",
+     "title": "Việc 20",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e21",
+     "title": "Việc 21",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e22",
+     "title": "Việc 22",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e23",
+     "title": "Việc 23",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e24",
+     "title": "Việc 24",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e25",
+     "title": "Việc 25",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e26",
+     "title": "Việc 26",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e27",
+     "title": "Việc 27",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e28",
+     "title": "Việc 28",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e29",
+     "title": "Việc 29",
+     "date": "2026-12-17"
+    }
+   ]
+  },
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    },
+    {
+     "id": "e20",
+     "title": "Việc 20",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e21",
+     "title": "Việc 21",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e22",
+     "title": "Việc 22",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e23",
+     "title": "Việc 23",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e24",
+     "title": "Việc 24",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e25",
+     "title": "Việc 25",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e26",
+     "title": "Việc 26",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e27",
+     "title": "Việc 27",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e28",
+     "title": "Việc 28",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e29",
+     "title": "Việc 29",
+     "date": "2026-12-17"
+    }
+   ]
+  },
+  "profile": 2
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    },
+    {
+     "id": "e20",
+     "title": "Việc 20",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e21",
+     "title": "Việc 21",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e22",
+     "title": "Việc 22",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e23",
+     "title": "Việc 23",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e24",
+     "title": "Việc 24",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e25",
+     "title": "Việc 25",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e26",
+     "title": "Việc 26",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e27",
+     "title": "Việc 27",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e28",
+     "title": "Việc 28",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e29",
+     "title": "Việc 29",
+     "date": "2026-12-17"
+    }
+   ]
+  },
+  "profile": 3
+ },
+ {
+  "key": "sap-toi",
+  "q": "d=1990-8-15&g=nam&t=7:30",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    },
+    {
+     "id": "e20",
+     "title": "Việc 20",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e21",
+     "title": "Việc 21",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e22",
+     "title": "Việc 22",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e23",
+     "title": "Việc 23",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e24",
+     "title": "Việc 24",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e25",
+     "title": "Việc 25",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e26",
+     "title": "Việc 26",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e27",
+     "title": "Việc 27",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e28",
+     "title": "Việc 28",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e29",
+     "title": "Việc 29",
+     "date": "2026-12-17"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-20",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    },
+    {
+     "id": "e20",
+     "title": "Việc 20",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e21",
+     "title": "Việc 21",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e22",
+     "title": "Việc 22",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e23",
+     "title": "Việc 23",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e24",
+     "title": "Việc 24",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e25",
+     "title": "Việc 25",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e26",
+     "title": "Việc 26",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e27",
+     "title": "Việc 27",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e28",
+     "title": "Việc 28",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e29",
+     "title": "Việc 29",
+     "date": "2026-12-17"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-20",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    },
+    {
+     "id": "e20",
+     "title": "Việc 20",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e21",
+     "title": "Việc 21",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e22",
+     "title": "Việc 22",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e23",
+     "title": "Việc 23",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e24",
+     "title": "Việc 24",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e25",
+     "title": "Việc 25",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e26",
+     "title": "Việc 26",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e27",
+     "title": "Việc 27",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e28",
+     "title": "Việc 28",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e29",
+     "title": "Việc 29",
+     "date": "2026-12-17"
+    }
+   ]
+  },
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2025-07-10",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    },
+    {
+     "id": "e20",
+     "title": "Việc 20",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e21",
+     "title": "Việc 21",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e22",
+     "title": "Việc 22",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e23",
+     "title": "Việc 23",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e24",
+     "title": "Việc 24",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e25",
+     "title": "Việc 25",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e26",
+     "title": "Việc 26",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e27",
+     "title": "Việc 27",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e28",
+     "title": "Việc 28",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e29",
+     "title": "Việc 29",
+     "date": "2026-12-17"
+    }
+   ]
+  },
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2026-12-07&d=1975-6-1&g=nu",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "Việc 0",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e1",
+     "title": "Việc 1",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "Việc 2",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e3",
+     "title": "Việc 3",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e4",
+     "title": "Việc 4",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e5",
+     "title": "Việc 5",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e6",
+     "title": "Việc 6",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e7",
+     "title": "Việc 7",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e8",
+     "title": "Việc 8",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e9",
+     "title": "Việc 9",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "e10",
+     "title": "Việc 10",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "e11",
+     "title": "Việc 11",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "e12",
+     "title": "Việc 12",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "e13",
+     "title": "Việc 13",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "e14",
+     "title": "Việc 14",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "e15",
+     "title": "Việc 15",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "e16",
+     "title": "Việc 16",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "e17",
+     "title": "Việc 17",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "e18",
+     "title": "Việc 18",
+     "date": "2026-12-26"
+    },
+    {
+     "id": "e19",
+     "title": "Việc 19",
+     "date": "2026-12-27"
+    },
+    {
+     "id": "e20",
+     "title": "Việc 20",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e21",
+     "title": "Việc 21",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e22",
+     "title": "Việc 22",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "e23",
+     "title": "Việc 23",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "e24",
+     "title": "Việc 24",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "e25",
+     "title": "Việc 25",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "e26",
+     "title": "Việc 26",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "e27",
+     "title": "Việc 27",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "e28",
+     "title": "Việc 28",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "e29",
+     "title": "Việc 29",
+     "date": "2026-12-17"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  "profile": 2
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  "profile": 3
+ },
+ {
+  "key": "sap-toi",
+  "q": "d=1990-8-15&g=nam&t=7:30",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-20",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-20",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2025-07-10",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2026-12-07&d=1975-6-1&g=nu",
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": "notarray"
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": "notarray"
+  },
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": "notarray"
+  },
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": "notarray"
+  },
+  "profile": 2
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": "notarray"
+  },
+  "profile": 3
+ },
+ {
+  "key": "sap-toi",
+  "q": "d=1990-8-15&g=nam&t=7:30",
+  "extra": {
+   "events": "notarray"
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-20",
+  "extra": {
+   "events": "notarray"
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-20",
+  "extra": {
+   "events": "notarray"
+  },
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2025-07-10",
+  "extra": {
+   "events": "notarray"
+  },
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2026-12-07&d=1975-6-1&g=nu",
+  "extra": {
+   "events": "notarray"
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": []
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": []
+  },
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": []
+  },
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": []
+  },
+  "profile": 2
+ },
+ {
+  "key": "sap-toi",
+  "q": "",
+  "extra": {
+   "events": []
+  },
+  "profile": 3
+ },
+ {
+  "key": "sap-toi",
+  "q": "d=1990-8-15&g=nam&t=7:30",
+  "extra": {
+   "events": []
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-20",
+  "extra": {
+   "events": []
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-20",
+  "extra": {
+   "events": []
+  },
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2025-07-10",
+  "extra": {
+   "events": []
+  },
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2026-12-07&d=1975-6-1&g=nu",
+  "extra": {
+   "events": []
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2026-12-07"
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2026-12-07",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2026-12-07",
+  "profile": 2,
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-25&xem=2026-12-07",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2026-12-08"
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2026-12-08",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2026-12-08",
+  "profile": 2,
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-25&xem=2026-12-08",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2026-12-20"
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2026-12-20",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2026-12-20",
+  "profile": 2,
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-25&xem=2026-12-20",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-02-06"
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-02-06",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-02-06",
+  "profile": 2,
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-25&xem=2027-02-06",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-02-17"
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-02-17",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-02-17",
+  "profile": 2,
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-25&xem=2027-02-17",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2026-12-06"
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2026-12-06",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2026-12-06",
+  "profile": 2,
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-25&xem=2026-12-06",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2029-12-07"
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2029-12-07",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2029-12-07",
+  "profile": 2,
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-25&xem=2029-12-07",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2029-12-10"
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2029-12-10",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2029-12-10",
+  "profile": 2,
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-25&xem=2029-12-10",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2030-01-01"
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2030-01-01",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2030-01-01",
+  "profile": 2,
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-25&xem=2030-01-01",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2026-13-01"
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2026-13-01",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2026-13-01",
+  "profile": 2,
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-25&xem=2026-13-01",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=abc"
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=abc",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=abc",
+  "profile": 2,
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-25&xem=abc",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2026-2-29"
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2026-2-29",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2026-2-29",
+  "profile": 2,
+  "extra": {
+   "events": [
+    {
+     "id": "e0",
+     "title": "A",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e1",
+     "title": "B",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "e2",
+     "title": "C",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "e3",
+     "title": "D",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2027-01-25&xem=2026-2-29",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-09",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-10",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-11",
+  "profile": 2
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-12",
+  "profile": 3
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-13",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-14",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-15",
+  "profile": 2
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-16",
+  "profile": 3
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-17",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-18",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-19",
+  "profile": 2
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-20",
+  "profile": 3
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-21",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-22",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-23",
+  "profile": 2
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-24",
+  "profile": 3
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-25",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-26",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-27",
+  "profile": 2
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-28",
+  "profile": 3
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-29",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-30",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-31",
+  "profile": 2
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-01",
+  "profile": 3
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-02",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-03",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-04",
+  "profile": 2
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-05",
+  "profile": 3
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-06",
+  "profile": 0
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-07",
+  "profile": 1
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-08",
+  "profile": 2
+ },
+ {
+  "key": "sap-toi",
+  "q": "xem=2027-01-09",
+  "profile": 3
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=bad"
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=1899-12-31"
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2200-01-01"
+ },
+ {
+  "key": "sap-toi",
+  "q": "tu=2026-2-31"
+ }
+]

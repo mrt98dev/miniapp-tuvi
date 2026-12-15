@@ -1,0 +1,1134 @@
+[
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": ""
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": ""
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": ""
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": ""
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1950-3-10&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1950-3-10&g=nam&xem=2026",
+  "noProfiles": true
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=am&d=1950-3-10&g=nam&xem=2026"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1950-3-10&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1950-3-10&g=nam&xem=2027",
+  "noProfiles": true
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=am&d=1950-3-10&g=nam&xem=2026"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1958-8-8&g=nu"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1958-8-8&g=nu&xem=2035",
+  "noProfiles": false
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1958-8-8&g=nu&xem=2200"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1958-8-8&g=nu"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1958-8-8&g=nu&xem=1900",
+  "noProfiles": false
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1958-8-8&g=nu&xem=2200"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1962-2-4&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1962-2-4&g=nam&xem=2201",
+  "noProfiles": true
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1962-2-4&g=nam&xem=0"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1962-2-4&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1962-2-4&g=nam&xem=1899",
+  "noProfiles": true
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1962-2-4&g=nam&xem=0"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1970-1-15&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1970-1-15&g=nam&xem=2026.5",
+  "noProfiles": false
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=am&d=1970-1-15&g=nam&xem=2026"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1970-1-15&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1970-1-15&g=nam&xem=0",
+  "noProfiles": false
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=am&d=1970-1-15&g=nam&xem=2026"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1975-12-31&g=nu"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1975-12-31&g=nu&xem=1960",
+  "noProfiles": true
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1975-12-31&g=nu&xem=2200"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1975-12-31&g=nu"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1975-12-31&g=nu&xem=2010",
+  "noProfiles": true
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1975-12-31&g=nu&xem=2200"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1980-2-15&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1980-2-15&g=nam&xem=2026",
+  "noProfiles": false
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1980-2-15&g=nam&xem=0"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1980-2-15&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1980-2-15&g=nam&xem=2027",
+  "noProfiles": false
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1980-2-15&g=nam&xem=0"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1984-7-7&g=nu"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1984-7-7&g=nu&xem=2035",
+  "noProfiles": true
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=am&d=1984-7-7&g=nu&xem=2026"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1984-7-7&g=nu"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1984-7-7&g=nu&xem=1900",
+  "noProfiles": true
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=am&d=1984-7-7&g=nu&xem=2026"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1987-5-20&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1987-5-20&g=nam&xem=2201",
+  "noProfiles": false
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1987-5-20&g=nam&xem=2200"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1987-5-20&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1987-5-20&g=nam&xem=1899",
+  "noProfiles": false
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1987-5-20&g=nam&xem=2200"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1990-1-26&g=nu"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1990-1-26&g=nu&xem=2026.5",
+  "noProfiles": true
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1990-1-26&g=nu&xem=0"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1990-1-26&g=nu"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1990-1-26&g=nu&xem=0",
+  "noProfiles": true
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1990-1-26&g=nu&xem=0"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1994-9-9&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1994-9-9&g=nam&xem=1960",
+  "noProfiles": false
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=am&d=1994-9-9&g=nam&xem=2026"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1994-9-9&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1994-9-9&g=nam&xem=2010",
+  "noProfiles": false
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=am&d=1994-9-9&g=nam&xem=2026"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1999-2-16&g=nu"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1999-2-16&g=nu&xem=2026",
+  "noProfiles": true
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1999-2-16&g=nu&xem=2200"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1999-2-16&g=nu"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1999-2-16&g=nu&xem=2027",
+  "noProfiles": true
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1999-2-16&g=nu&xem=2200"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=2001-6-1&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=2001-6-1&g=nam&xem=2035",
+  "noProfiles": false
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=2001-6-1&g=nam&xem=0"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=2001-6-1&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=2001-6-1&g=nam&xem=1900",
+  "noProfiles": false
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=2001-6-1&g=nam&xem=0"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=2006-3-3&g=nu"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=2006-3-3&g=nu&xem=2201",
+  "noProfiles": true
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=am&d=2006-3-3&g=nu&xem=2026"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=2006-3-3&g=nu"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=2006-3-3&g=nu&xem=1899",
+  "noProfiles": true
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=am&d=2006-3-3&g=nu&xem=2026"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=2015-11-11&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=2015-11-11&g=nam&xem=2026.5",
+  "noProfiles": false
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=2015-11-11&g=nam&xem=2200"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=2015-11-11&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=2015-11-11&g=nam&xem=0",
+  "noProfiles": false
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=2015-11-11&g=nam&xem=2200"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=2020-4-4&g=nu"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=2020-4-4&g=nu&xem=1960",
+  "noProfiles": true
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=2020-4-4&g=nu&xem=0"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=2020-4-4&g=nu"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=2020-4-4&g=nu&xem=2010",
+  "noProfiles": true
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=2020-4-4&g=nu&xem=0"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1936-5-5&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1936-5-5&g=nam&xem=2026",
+  "noProfiles": false
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=am&d=1936-5-5&g=nam&xem=2026"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1936-5-5&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1936-5-5&g=nam&xem=2027",
+  "noProfiles": false
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=am&d=1936-5-5&g=nam&xem=2026"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1945-9-2&g=nu"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1945-9-2&g=nu&xem=2035",
+  "noProfiles": true
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1945-9-2&g=nu&xem=2200"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1945-9-2&g=nu"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1945-9-2&g=nu&xem=1900",
+  "noProfiles": true
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1945-9-2&g=nu&xem=2200"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1988-10-10&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=2026"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=2027"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=2030"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=2035"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=1900"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=2200"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=2201"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=1899"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=abc"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=2026.5"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=0"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1988-10-10&g=nam&xem="
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=1960"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=2010"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=2023-2-30&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=am&d=1990-7-15&g=nu&xem=2028"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1990-8-15&g=nam&xem=2028"
+ },
+ {
+  "key": "xem-tuoi-xay-nha",
+  "q": "c=duong&d=1993-2-3&g=nu",
+  "noProfiles": true
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1988-10-10&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=2026"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=2027"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=2030"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=2035"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=1900"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=2200"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=2201"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=1899"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=abc"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=2026.5"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=0"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1988-10-10&g=nam&xem="
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=1960"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1988-10-10&g=nam&xem=2010"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=2023-2-30&g=nam"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=am&d=1990-7-15&g=nu&xem=2028"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1990-8-15&g=nam&xem=2028"
+ },
+ {
+  "key": "xem-tuoi-xong-dat",
+  "q": "c=duong&d=1993-2-3&g=nu",
+  "noProfiles": true
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=n%3DMinh%26c%3Dduong%26d%3D1990-8-15%26t%3D7%253A30%26g%3Dnam&b=n%3DMinh%26c%3Dduong%26d%3D1990-8-15%26t%3D7%253A30%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=n%3DMinh%26c%3Dduong%26d%3D1990-8-15%26t%3D7%253A30%26g%3Dnam&b=n%3DTu%25E1%25BA%25A5n%2BAnh%26c%3Dduong%26d%3D1979-11-20%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=n%3DMinh%26c%3Dduong%26d%3D1990-8-15%26t%3D7%253A30%26g%3Dnam&b=c%3Dduong%26d%3D1966-3-8%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=n%3DLan%26c%3Dduong%26d%3D1993-2-3%26gio%3D6%26g%3Dnu&b=n%3DLan%26c%3Dduong%26d%3D1993-2-3%26gio%3D6%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=n%3DLan%26c%3Dduong%26d%3D1993-2-3%26gio%3D6%26g%3Dnu&b=c%3Dduong%26d%3D1985-1-1%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=n%3DLan%26c%3Dduong%26d%3D1993-2-3%26gio%3D6%26g%3Dnu&b=c%3Dduong%26d%3D1972-6-6%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=n%3DLan%26c%3Dduong%26d%3D1993-2-3%26gio%3D6%26g%3Dnu&b=c%3Dduong%26d%3D1955-5-5%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dam%26d%3D1962-4-12%26g%3Dnam&b=c%3Dam%26d%3D1962-4-12%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dam%26d%3D1962-4-12%26g%3Dnam&b=c%3Dduong%26d%3D2000-2-4%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dam%26d%3D1962-4-12%26g%3Dnam&b=c%3Dduong%26d%3D2004-12-12%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D1985-1-1%26g%3Dnu&b=n%3DLan%26c%3Dduong%26d%3D1993-2-3%26gio%3D6%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D1985-1-1%26g%3Dnu&b=c%3Dduong%26d%3D1985-1-1%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D1985-1-1%26g%3Dnu&b=n%3DH%25E1%25BA%25B1ng%26c%3Dam%26d%3D1988-12-30%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D1985-1-1%26g%3Dnu&b=c%3Dduong%26d%3D1997-10-1%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=n%3DTu%25E1%25BA%25A5n%2BAnh%26c%3Dduong%26d%3D1979-11-20%26g%3Dnam&b=n%3DMinh%26c%3Dduong%26d%3D1990-8-15%26t%3D7%253A30%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=n%3DTu%25E1%25BA%25A5n%2BAnh%26c%3Dduong%26d%3D1979-11-20%26g%3Dnam&b=n%3DTu%25E1%25BA%25A5n%2BAnh%26c%3Dduong%26d%3D1979-11-20%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=n%3DTu%25E1%25BA%25A5n%2BAnh%26c%3Dduong%26d%3D1979-11-20%26g%3Dnam&b=c%3Dduong%26d%3D1966-3-8%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=n%3DH%25E1%25BA%25B1ng%26c%3Dam%26d%3D1988-12-30%26g%3Dnu&b=c%3Dduong%26d%3D1985-1-1%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=n%3DH%25E1%25BA%25B1ng%26c%3Dam%26d%3D1988-12-30%26g%3Dnu&b=n%3DH%25E1%25BA%25B1ng%26c%3Dam%26d%3D1988-12-30%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=n%3DH%25E1%25BA%25B1ng%26c%3Dam%26d%3D1988-12-30%26g%3Dnu&b=c%3Dduong%26d%3D1972-6-6%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=n%3DH%25E1%25BA%25B1ng%26c%3Dam%26d%3D1988-12-30%26g%3Dnu&b=c%3Dduong%26d%3D1955-5-5%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D2000-2-4%26g%3Dnam&b=c%3Dam%26d%3D1962-4-12%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D2000-2-4%26g%3Dnam&b=c%3Dduong%26d%3D2000-2-4%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D2000-2-4%26g%3Dnam&b=c%3Dduong%26d%3D2004-12-12%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D1972-6-6%26g%3Dnu&b=n%3DLan%26c%3Dduong%26d%3D1993-2-3%26gio%3D6%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D1972-6-6%26g%3Dnu&b=n%3DH%25E1%25BA%25B1ng%26c%3Dam%26d%3D1988-12-30%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D1972-6-6%26g%3Dnu&b=c%3Dduong%26d%3D1972-6-6%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D1972-6-6%26g%3Dnu&b=c%3Dduong%26d%3D1997-10-1%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D1966-3-8%26g%3Dnam&b=n%3DMinh%26c%3Dduong%26d%3D1990-8-15%26t%3D7%253A30%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D1966-3-8%26g%3Dnam&b=n%3DTu%25E1%25BA%25A5n%2BAnh%26c%3Dduong%26d%3D1979-11-20%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D1966-3-8%26g%3Dnam&b=c%3Dduong%26d%3D1966-3-8%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D1997-10-1%26g%3Dnu&b=c%3Dduong%26d%3D1985-1-1%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D1997-10-1%26g%3Dnu&b=c%3Dduong%26d%3D1972-6-6%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D1997-10-1%26g%3Dnu&b=c%3Dduong%26d%3D1997-10-1%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D1997-10-1%26g%3Dnu&b=c%3Dduong%26d%3D1955-5-5%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D2004-12-12%26g%3Dnam&b=c%3Dam%26d%3D1962-4-12%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D2004-12-12%26g%3Dnam&b=c%3Dduong%26d%3D2000-2-4%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D2004-12-12%26g%3Dnam&b=c%3Dduong%26d%3D2004-12-12%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D1955-5-5%26g%3Dnu&b=n%3DLan%26c%3Dduong%26d%3D1993-2-3%26gio%3D6%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D1955-5-5%26g%3Dnu&b=n%3DH%25E1%25BA%25B1ng%26c%3Dam%26d%3D1988-12-30%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D1955-5-5%26g%3Dnu&b=c%3Dduong%26d%3D1997-10-1%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D1955-5-5%26g%3Dnu&b=c%3Dduong%26d%3D1955-5-5%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=n%3DMinh%26c%3Dduong%26d%3D1990-8-15%26t%3D7%253A30%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "b=n%3DMinh%26c%3Dduong%26d%3D1990-8-15%26t%3D7%253A30%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=garbage&b=n%3DLan%26c%3Dduong%26d%3D1993-2-3%26gio%3D6%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=&b="
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=c%3Dduong%26d%3D2023-2-30%26g%3Dnam&b=n%3DLan%26c%3Dduong%26d%3D1993-2-3%26gio%3D6%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=n%3DMinh%26c%3Dduong%26d%3D1990-8-15%26t%3D7%253A30%26g%3Dnam&b=c%3Dam%26d%3D2023-13-1%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "a=n%3D%26c%3Dduong%26d%3D1990-1-1%26g%3Dnu&b=c%3Dduong%26d%3D1990-1-1%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-sinh-con",
+  "q": "c=duong&d=1990-8-15&g=nam&a=c%3Dam%26d%3D1962-4-12%26g%3Dnam&b=c%3Dduong%26d%3D1985-1-1%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=n%3DMinh%26c%3Dduong%26d%3D1990-8-15%26t%3D7%253A30%26g%3Dnam&b=n%3DMinh%26c%3Dduong%26d%3D1990-8-15%26t%3D7%253A30%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=n%3DMinh%26c%3Dduong%26d%3D1990-8-15%26t%3D7%253A30%26g%3Dnam&b=n%3DTu%25E1%25BA%25A5n%2BAnh%26c%3Dduong%26d%3D1979-11-20%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=n%3DMinh%26c%3Dduong%26d%3D1990-8-15%26t%3D7%253A30%26g%3Dnam&b=c%3Dduong%26d%3D1966-3-8%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=n%3DLan%26c%3Dduong%26d%3D1993-2-3%26gio%3D6%26g%3Dnu&b=n%3DLan%26c%3Dduong%26d%3D1993-2-3%26gio%3D6%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=n%3DLan%26c%3Dduong%26d%3D1993-2-3%26gio%3D6%26g%3Dnu&b=c%3Dduong%26d%3D1985-1-1%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=n%3DLan%26c%3Dduong%26d%3D1993-2-3%26gio%3D6%26g%3Dnu&b=c%3Dduong%26d%3D1972-6-6%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=n%3DLan%26c%3Dduong%26d%3D1993-2-3%26gio%3D6%26g%3Dnu&b=c%3Dduong%26d%3D1955-5-5%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dam%26d%3D1962-4-12%26g%3Dnam&b=c%3Dam%26d%3D1962-4-12%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dam%26d%3D1962-4-12%26g%3Dnam&b=c%3Dduong%26d%3D2000-2-4%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dam%26d%3D1962-4-12%26g%3Dnam&b=c%3Dduong%26d%3D2004-12-12%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D1985-1-1%26g%3Dnu&b=n%3DLan%26c%3Dduong%26d%3D1993-2-3%26gio%3D6%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D1985-1-1%26g%3Dnu&b=c%3Dduong%26d%3D1985-1-1%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D1985-1-1%26g%3Dnu&b=n%3DH%25E1%25BA%25B1ng%26c%3Dam%26d%3D1988-12-30%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D1985-1-1%26g%3Dnu&b=c%3Dduong%26d%3D1997-10-1%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=n%3DTu%25E1%25BA%25A5n%2BAnh%26c%3Dduong%26d%3D1979-11-20%26g%3Dnam&b=n%3DMinh%26c%3Dduong%26d%3D1990-8-15%26t%3D7%253A30%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=n%3DTu%25E1%25BA%25A5n%2BAnh%26c%3Dduong%26d%3D1979-11-20%26g%3Dnam&b=n%3DTu%25E1%25BA%25A5n%2BAnh%26c%3Dduong%26d%3D1979-11-20%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=n%3DTu%25E1%25BA%25A5n%2BAnh%26c%3Dduong%26d%3D1979-11-20%26g%3Dnam&b=c%3Dduong%26d%3D1966-3-8%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=n%3DH%25E1%25BA%25B1ng%26c%3Dam%26d%3D1988-12-30%26g%3Dnu&b=c%3Dduong%26d%3D1985-1-1%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=n%3DH%25E1%25BA%25B1ng%26c%3Dam%26d%3D1988-12-30%26g%3Dnu&b=n%3DH%25E1%25BA%25B1ng%26c%3Dam%26d%3D1988-12-30%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=n%3DH%25E1%25BA%25B1ng%26c%3Dam%26d%3D1988-12-30%26g%3Dnu&b=c%3Dduong%26d%3D1972-6-6%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=n%3DH%25E1%25BA%25B1ng%26c%3Dam%26d%3D1988-12-30%26g%3Dnu&b=c%3Dduong%26d%3D1955-5-5%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D2000-2-4%26g%3Dnam&b=c%3Dam%26d%3D1962-4-12%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D2000-2-4%26g%3Dnam&b=c%3Dduong%26d%3D2000-2-4%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D2000-2-4%26g%3Dnam&b=c%3Dduong%26d%3D2004-12-12%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D1972-6-6%26g%3Dnu&b=n%3DLan%26c%3Dduong%26d%3D1993-2-3%26gio%3D6%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D1972-6-6%26g%3Dnu&b=n%3DH%25E1%25BA%25B1ng%26c%3Dam%26d%3D1988-12-30%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D1972-6-6%26g%3Dnu&b=c%3Dduong%26d%3D1972-6-6%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D1972-6-6%26g%3Dnu&b=c%3Dduong%26d%3D1997-10-1%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D1966-3-8%26g%3Dnam&b=n%3DMinh%26c%3Dduong%26d%3D1990-8-15%26t%3D7%253A30%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D1966-3-8%26g%3Dnam&b=n%3DTu%25E1%25BA%25A5n%2BAnh%26c%3Dduong%26d%3D1979-11-20%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D1966-3-8%26g%3Dnam&b=c%3Dduong%26d%3D1966-3-8%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D1997-10-1%26g%3Dnu&b=c%3Dduong%26d%3D1985-1-1%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D1997-10-1%26g%3Dnu&b=c%3Dduong%26d%3D1972-6-6%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D1997-10-1%26g%3Dnu&b=c%3Dduong%26d%3D1997-10-1%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D1997-10-1%26g%3Dnu&b=c%3Dduong%26d%3D1955-5-5%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D2004-12-12%26g%3Dnam&b=c%3Dam%26d%3D1962-4-12%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D2004-12-12%26g%3Dnam&b=c%3Dduong%26d%3D2000-2-4%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D2004-12-12%26g%3Dnam&b=c%3Dduong%26d%3D2004-12-12%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D1955-5-5%26g%3Dnu&b=n%3DLan%26c%3Dduong%26d%3D1993-2-3%26gio%3D6%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D1955-5-5%26g%3Dnu&b=n%3DH%25E1%25BA%25B1ng%26c%3Dam%26d%3D1988-12-30%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D1955-5-5%26g%3Dnu&b=c%3Dduong%26d%3D1997-10-1%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D1955-5-5%26g%3Dnu&b=c%3Dduong%26d%3D1955-5-5%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=n%3DMinh%26c%3Dduong%26d%3D1990-8-15%26t%3D7%253A30%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "b=n%3DMinh%26c%3Dduong%26d%3D1990-8-15%26t%3D7%253A30%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=garbage&b=n%3DLan%26c%3Dduong%26d%3D1993-2-3%26gio%3D6%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=&b="
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=c%3Dduong%26d%3D2023-2-30%26g%3Dnam&b=n%3DLan%26c%3Dduong%26d%3D1993-2-3%26gio%3D6%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=n%3DMinh%26c%3Dduong%26d%3D1990-8-15%26t%3D7%253A30%26g%3Dnam&b=c%3Dam%26d%3D2023-13-1%26g%3Dnu"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "a=n%3D%26c%3Dduong%26d%3D1990-1-1%26g%3Dnu&b=c%3Dduong%26d%3D1990-1-1%26g%3Dnam"
+ },
+ {
+  "key": "xem-tuoi-lam-an",
+  "q": "c=duong&d=1990-8-15&g=nam&a=c%3Dam%26d%3D1962-4-12%26g%3Dnam&b=c%3Dduong%26d%3D1985-1-1%26g%3Dnu"
+ }
+]

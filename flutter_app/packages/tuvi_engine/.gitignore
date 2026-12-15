@@ -1,0 +1,7 @@
+.dart_tool/
+pubspec.lock
+# Kết quả mẫu sinh lại từ bản TS (lớn, không commit)
+tool/parity/fixtures/
+tool/parity/core.json
+tool/parity/ai.json
+tool/parity/tongket.json

@@ -1,0 +1,2036 @@
+[
+ {
+  "key": "la-ban",
+  "q": ""
+ },
+ {
+  "key": "la-ban",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "la-ban",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "la-ban",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": ""
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": ""
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": ""
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": ""
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1900-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1900-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1924-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1924-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1931-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1931-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1936-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1936-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1945-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1945-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1950-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1950-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1955-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1955-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1963-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1963-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1968-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1968-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1972-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1972-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1977-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1977-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1981-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1981-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1986-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1986-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1991-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1991-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1995-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1995-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1999-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=1999-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=2000-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=2000-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=2003-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=2003-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=2008-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=2008-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=2013-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=2013-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=2019-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=2019-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=2024-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=2024-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=2050-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=2050-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=2099-6-15&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=2099-6-15&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=2000-1-20&g=nam"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=duong&d=2023-2-30&g=nu"
+ },
+ {
+  "key": "la-ban",
+  "q": "c=am&d=1984-1-1&g=nu"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": ""
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm="
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm="
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm="
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm="
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm="
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=127"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=127"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=127"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=127"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=127"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=0"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=0"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=0"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=0"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=0"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=-5"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=-5"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=-5"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=-5"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=-5"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=1000"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=1000"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=1000"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=1000"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=1000"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=1500"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=1500"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=1500"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=1500"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=1500"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=52.2"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=52.2"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=52.2"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=52.2"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=52.2"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=52.19"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=52.19"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=52.19"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=52.19"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=52.19"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=104.4"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=104.4"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=104.4"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=104.4"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=104.4"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=26.1"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=26.1"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=26.1"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=26.1"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=26.1"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=0.05"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=0.05"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=0.05"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=0.05"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=0.05"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=38.8"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=38.8"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=38.8"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=38.8"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=38.8"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=77.6"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=77.6"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=77.6"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=77.6"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=77.6"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=abc"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=abc"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=abc"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=abc"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=abc"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=1e2"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=1e2"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=1e2"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=1e2"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=1e2"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=++"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=++"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=++"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=++"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=++"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=999.99"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=999.99"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=999.99"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=999.99"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=999.99"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=12.345"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=12.345"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=12.345"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=12.345"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=12.345"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=300.25"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=300.25"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=300.25"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=300.25"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=300.25"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=155"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=155"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=155"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=155"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=155"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=17"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=17"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=17"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=17"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=17"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=235"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=235"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=235"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=235"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=235"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=0x20"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=0x20"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=0x20"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=0x20"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=0x20"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=6.525"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=6.525"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=6.525"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=6.525"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=6.525"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=19.575"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=19.575"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=19.575"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=19.575"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=19.575"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=42.9"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=42.9"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=42.9"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=42.9"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=42.9"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=85.8"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=85.8"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=85.8"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=85.8"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=85.8"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=128.7"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=128.7"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=128.7"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=128.7"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=128.7"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=250"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=250"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=250"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=250"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=250"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "cm=500.5"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=52.2&cm=500.5"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=42.9&cm=500.5"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=38.8&cm=500.5"
+ },
+ {
+  "key": "thuoc-lo-ban",
+  "q": "t=xx&cm=500.5"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=",
+  "profile": 0
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=&nam=1990"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=+++",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=+++&nam=2000"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Nguy%E1%BB%85n+V%C4%83n+An",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Nguy%E1%BB%85n+V%C4%83n+An&nam=1899"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Nguye%CC%82%CC%83n+Thi%CC%A3+Lan",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Nguye%CC%82%CC%83n+Thi%CC%A3+Lan&nam=2100"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=TR%E1%BA%A6N+TH%E1%BB%8A+MAI",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=TR%E1%BA%A6N+TH%E1%BB%8A+MAI&nam=abc"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=L%C3%AA",
+  "profile": 0
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=L%C3%AA&nam=1985.5"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Ph%E1%BA%A1m+Minh+%C4%90%E1%BB%A9c",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Ph%E1%BA%A1m+Minh+%C4%90%E1%BB%A9c&nam=1964"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=123+456",
+  "profile": 3
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=123+456&nam=1977"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=John+Smith",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=John+Smith&nam=2023"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Ng%C3%B4+B%E1%BA%A3o+Ch%C3%A2u",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Ng%C3%B4+B%E1%BA%A3o+Ch%C3%A2u&nam=1990"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Qu%E1%BB%B3nh+Nh%C6%B0",
+  "profile": 0
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Qu%E1%BB%B3nh+Nh%C6%B0&nam=2000"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Nghi%C3%AAm+Gia+H%C3%A2n",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Nghi%C3%AAm+Gia+H%C3%A2n&nam=1899"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=%C3%A1nh",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=%C3%A1nh&nam=2100"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=%E1%BB%B6+Lan",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=%E1%BB%B6+Lan&nam=abc"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=%40%40+H%C3%A0+%21%21",
+  "profile": 3
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=%40%40+H%C3%A0+%21%21&nam=1985.5"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=%C4%90%E1%BA%B7ng+++Th%C3%B9y+%09+Tr%C3%A2m",
+  "profile": 0
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=%C4%90%E1%BA%B7ng+++Th%C3%B9y+%09+Tr%C3%A2m&nam=1964"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Phu%CC%9Bo%CC%9B%CC%A3ng+Hoa%CC%80ng",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Phu%CC%9Bo%CC%9B%CC%A3ng+Hoa%CC%80ng&nam=1977"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=%C3%90%E1%BB%A9c+Huy",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=%C3%90%E1%BB%A9c+Huy&nam=2023"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=%F0%9F%98%80+Minh",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=%F0%9F%98%80+Minh&nam=1990"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=%C4%B0nci+Y%C4%B1lmaz",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=%C4%B0nci+Y%C4%B1lmaz&nam=2000"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Stra%C3%9Fe",
+  "profile": 0
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Stra%C3%9Fe&nam=1899"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=H%E1%BB%93+Ng%E1%BB%8Dc+H%C3%A0",
+  "profile": 3
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=H%E1%BB%93+Ng%E1%BB%8Dc+H%C3%A0&nam=2100"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=V%C3%B5+Nguy%C3%AAn+Gi%C3%A1p",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=V%C3%B5+Nguy%C3%AAn+Gi%C3%A1p&nam=abc"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=B%C3%B9i+Xu%C3%A2n+Ph%C3%A1i",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=B%C3%B9i+Xu%C3%A2n+Ph%C3%A1i&nam=1985.5"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Tr%E1%BB%8Bnh+C%C3%B4ng+S%C6%A1n",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Tr%E1%BB%8Bnh+C%C3%B4ng+S%C6%A1n&nam=1964"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Hu%E1%BB%B3nh+Qu%E1%BB%91c+B%E1%BA%A3o",
+  "profile": 0
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Hu%E1%BB%B3nh+Qu%E1%BB%91c+B%E1%BA%A3o&nam=1977"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=%C3%94ng+%C3%8Dch+Khi%C3%AAm",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=%C3%94ng+%C3%8Dch+Khi%C3%AAm&nam=2023"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=%C6%AFng+Ho%C3%A0ng+Ph%C3%BAc",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=%C6%AFng+Ho%C3%A0ng+Ph%C3%BAc&nam=1990"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Y%E1%BA%BFn",
+  "profile": 3
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Y%E1%BA%BFn&nam=2000"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Gia+Kh%C3%A1nh",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Gia+Kh%C3%A1nh&nam=1899"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Qu%C3%A1ch+T%C4%A9nh",
+  "profile": 0
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Qu%C3%A1ch+T%C4%A9nh&nam=2100"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=x",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=x&nam=abc"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=ngh",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=ngh&nam=1985.5"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Gh%E1%BB%81nh+R%C3%A1ng",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Gh%E1%BB%81nh+R%C3%A1ng&nam=1964"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=R%E1%BA%A1ng+%C4%90%C3%B4ng",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=R%E1%BA%A1ng+%C4%90%C3%B4ng&nam=1977"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Kh%C3%BAc+Th%E1%BB%ABa+D%E1%BB%A5",
+  "profile": 0
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=Kh%C3%BAc+Th%E1%BB%ABa+D%E1%BB%A5&nam=2023"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=L%C3%B2+V%C4%83n+P%C3%A1",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=L%C3%B2+V%C4%83n+P%C3%A1&nam=1990"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=M%E1%BA%A1c+%C4%90%C4%A9nh+Chi",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=M%E1%BA%A1c+%C4%90%C4%A9nh+Chi&nam=2000"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=A%CC%81NH+DU%CC%9BO%CC%9BNG",
+  "profile": null
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "ten=A%CC%81NH+DU%CC%9BO%CC%9BNG&nam=1899"
+ },
+ {
+  "key": "giai-ma-ten",
+  "q": "",
+  "profile": 2
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=",
+  "profile": 1
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=&nam=1990"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=&nam=2000"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=&nam=1950"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=&nam=1962"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=&nam=2101"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0912345678",
+  "profile": null
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0912345678&nam=1990"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0912345678&nam=2000"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0912345678&nam=1950"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0912345678&nam=1962"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0912345678&nam=2101"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=%2B84+912+345+678",
+  "profile": null
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=%2B84+912+345+678&nam=1990"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=%2B84+912+345+678&nam=2000"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=%2B84+912+345+678&nam=1950"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=%2B84+912+345+678&nam=1962"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=%2B84+912+345+678&nam=2101"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=84912345678",
+  "profile": null
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=84912345678&nam=1990"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=84912345678&nam=2000"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=84912345678&nam=1950"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=84912345678&nam=1962"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=84912345678&nam=2101"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0988.888.888",
+  "profile": 1
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0988.888.888&nam=1990"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0988.888.888&nam=2000"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0988.888.888&nam=1950"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0988.888.888&nam=1962"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0988.888.888&nam=2101"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=123",
+  "profile": null
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=123&nam=1990"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=123&nam=2000"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=123&nam=1950"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=123&nam=1962"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=123&nam=2101"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0123456789012",
+  "profile": null
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0123456789012&nam=1990"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0123456789012&nam=2000"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0123456789012&nam=1950"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0123456789012&nam=1962"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0901234567",
+  "profile": null
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0901234567&nam=2101"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0968686868",
+  "profile": 1
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0968686868&nam=1990"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0968686868&nam=2000"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0968686868&nam=1950"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0968686868&nam=1962"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0904953013",
+  "profile": null
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0904953013&nam=2101"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0911113333",
+  "profile": null
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0911113333&nam=1990"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0911113333&nam=2000"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0911113333&nam=1950"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0911113333&nam=1962"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0912341234",
+  "profile": null
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0912341234&nam=2101"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0912344321",
+  "profile": 1
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0912344321&nam=1990"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0912344321&nam=2000"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0912344321&nam=1950"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0912344321&nam=1962"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0900012345",
+  "profile": null
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0900012345&nam=2101"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0900000000",
+  "profile": null
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0900000000&nam=1990"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0900000000&nam=2000"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0900000000&nam=1950"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0900000000&nam=1962"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=abc0912345678xyz",
+  "profile": null
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=abc0912345678xyz&nam=2101"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0999999999",
+  "profile": 1
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0999999999&nam=1990"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0999999999&nam=2000"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0999999999&nam=1950"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0999999999&nam=1962"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=091234567",
+  "profile": null
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=091234567&nam=2101"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=01234567890",
+  "profile": null
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=01234567890&nam=1990"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=01234567890&nam=2000"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=01234567890&nam=1950"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=01234567890&nam=1962"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0913131313",
+  "profile": null
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0913131313&nam=2101"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0944444449",
+  "profile": 1
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0944444449&nam=1990"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0944444449&nam=2000"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0944444449&nam=1950"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0944444449&nam=1962"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0953535353",
+  "profile": null
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0953535353&nam=2101"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0987654321",
+  "profile": null
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0987654321&nam=1990"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0987654321&nam=2000"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0987654321&nam=1950"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0987654321&nam=1962"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0901234560",
+  "profile": null
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0901234560&nam=2101"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0838383839",
+  "profile": 1
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0838383839&nam=1990"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0838383839&nam=2000"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0838383839&nam=1950"
+ },
+ {
+  "key": "boi-so-dien-thoai",
+  "q": "so=0838383839&nam=1962"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=",
+  "profile": 2
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=&nam=1975"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=30A-123.45",
+  "profile": null
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=30A-123.45&nam=1988"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=29B1-234.56",
+  "profile": null
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=29B1-234.56&nam=2002"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=51F+999.99",
+  "profile": 2
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=51F+999.99&nam=1999"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=30a12345",
+  "profile": null
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=30a12345&nam=x"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=29B123456",
+  "profile": null
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=29B123456&nam=1975"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=99X-8888",
+  "profile": 2
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=99X-8888&nam=1988"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=ABC",
+  "profile": null
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=ABC&nam=2002"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=12",
+  "profile": null
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=12&nam=1999"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=xyz+1234",
+  "profile": 2
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=xyz+1234&nam=x"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=30A-1234",
+  "profile": null
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=30A-1234&nam=1975"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=00Z-12345",
+  "profile": null
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=00Z-12345&nam=1988"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=43A+686.86",
+  "profile": 2
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=43A+686.86&nam=2002"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=59-X1+123.45",
+  "profile": null
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=59-X1+123.45&nam=1999"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=29+B1+23456",
+  "profile": null
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=29+B1+23456&nam=x"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=Bi%E1%BB%83n+1234567",
+  "profile": 2
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=Bi%E1%BB%83n+1234567&nam=1975"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=%C4%9130A-12345",
+  "profile": null
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=%C4%9130A-12345&nam=1988"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=30AB-123.45",
+  "profile": null
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=30AB-123.45&nam=2002"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=30A1-12",
+  "profile": 2
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=30A1-12&nam=1999"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=65C-686.86",
+  "profile": null
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=65C-686.86&nam=x"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=87A-123.45",
+  "profile": null
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=87A-123.45&nam=1975"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=14A+888.88",
+  "profile": 2
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=14A+888.88&nam=1988"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=++51G-12345++",
+  "profile": null
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=++51G-12345++&nam=2002"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=29-A1-123.45",
+  "profile": null
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=29-A1-123.45&nam=1999"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=30A.123.45",
+  "profile": 2
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=30A.123.45&nam=x"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=3OA-12345",
+  "profile": null
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=3OA-12345&nam=1975"
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=29X3+11111",
+  "profile": null
+ },
+ {
+  "key": "boi-bien-so-xe",
+  "q": "bien=29X3+11111&nam=1988"
+ }
+]

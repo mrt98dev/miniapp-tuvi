@@ -1,0 +1,7 @@
+name: tuvi_engine
+description: Toàn bộ phép tính Tử Vi Mini (port từ backend/src TypeScript sang Dart thuần, chạy trên máy).
+publish_to: 'none'
+version: 1.0.0
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"

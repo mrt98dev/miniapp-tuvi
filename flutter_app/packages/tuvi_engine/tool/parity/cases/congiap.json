@@ -1,0 +1,914 @@
+[
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": ""
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": ""
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": ""
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": ""
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=0"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=1"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=2"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=3"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=4"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=5"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=6"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=7"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=8"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=9"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=10"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=11"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=3&d=2026-2-17"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=5&d=2025-7-25"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=0&d=2023-3-22"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=7&d=2020-5-23"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=11&d=2026-12-31"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=2&d=2026-2-30"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=4&d=1800-1-1"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=4&d=2199-12-31"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=4&d=abc"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=8&y=2030"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=9&y=1801"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=9&y=2200"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=1&y=xyz"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=12"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=-1"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=abc"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=05"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "ns=1990"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "ns=1990&cg=2"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "ns=1899"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "ns=2101"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "ns=2000.5"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "ns=1985&d=2026-1-5"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=6&d=2026-3-1&y=2027"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=10&d=2027-4-10"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=1&d=2025-6-26"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=3&d=2023-3-25"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=6&d=2020-6-1"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": ""
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=0"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=1"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=2"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=3"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=4"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=5"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=6"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=7"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=8"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=9"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=10"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=11"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=3&d=2026-2-17"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=5&d=2025-7-25"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=0&d=2023-3-22"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=7&d=2020-5-23"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=11&d=2026-12-31"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=2&d=2026-2-30"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=4&d=1800-1-1"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=4&d=2199-12-31"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=4&d=abc"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=8&y=2030"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=9&y=1801"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=9&y=2200"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=1&y=xyz"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=12"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=-1"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=abc"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=05"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "ns=1990"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "ns=1990&cg=2"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "ns=1899"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "ns=2101"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "ns=2000.5"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "ns=1985&d=2026-1-5"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=6&d=2026-3-1&y=2027"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=10&d=2027-4-10"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=1&d=2025-6-26"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=3&d=2023-3-25"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=6&d=2020-6-1"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": ""
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=0"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=1"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=2"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=3"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=4"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=5"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=6"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=7"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=8"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=9"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=10"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=11"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=3&d=2026-2-17"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=5&d=2025-7-25"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=0&d=2023-3-22"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=7&d=2020-5-23"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=11&d=2026-12-31"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=2&d=2026-2-30"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=4&d=1800-1-1"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=4&d=2199-12-31"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=4&d=abc"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=8&y=2030"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=9&y=1801"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=9&y=2200"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=1&y=xyz"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=12"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=-1"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=abc"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=05"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "ns=1990"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "ns=1990&cg=2"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "ns=1899"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "ns=2101"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "ns=2000.5"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "ns=1985&d=2026-1-5"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=6&d=2026-3-1&y=2027"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=10&d=2027-4-10"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=1&d=2025-6-26"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=3&d=2023-3-25"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=6&d=2020-6-1"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": ""
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=0"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=1"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=2"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=3"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=4"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=5"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=6"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=7"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=8"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=9"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=10"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=11"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=3&d=2026-2-17"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=5&d=2025-7-25"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=0&d=2023-3-22"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=7&d=2020-5-23"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=11&d=2026-12-31"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=2&d=2026-2-30"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=4&d=1800-1-1"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=4&d=2199-12-31"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=4&d=abc"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=8&y=2030"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=9&y=1801"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=9&y=2200"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=1&y=xyz"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=12"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=-1"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=abc"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=05"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "ns=1990"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "ns=1990&cg=2"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "ns=1899"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "ns=2101"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "ns=2000.5"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "ns=1985&d=2026-1-5"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=6&d=2026-3-1&y=2027"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=10&d=2027-4-10"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=1&d=2025-6-26"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=3&d=2023-3-25"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=6&d=2020-6-1"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": ""
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=11&d=2002-6-12&y=2040"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=3&d=1991-11-14&y=2031"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=7&d=1992-7-2&y=1988"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=11&d=1993-5-7&y=1988"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=4&d=2028-6-12&y=2022"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=11&d=2029-1-9&y=2020"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=11&d=2007-5-1&y=1988"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=7&d=1991-4-4&y=2039"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=4&d=2039-7-26&y=2035"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=2&d=2021-3-16&y=1981"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=11&d=2037-5-27&y=1999"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=5&d=2028-4-11&y=2038"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=8&d=2013-10-3&y=2005"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=6&d=2015-3-8&y=1988"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=8&d=2031-1-16&y=2049"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=1&d=2010-3-14&y=1989"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=3&d=2006-10-3&y=1992"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=7&d=2016-8-23&y=2002"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=7&d=2004-3-14&y=2010"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=10&d=2037-9-28&y=1995"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=4&d=2039-5-10&y=2014"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=4&d=2013-5-24&y=2005"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=3&d=2018-4-6&y=2010"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=3&d=1999-5-19&y=2021"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=3&d=1994-7-9&y=2044"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=1&d=2023-4-21&y=2039"
+ },
+ {
+  "key": "tu-vi-thang",
+  "q": "cg=7&d=1992-2-1&y=2009"
+ },
+ {
+  "key": "tu-vi-nam",
+  "q": "cg=4&d=2018-6-2&y=2009"
+ },
+ {
+  "key": "tu-vi-hang-ngay",
+  "q": "cg=9&d=1997-1-7&y=2004"
+ },
+ {
+  "key": "tu-vi-tuan",
+  "q": "cg=2&d=1994-6-17&y=2037"
+ }
+]

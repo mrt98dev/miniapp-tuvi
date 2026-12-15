@@ -1,0 +1,998 @@
+[
+ {
+  "key": "xin-xam",
+  "q": ""
+ },
+ {
+  "key": "xin-xam",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xin-xam",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xin-xam",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xin-xam",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "xin-xam",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "xin-xam",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xin-xam.seed",
+  "q": ""
+ },
+ {
+  "key": "xin-xam.seed",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xin-xam.seed",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xin-xam.seed",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "xin-xam.seed",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "xin-xam.seed",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "xin-xam.seed",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": ""
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "boi-bai-tay.seed",
+  "q": ""
+ },
+ {
+  "key": "boi-bai-tay.seed",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "boi-bai-tay.seed",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "boi-bai-tay.seed",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "boi-bai-tay.seed",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "boi-bai-tay.seed",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "boi-bai-tay.seed",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "boi-kieu",
+  "q": ""
+ },
+ {
+  "key": "boi-kieu",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "boi-kieu",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "boi-kieu",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "boi-kieu",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "boi-kieu",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "boi-kieu",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "boi-kieu.seed",
+  "q": ""
+ },
+ {
+  "key": "boi-kieu.seed",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "boi-kieu.seed",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "boi-kieu.seed",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "boi-kieu.seed",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "boi-kieu.seed",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "boi-kieu.seed",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=-1"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=abc"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1.5"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=-1"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=abc"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=1.5"
+ },
+ {
+  "key": "boi-kieu",
+  "q": "s=-1"
+ },
+ {
+  "key": "boi-kieu",
+  "q": "s=abc"
+ },
+ {
+  "key": "boi-kieu",
+  "q": "s=1.5"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=0"
+ },
+ {
+  "key": "boi-kieu",
+  "q": "s=0"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1"
+ },
+ {
+  "key": "boi-kieu",
+  "q": "s=1"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=42"
+ },
+ {
+  "key": "boi-kieu",
+  "q": "s=42"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=123456789"
+ },
+ {
+  "key": "boi-kieu",
+  "q": "s=123456789"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=2147483647"
+ },
+ {
+  "key": "boi-kieu",
+  "q": "s=2147483647"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=4294967296"
+ },
+ {
+  "key": "boi-kieu",
+  "q": "s=4294967296"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=9007199254740991"
+ },
+ {
+  "key": "boi-kieu",
+  "q": "s=9007199254740991"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1e3"
+ },
+ {
+  "key": "boi-kieu",
+  "q": "s=1e3"
+ },
+ {
+  "key": "boi-kieu",
+  "q": "s=7&q=+T%C3%B4i+c%C3%B3+n%C3%AAn+%C4%91%E1%BB%95i+vi%E1%BB%87c%3F+"
+ },
+ {
+  "key": "boi-kieu",
+  "q": "s=7&q=%F0%9F%98%80+emoji"
+ },
+ {
+  "key": "boi-kieu",
+  "q": "s=99&q=+T%C3%B4i+c%C3%B3+n%C3%AAn+%C4%91%E1%BB%95i+vi%E1%BB%87c%3F+"
+ },
+ {
+  "key": "boi-kieu",
+  "q": "s=99&q=%F0%9F%98%80+emoji"
+ },
+ {
+  "key": "boi-kieu",
+  "q": "s=1000&q=+T%C3%B4i+c%C3%B3+n%C3%AAn+%C4%91%E1%BB%95i+vi%E1%BB%87c%3F+"
+ },
+ {
+  "key": "boi-kieu",
+  "q": "s=1000&q=%F0%9F%98%80+emoji"
+ },
+ {
+  "key": "boi-kieu",
+  "q": "s=31337&q=+T%C3%B4i+c%C3%B3+n%C3%AAn+%C4%91%E1%BB%95i+vi%E1%BB%87c%3F+"
+ },
+ {
+  "key": "boi-kieu",
+  "q": "s=31337&q=%F0%9F%98%80+emoji"
+ },
+ {
+  "key": "boi-kieu",
+  "q": "s=88888&q=+T%C3%B4i+c%C3%B3+n%C3%AAn+%C4%91%E1%BB%95i+vi%E1%BB%87c%3F+"
+ },
+ {
+  "key": "boi-kieu",
+  "q": "s=88888&q=%F0%9F%98%80+emoji"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1000&v=gia-dao&q=H%E1%BB%8Fi+chuy%E1%BB%87n+0"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1037&v=cong-danh&q=H%E1%BB%8Fi+chuy%E1%BB%87n+1"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1074&v=tai-loc&q=H%E1%BB%8Fi+chuy%E1%BB%87n+2"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1111&v=hon-nhan&q=H%E1%BB%8Fi+chuy%E1%BB%87n+3"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1148&v=benh-tat&q=H%E1%BB%8Fi+chuy%E1%BB%87n+4"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1185&v=kien-tung&q=H%E1%BB%8Fi+chuy%E1%BB%87n+5"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1222&v=xuat-hanh&q=H%E1%BB%8Fi+chuy%E1%BB%87n+6"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1259&v=sai&q=H%E1%BB%8Fi+chuy%E1%BB%87n+7"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=0"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=71271"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=142542"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=213813"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=285084"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=356355"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=427626"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=498897"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=570168"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=641439"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=712710"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=783981"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=855252"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=926523"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=997794"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1069065"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1140336"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1211607"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1282878"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1354149"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1425420"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1496691"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1567962"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1639233"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1710504"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1781775"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1853046"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1924317"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=1995588"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=2066859"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=2138130"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=2209401"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=2280672"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=2351943"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=2423214"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=2494485"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=2565756"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=2637027"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=2708298"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=2779569"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=2850840"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=2922111"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=2993382"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=3064653"
+ },
+ {
+  "key": "xin-xam",
+  "q": "s=3135924"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=1&p=&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=1&p=3&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=1&p=3,17&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=1&p=3,17,40&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=1&p=0,51,25&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=1&p=3,3,17,40&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=1&p=52,-1,a,5,6,7&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=1&p=1,,2&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=1&p=0,1,2,3,4&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=1&p=10,20,30&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=1&p=5,18,31&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=1&p=11,24,37&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=1&p=12,25,38&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=1&p=9,22,35&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=42&p=&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=42&p=3&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=42&p=3,17&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=42&p=3,17,40&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=42&p=0,51,25&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=42&p=3,3,17,40&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=42&p=52,-1,a,5,6,7&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=42&p=1,,2&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=42&p=0,1,2,3,4&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=42&p=10,20,30&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=42&p=5,18,31&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=42&p=11,24,37&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=42&p=12,25,38&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=42&p=9,22,35&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=2024&p=&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=2024&p=3&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=2024&p=3,17&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=2024&p=3,17,40&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=2024&p=0,51,25&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=2024&p=3,3,17,40&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=2024&p=52,-1,a,5,6,7&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=2024&p=1,,2&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=2024&p=0,1,2,3,4&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=2024&p=10,20,30&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=2024&p=5,18,31&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=2024&p=11,24,37&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=2024&p=12,25,38&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=2024&p=9,22,35&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=777777&p=&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=777777&p=3&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=777777&p=3,17&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=777777&p=3,17,40&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=777777&p=0,51,25&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=777777&p=3,3,17,40&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=777777&p=52,-1,a,5,6,7&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=777777&p=1,,2&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=777777&p=0,1,2,3,4&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=777777&p=10,20,30&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=777777&p=5,18,31&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=777777&p=11,24,37&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=777777&p=12,25,38&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=777777&p=9,22,35&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=3000000000&p=&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=3000000000&p=3&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=3000000000&p=3,17&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=3000000000&p=3,17,40&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=3000000000&p=0,51,25&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=3000000000&p=3,3,17,40&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=3000000000&p=52,-1,a,5,6,7&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=3000000000&p=1,,2&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=3000000000&p=0,1,2,3,4&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=3000000000&p=10,20,30&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=3000000000&p=5,18,31&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=3000000000&p=11,24,37&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=3000000000&p=12,25,38&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=3000000000&p=9,22,35&q=Chuy%E1%BB%87n+t%C3%ACnh"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=104729&p=1,7,14"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=418916&p=4,28,1"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=733103&p=7,49,40"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=1047290&p=10,18,27"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=1361477&p=13,39,14"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=1675664&p=16,8,1"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=1989851&p=19,29,40"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=2304038&p=22,50,27"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=2618225&p=25,19,14"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=2932412&p=28,40,1"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=3246599&p=31,9,40"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=3560786&p=34,30,27"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=3874973&p=37,51,14"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=4189160&p=40,20,1"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=4503347&p=43,41,40"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=4817534&p=46,10,27"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=5131721&p=49,31,14"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=5445908&p=0,0,1"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=5760095&p=3,21,40"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=6074282&p=6,42,27"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=6388469&p=9,11,14"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=6702656&p=12,32,1"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=7016843&p=15,1,40"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=7331030&p=18,22,27"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=7645217&p=21,43,14"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=7959404&p=24,12,1"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=8273591&p=27,33,40"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=8587778&p=30,2,27"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=8901965&p=33,23,14"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=9216152&p=36,44,1"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=9530339&p=39,13,40"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=9844526&p=42,34,27"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=10158713&p=45,3,14"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=10472900&p=48,24,1"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=10787087&p=51,45,40"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=11101274&p=2,14,27"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=11415461&p=5,35,14"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=11729648&p=8,4,1"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=12043835&p=11,25,40"
+ },
+ {
+  "key": "boi-bai-tay",
+  "q": "s=12358022&p=14,46,27"
+ }
+]

@@ -1,0 +1,570 @@
+[
+ {
+  "key": "tarot",
+  "q": ""
+ },
+ {
+  "key": "tarot",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tarot",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tarot",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tarot",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "tarot",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "tarot",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tarot.draw",
+  "q": ""
+ },
+ {
+  "key": "tarot.draw",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tarot.draw",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tarot.draw",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tarot.draw",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "tarot.draw",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "tarot.draw",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tarot-tinh-yeu",
+  "q": ""
+ },
+ {
+  "key": "tarot-tinh-yeu",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tarot-tinh-yeu",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tarot-tinh-yeu",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tarot-tinh-yeu",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "tarot-tinh-yeu",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "tarot-tinh-yeu",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tarot-cong-viec",
+  "q": ""
+ },
+ {
+  "key": "tarot-cong-viec",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tarot-cong-viec",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tarot-cong-viec",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tarot-cong-viec",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "tarot-cong-viec",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "tarot-cong-viec",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tarot-tai-chinh",
+  "q": ""
+ },
+ {
+  "key": "tarot-tai-chinh",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tarot-tai-chinh",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tarot-tai-chinh",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tarot-tai-chinh",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "tarot-tai-chinh",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "tarot-tai-chinh",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tarot-ban-than",
+  "q": ""
+ },
+ {
+  "key": "tarot-ban-than",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tarot-ban-than",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tarot-ban-than",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tarot-ban-than",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "tarot-ban-than",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "tarot-ban-than",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tarot-moi-quan-he",
+  "q": ""
+ },
+ {
+  "key": "tarot-moi-quan-he",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tarot-moi-quan-he",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tarot-moi-quan-he",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tarot-moi-quan-he",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "tarot-moi-quan-he",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "tarot-moi-quan-he",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tarot-tuan-thang",
+  "q": ""
+ },
+ {
+  "key": "tarot-tuan-thang",
+  "q": "n=Minh&c=duong&d=1990-8-15&t=7:30&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tarot-tuan-thang",
+  "q": "c=duong&d=1993-2-3&gio=6&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tarot-tuan-thang",
+  "q": "c=am&d=1962-4-12&g=nam",
+  "profile": 0
+ },
+ {
+  "key": "tarot-tuan-thang",
+  "q": "c=am&d=2020-4-10&nhuan=1&t=23:40&g=nu&ty=giu",
+  "profile": null
+ },
+ {
+  "key": "tarot-tuan-thang",
+  "q": "c=duong&d=2001-12-31&t=0:15&g=nam&xem=2030",
+  "profile": 0
+ },
+ {
+  "key": "tarot-tuan-thang",
+  "q": "c=duong&d=1975-6-1&gio=0&g=nu",
+  "profile": null
+ },
+ {
+  "key": "tarot",
+  "q": "",
+  "profile": 0
+ },
+ {
+  "key": "tarot",
+  "q": "",
+  "profile": 1
+ },
+ {
+  "key": "tarot",
+  "q": "",
+  "profile": 2
+ },
+ {
+  "key": "tarot",
+  "q": "",
+  "profile": 3
+ },
+ {
+  "key": "tarot.draw",
+  "q": "n=1"
+ },
+ {
+  "key": "tarot.draw",
+  "q": "n=3"
+ },
+ {
+  "key": "tarot.draw",
+  "q": "n=5"
+ },
+ {
+  "key": "tarot.draw",
+  "q": "n=2"
+ },
+ {
+  "key": "tarot.draw",
+  "q": "n=0"
+ },
+ {
+  "key": "tarot.draw",
+  "q": "n=6"
+ },
+ {
+  "key": "tarot.draw",
+  "q": "n=abc"
+ },
+ {
+  "key": "tarot.draw",
+  "q": "n=3.0"
+ },
+ {
+  "key": "tarot-tinh-yeu",
+  "q": "n=1&c=0"
+ },
+ {
+  "key": "tarot-tinh-yeu",
+  "q": "n=1&c=21r&q=Ng%C6%B0%E1%BB%9Di+%E1%BA%A5y+ngh%C4%A9+g%C3%AC%3F"
+ },
+ {
+  "key": "tarot-tinh-yeu",
+  "q": "n=3&c=12,5r,77&q=C%C3%B4ng+vi%E1%BB%87c+th%E1%BA%BF+n%C3%A0o"
+ },
+ {
+  "key": "tarot-tinh-yeu",
+  "q": "c=40r,41,42r"
+ },
+ {
+  "key": "tarot-tinh-yeu",
+  "q": "n=5&c=0,22r,36,50r,64"
+ },
+ {
+  "key": "tarot-tinh-yeu",
+  "q": "n=5&c=1,2,3"
+ },
+ {
+  "key": "tarot-tinh-yeu",
+  "q": "n=3&c=1,1,2"
+ },
+ {
+  "key": "tarot-tinh-yeu",
+  "q": "n=3&c=1,78,2"
+ },
+ {
+  "key": "tarot-tinh-yeu",
+  "q": "n=3&c=1,x,2"
+ },
+ {
+  "key": "tarot-tinh-yeu",
+  "q": "n=7&c=07,8r,9"
+ },
+ {
+  "key": "tarot-cong-viec",
+  "q": "n=1&c=0"
+ },
+ {
+  "key": "tarot-cong-viec",
+  "q": "n=1&c=21r&q=Ng%C6%B0%E1%BB%9Di+%E1%BA%A5y+ngh%C4%A9+g%C3%AC%3F"
+ },
+ {
+  "key": "tarot-cong-viec",
+  "q": "n=3&c=12,5r,77&q=C%C3%B4ng+vi%E1%BB%87c+th%E1%BA%BF+n%C3%A0o"
+ },
+ {
+  "key": "tarot-cong-viec",
+  "q": "c=40r,41,42r"
+ },
+ {
+  "key": "tarot-cong-viec",
+  "q": "n=5&c=0,22r,36,50r,64"
+ },
+ {
+  "key": "tarot-cong-viec",
+  "q": "n=5&c=1,2,3"
+ },
+ {
+  "key": "tarot-cong-viec",
+  "q": "n=3&c=1,1,2"
+ },
+ {
+  "key": "tarot-cong-viec",
+  "q": "n=3&c=1,78,2"
+ },
+ {
+  "key": "tarot-cong-viec",
+  "q": "n=3&c=1,x,2"
+ },
+ {
+  "key": "tarot-cong-viec",
+  "q": "n=7&c=07,8r,9"
+ },
+ {
+  "key": "tarot-tai-chinh",
+  "q": "n=1&c=0"
+ },
+ {
+  "key": "tarot-tai-chinh",
+  "q": "n=1&c=21r&q=Ng%C6%B0%E1%BB%9Di+%E1%BA%A5y+ngh%C4%A9+g%C3%AC%3F"
+ },
+ {
+  "key": "tarot-tai-chinh",
+  "q": "n=3&c=12,5r,77&q=C%C3%B4ng+vi%E1%BB%87c+th%E1%BA%BF+n%C3%A0o"
+ },
+ {
+  "key": "tarot-tai-chinh",
+  "q": "c=40r,41,42r"
+ },
+ {
+  "key": "tarot-tai-chinh",
+  "q": "n=5&c=0,22r,36,50r,64"
+ },
+ {
+  "key": "tarot-tai-chinh",
+  "q": "n=5&c=1,2,3"
+ },
+ {
+  "key": "tarot-tai-chinh",
+  "q": "n=3&c=1,1,2"
+ },
+ {
+  "key": "tarot-tai-chinh",
+  "q": "n=3&c=1,78,2"
+ },
+ {
+  "key": "tarot-tai-chinh",
+  "q": "n=3&c=1,x,2"
+ },
+ {
+  "key": "tarot-tai-chinh",
+  "q": "n=7&c=07,8r,9"
+ },
+ {
+  "key": "tarot-ban-than",
+  "q": "n=1&c=0"
+ },
+ {
+  "key": "tarot-ban-than",
+  "q": "n=1&c=21r&q=Ng%C6%B0%E1%BB%9Di+%E1%BA%A5y+ngh%C4%A9+g%C3%AC%3F"
+ },
+ {
+  "key": "tarot-ban-than",
+  "q": "n=3&c=12,5r,77&q=C%C3%B4ng+vi%E1%BB%87c+th%E1%BA%BF+n%C3%A0o"
+ },
+ {
+  "key": "tarot-ban-than",
+  "q": "c=40r,41,42r"
+ },
+ {
+  "key": "tarot-ban-than",
+  "q": "n=5&c=0,22r,36,50r,64"
+ },
+ {
+  "key": "tarot-ban-than",
+  "q": "n=5&c=1,2,3"
+ },
+ {
+  "key": "tarot-ban-than",
+  "q": "n=3&c=1,1,2"
+ },
+ {
+  "key": "tarot-ban-than",
+  "q": "n=3&c=1,78,2"
+ },
+ {
+  "key": "tarot-ban-than",
+  "q": "n=3&c=1,x,2"
+ },
+ {
+  "key": "tarot-ban-than",
+  "q": "n=7&c=07,8r,9"
+ },
+ {
+  "key": "tarot-moi-quan-he",
+  "q": "n=1&c=0"
+ },
+ {
+  "key": "tarot-moi-quan-he",
+  "q": "n=1&c=21r&q=Ng%C6%B0%E1%BB%9Di+%E1%BA%A5y+ngh%C4%A9+g%C3%AC%3F"
+ },
+ {
+  "key": "tarot-moi-quan-he",
+  "q": "n=3&c=12,5r,77&q=C%C3%B4ng+vi%E1%BB%87c+th%E1%BA%BF+n%C3%A0o"
+ },
+ {
+  "key": "tarot-moi-quan-he",
+  "q": "c=40r,41,42r"
+ },
+ {
+  "key": "tarot-moi-quan-he",
+  "q": "n=5&c=0,22r,36,50r,64"
+ },
+ {
+  "key": "tarot-moi-quan-he",
+  "q": "n=5&c=1,2,3"
+ },
+ {
+  "key": "tarot-moi-quan-he",
+  "q": "n=3&c=1,1,2"
+ },
+ {
+  "key": "tarot-moi-quan-he",
+  "q": "n=3&c=1,78,2"
+ },
+ {
+  "key": "tarot-moi-quan-he",
+  "q": "n=3&c=1,x,2"
+ },
+ {
+  "key": "tarot-moi-quan-he",
+  "q": "n=7&c=07,8r,9"
+ },
+ {
+  "key": "tarot-tuan-thang",
+  "q": "n=1&c=0"
+ },
+ {
+  "key": "tarot-tuan-thang",
+  "q": "n=1&c=21r&q=Ng%C6%B0%E1%BB%9Di+%E1%BA%A5y+ngh%C4%A9+g%C3%AC%3F"
+ },
+ {
+  "key": "tarot-tuan-thang",
+  "q": "n=3&c=12,5r,77&q=C%C3%B4ng+vi%E1%BB%87c+th%E1%BA%BF+n%C3%A0o"
+ },
+ {
+  "key": "tarot-tuan-thang",
+  "q": "c=40r,41,42r"
+ },
+ {
+  "key": "tarot-tuan-thang",
+  "q": "n=5&c=0,22r,36,50r,64"
+ },
+ {
+  "key": "tarot-tuan-thang",
+  "q": "n=5&c=1,2,3"
+ },
+ {
+  "key": "tarot-tuan-thang",
+  "q": "n=3&c=1,1,2"
+ },
+ {
+  "key": "tarot-tuan-thang",
+  "q": "n=3&c=1,78,2"
+ },
+ {
+  "key": "tarot-tuan-thang",
+  "q": "n=3&c=1,x,2"
+ },
+ {
+  "key": "tarot-tuan-thang",
+  "q": "n=7&c=07,8r,9"
+ },
+ {
+  "key": "tarot-tinh-yeu",
+  "q": "n=3&q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&c=3,4,5"
+ }
+]

@@ -1,0 +1,6 @@
+[
+ {"id":"p0","name":"Minh","gender":"nam","calendar":"solar","day":15,"month":8,"year":1990,"hour":7,"minute":30,"relation":"Bản thân","createdAt":1700000000000},
+ {"id":"p1","name":"Lan","gender":"nu","calendar":"solar","day":3,"month":2,"year":1993,"hourChi":6,"relation":"Vợ","createdAt":1700000000001},
+ {"id":"p2","name":"Bố","gender":"nam","calendar":"lunar","day":12,"month":4,"year":1962,"relation":"Bố","createdAt":1700000000002},
+ {"id":"p3","name":"Bé Na","gender":"nu","calendar":"solar","day":29,"month":2,"year":2020,"hour":23,"minute":40,"relation":"Con","createdAt":1700000000003}
+]

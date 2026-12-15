@@ -1,0 +1,51 @@
+name: tuvi_app
+description: "Tử Vi Mini — ứng dụng Flutter độc lập: lá số tử vi, bát tự, thần số học, xem ngày, tarot, gieo quẻ… tính hoàn toàn trên máy."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Engine tính toán (port từ backend TypeScript, chạy trên máy)
+  tuvi_engine:
+    path: packages/tuvi_engine
+
+  # Lưu trữ, tiện ích
+  shared_preferences: ^2.3.2
+  provider: ^6.1.2
+  uuid: ^4.5.1
+  flutter_svg: ^2.0.10
+  flutter_markdown: ^0.7.4
+  share_plus: ^10.1.2
+  image_picker: ^1.1.2
+
+  # Quảng cáo
+  google_mobile_ads: ^5.2.0
+
+  # Firebase
+  firebase_core: ^4.0.0
+  firebase_analytics: ^12.0.0
+  firebase_crashlytics: ^5.0.0
+  firebase_messaging: ^16.0.0
+  firebase_remote_config: ^6.0.0
+  firebase_app_check: ^0.4.0
+  # AI luận giải (Gemini qua Firebase AI Logic — không cần máy chủ riêng, không để API key trong app)
+  firebase_ai: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    # Icon màu của danh mục (Fluent Emoji Flat), chép từ backend/src/icons.gen.json
+    - assets/icons.json
